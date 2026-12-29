@@ -1,0 +1,199 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.contact_us_page{
+    position: relative;
+    overflow: hidden;
+    padding-top: 60px;
+    padding-bottom: 60px;
+
+
+    .circle{
+        &1{
+            @include circle($color: $green2, $opacity: 0.3 );
+            left: 286px;
+            top: 260px;
+            animation: colorMix5 3s ease-in-out infinite;
+            z-index: -1;
+
+            @include rtl{
+                left: auto;
+                right: 286px;
+            }
+        }
+        &2{
+            @include circle($color: $pink2, $opacity: 0.3 );
+            right: 0px;
+            top: 40px;
+            animation: colorMix10 3s ease-in-out infinite;
+            z-index: -1;
+
+            @include rtl{
+                right: auto;
+                left: 0px;
+            }
+        }
+        &3{
+            @include circle($color: $blue2, $opacity: 0.2 );
+            left: 200px;
+            bottom: -50px;
+            animation: colorMix2 3s ease-in-out infinite;
+            z-index: -1;
+
+            @include rtl{
+                left: auto;
+                right: 200px;
+            }
+        }
+    }
+
+    .gcircle{
+        &1{
+            @include gcircle;
+            left: -40%;
+            top: 0px;
+            z-index: -1;
+
+            @include rtl{
+                right: -40%;
+                left: auto;
+            }
+        }
+    }
+    &_title{
+        @include font-48;
+        font-weight: 800;
+        font-family: $font2;
+        color: #242331;
+        text-align: center;
+        margin-bottom: 50px;
+
+        @include mmd{
+            margin-bottom: 30px;
+        }
+
+        @include sm{
+            margin-bottom: 20px;
+        }
+    }
+    &_icon{
+        height: 84px;
+        width: 84px;
+        border-radius: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+        margin-bottom: 20px;
+
+        @include mmd{
+            height: 60px;
+            width: 60px;
+
+            svg{
+                height: 30px;
+                width: 30px;
+            }
+        }
+
+        &.bg1{
+            background: linear-gradient(315.55deg, #EF4444 0%, #FF8989 92.87%);
+        }
+        &.bg2{
+            background: linear-gradient(314.44deg, #F59E0B 0%, #FFD285 91.08%);
+        }
+        &.bg3{
+            background: linear-gradient(314.44deg, #14B8A6 0%, #48DFCE 91.08%);
+        }
+    }
+    &_name{
+        h4{
+            @include font-30;
+            font-weight: 800;
+            font-family: $font2;
+            color: $black;
+        }
+    }
+    &_brief{
+        @include font-20;
+        font-weight: 400;
+        font-family: $font2;
+        color: $paragraph;
+        margin-bottom: 20px;
+    }
+    &_cta{
+        display: block;
+        width: 100%;
+        background: $white;
+        min-height: 74px;
+        box-shadow: 0px 4px 4px 0px #0000001A;
+        @include font-22;
+        font-weight: 800;
+        font-family: $font2;
+        @include centerelement;
+        padding: 20px;
+        border-radius: 8px;
+
+        @include mmd{
+            min-height: 50px;
+            padding: 10px;
+        }
+
+    }
+    &_address{
+        background: $white40;
+        text-align: center;
+        border: 1px solid $white70;
+        border-radius: 30px;
+        padding: 80px;
+
+        @include lg{
+            padding: 60px;
+        }
+
+        @include mmd{
+            padding: 40px;
+        }
+        @include sm{
+            padding: 20px;
+        }
+    }
+
+    form{
+        margin-top: 80px;
+        background: $white30;
+        border: 1px solid $white;
+        padding: 80px;
+        box-shadow: 0px 17px 44px 0px #B3B3B340;
+        border-radius: 30px;
+
+        @include lg{
+            margin-top: 60px;
+            padding: 60px;
+        }
+
+        @include mmd{
+            margin-top: 40px;
+            padding: 40px;
+        }
+
+        @include sm{
+            margin-top: 20px;
+            padding: 20px;
+        }
+    }
+
+    .form_btn{
+        @include centerelement;
+        margin-top: 50px;
+
+        @include mmd{
+            margin-top: 30px;
+        }
+
+        @include sm{
+            margin-top: 20px;
+        }
+    }
+}

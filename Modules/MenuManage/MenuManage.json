@@ -1,0 +1,20 @@
+{
+    "MenuManage": {
+        "item_id": "321321",
+        "migration": [],
+        "names": [
+            "menu_manages",
+            "sidebars",
+            "user_menus"
+        ],
+        "versions": [
+            "0.1"
+        ],
+        "url": [
+            "https://spondonit.com/contact"
+        ],
+        "notes": [
+            "This is MenuManage module for manage and organize your sidebar menu. Thanks for using."
+        ]
+    }
+}

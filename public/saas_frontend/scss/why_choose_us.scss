@@ -1,0 +1,128 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.why_choose_us_section{
+    position: relative;
+    overflow: hidden;
+
+    .circle{
+        &1{
+            @include circle($color: $pink3, $opacity: 0.3, $blur: 250px);
+            bottom: 0;
+            left: 20%;
+            animation: colorMix8 3s ease-in-out infinite;
+
+            @include rtl{
+                right: 20%;
+                left: auto;
+            }
+        }
+
+        &2{
+            @include circle($color:$green3, $opacity: 0.3, $blur: 250px);
+            bottom: 100px;
+            right: 0;
+            animation: colorMix4 3s ease-in-out infinite;
+
+            @include rtl{
+                right: auto;
+                left: 0;
+            }
+        }   
+    }
+    .single_feature{
+        &_icon{
+            height: 90px;
+            width: 90px;
+            border-radius: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+
+            @include lg{
+                height: 60px;
+                width: 60px;
+                margin-bottom: 20px;
+            }
+
+            @include mmd{
+                height: 50px;
+                width: 50px;
+                margin-bottom: 20px;
+            }
+
+            @include sm{
+                height: 50px;
+                width: 50px;
+                margin-bottom: 16px;
+            }
+            svg{
+                @include lg{
+                    height: 28px;
+                    width: 28px;
+                }
+
+                @include mmd{
+                    height: 22px;
+                    width: 22px;
+                }
+            }
+            &.gbg1{
+                background: linear-gradient(315.55deg, #EF4444 0%, #FF8989 92.87%);
+            }
+            &.gbg2{
+                background: linear-gradient(314.44deg, #0BF569 0%, #00C78B 91.08%);
+            }
+            &.gbg3{
+                background: linear-gradient(142.93deg, #FFED4A 4.3%, #F3B516 84.84%);
+            }
+            &.gbg4{
+                background: linear-gradient(314.44deg, #002CCA 0%, $violet 91.08%);
+            }
+
+            svg{
+                @include mmd{
+                    height: 28px;
+                    width: 28px;
+                }
+
+                @include sm{
+                    height: 24px;
+                    width: 24px;
+                }
+
+                @include ssm{
+                    height: 20px;
+                    width: 20px;
+                }
+
+                @include xsm{
+                    height: 18px;
+                    width: 18px;
+                }
+            }
+        }
+        &_title{
+            font-family: $font1;
+            color: $heading;
+            @include font-24;
+            margin-bottom: 16px;
+
+            @include lg{
+                margin-bottom: 12px;
+            }
+
+            @include mmd{
+                margin-bottom: 10px;
+            }
+        }
+        &_description{
+            @include text_ellipsis(2);
+            @include font-16;
+            font-weight: 400;
+            color: $paragraph;
+        }
+    }
+}

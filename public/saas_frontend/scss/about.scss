@@ -1,0 +1,439 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.about_section{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    position: relative;
+    overflow: hidden;
+
+    @include mmd{
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    @include sm{
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .graphics1{
+        position: absolute;
+        left: 40%;
+        transform: translateX(-40%);
+        top: -100px;
+        width: 500px;
+
+        @include rtl{
+            right: 40%;
+            left: auto;
+        }
+    }
+    &_img{
+        width: 100%;
+        border-radius: 17px;
+    }
+
+    h2{
+        color: $heading;
+        margin-bottom: 30px;
+        font-weight: 700;
+        font-family: $font1;
+        @include font-48;
+
+        @include mmd{
+            margin-bottom: 20px;
+        }
+
+        @include sm{
+            margin-bottom: 10px;
+        }
+    }
+
+    p{
+        color: $paragraph;
+        @include font-18;
+        font-weight: 400;
+        font-family: $font2;
+
+        &:not(:last-child){
+            margin-bottom: 40px;
+
+            @include mmd{
+                margin-bottom: 30px;
+            }
+
+            @include sm{
+                margin-bottom: 20px;
+            }
+        }
+    }
+
+    &_top{
+        .circle{
+            &1{
+                @include circle($color: $green2, $opacity: 0.3 );
+                left: 0%;
+                bottom: -100px;
+                animation: colorMix5 3s ease-in-out infinite;
+
+                @include rtl{
+                    right: 0%;  
+                    left: auto;
+                }
+            }
+            &2{
+                @include circle($color: $pink2, $opacity: 0.2 );
+                right: -30%;
+                bottom: 0;
+                animation: colorMix10 3s ease-in-out infinite;
+
+                @include rtl{
+                    left: -30%;  
+                    right: auto;
+                }
+            }
+        }
+        .gcircle{
+            &1{
+                @include gcircle($gcolor1: #54C1FF6B, $gcolor2: #ffffff, $opacity: 0.5, $percent1: 42%, $percent2: 0%);
+                left: calc(-30% + -693px);
+                top: 166px;
+
+                @include rtl{
+                    right: calc(-30% + -693px);
+                    left: auto;
+                }
+            }
+        }
+
+        .box{
+            background: $white40;
+            padding: 30px 45px 30px 28px;
+            border-radius: 17px;
+            border-top: 1px solid $border4;
+            backdrop-filter: blur(2px);
+            border: 1px solid $white;
+            -webkit-backdrop-filter: blur(4px);
+            backdrop-filter: blur(4px);
+            box-shadow: -1px -1px 2px 0px #D3A8FF40;
+            position: relative;
+            margin-bottom: 90px;
+
+            @include mmd{
+                margin-bottom: 60px;
+            }
+
+            @include sm{
+                margin-bottom: 30px;
+            }
+
+            @include mmd{
+                padding: 20px;
+            }
+        }
+    }
+    &_video{
+        position: relative;
+
+        .circle{
+
+            &1{
+                @include circle($color: $pink2, $opacity: 0.2 );
+                left: 0%;
+                bottom: -200px;
+                animation: colorMix10 3s ease-in-out infinite;
+
+                @include rtl{
+                    right: 0%;  
+                    left: auto;
+                }
+            }
+        }
+        img{
+            width: 100%;
+            border-radius: 20px;
+        }
+
+        &_link{
+            background: $white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translateX(-50%) translateY(-50%);
+            width: 152px;
+            height: 112px;
+            border-radius: 33px;
+            opacity: 95%;
+            box-shadow: 0px 1px 37px 6px #00000038;
+
+            @include mmd{
+                width: 100px;
+                height: 80px;
+                border-radius: 18px;
+            }
+
+            @include ssm{
+                width: 80px;
+                height: 65px;
+            }
+
+            .icon{
+                color: #FF5B5B;
+                fill: #FF5B5B;
+                width: 53px;
+                height: auto;
+
+                @include mmd{
+                    width: 26px;
+                }
+
+                @include ssm{
+                    width: 20px;
+                }
+            }
+        }
+    }
+    &_info{
+        padding-top: 60px;
+        padding-bottom: 60px;
+        position: relative;
+
+        .circle{
+            &1{
+                @include circle($color: $blue2, $opacity: 0.3 );
+                top: 50%;
+                transform: translateX(-50%);
+                animation: colorMix11 3s ease-in-out infinite;
+            }
+            &2{
+                @include circle($color: $blue2, $opacity: 0.3, $size: 504px );
+                left: 50%;
+                transform: translateX(-50%);
+                bottom: -50px;
+                animation: colorMix11 3s ease-in-out infinite;
+            }
+            &3{
+                @include circle($color: $green2, $opacity: 0.3 );
+                right: 10%;
+                top: 50%;
+                transform: translateY(-50%);
+                animation: colorMix5 3s ease-in-out infinite;
+                @include rtl{
+                    left: 10%;
+                    right: auto;
+                }
+            }
+        }
+        
+
+        img{
+            width: 100%;
+            object-fit: cover;
+        }
+
+        h2{
+            @include font-50;
+            font-weight: 800;
+            color: #2F2F2F;
+            font-family: $font1;
+        }
+
+        p{
+            @include font-20;
+            font-weight: 400;
+            color: $paragraph;
+            font-family: $font2;
+            margin-bottom: 40px;
+
+            @include mmd{
+                margin-bottom: 30px;
+            }
+
+            @include sm{
+                margin-bottom: 20px;
+            }
+        }
+
+        &_topics{
+            border-top: 1px solid $paragraph;
+            padding-top: 30px;
+            .single_topic{
+                display: flex;
+                align-items: center;
+
+                &:not(:last-child){
+                    margin-bottom: 26px;
+                }
+                .icon{
+                    background: $white;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 110px;
+                    height: 110px;
+                    border-radius: 16px;
+                    box-shadow: 0px 4px 15px 0px #0000001A;
+                    min-width: 110px;
+
+                    @include mmd{
+                        width: 80px;
+                        height: 80px;
+                        min-width: 80px;
+                    }
+                    @include msm{
+                        width: 60px;
+                        height: 60px;
+                        min-width: 60px;
+                    }
+
+                    img{
+                        height: 32px;
+                        width: 32px;
+                    }
+                }
+                .info{
+                    h4{
+                        @include font-30;
+                        font-weight: 700;
+                        color: #2F2F2F;
+                        font-family: $font1
+                    }
+                    p{
+                        @include font-20;
+                        font-weight: 400;
+                        color: $paragraph;
+                        font-family: $font2;
+                        margin-bottom: 0
+                    }
+                }
+            }
+        }
+    }
+    &_stats{
+        background: $white40;
+        padding: 50px 30px;
+        border-radius: 16px;
+        box-shadow: -1px -1px 2px 0px #D3A8FF40;
+        border: 1px solid $white;
+        margin-top: 60px;
+        margin-bottom: 60px;
+        position: relative;
+
+        @include mmd{
+            padding: 30px 20px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+
+        @include sm{
+            padding: 20px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        h2{
+            @include font-50;
+            font-weight: 800;
+            font-family: $font1;
+            text-align: center;
+            position: relative;
+            max-width: 70%;
+            margin-left: auto;
+            margin-right: auto;
+            padding-bottom: 60px;
+
+            @include mmd{
+                max-width: 100%;
+                padding-bottom: 40px;
+            }
+
+            &::after{
+                content: '';
+                position: absolute;
+                bottom: 10px;
+                height: 1px;
+                width: 90%;
+                background: $heading;
+                z-index: 9;
+                left: 50%;
+                transform: translateX(-50%);
+                bottom: 20px;
+            }
+        }
+        &_item{
+            .value{
+                @include font-50;
+                font-weight: 800;
+                font-family: $font1;
+                text-align: center;
+
+                &.yellow{
+                    color: #FDC66A;
+                }
+                &.red{
+                    color: #F76868;
+                }
+                &.green{
+                    color: #3ED8C7;
+                }
+                &.blue{
+                    color: #644AFF;
+                }
+            }   
+            .type{
+                @include font-20;
+                font-weight: 400;
+                font-family: $font1;
+                color: #808080;
+                text-align: center;
+            }
+        }
+
+        &_container{
+            .circle{
+
+                &1{
+                    @include circle($color: $pink2, $opacity: 0.2 );
+                    right: 0%;
+                    bottom: -150px;
+                    animation: colorMix8 3s ease-in-out infinite;
+
+                    @include rtl{
+                        left: 0%;  
+                        right: auto;
+                    }
+                }
+    
+                &2{
+                    @include circle($color: $green2, $opacity: 0.3 );
+                    left: 20%;
+                    bottom: -100px;
+                    animation: colorMix5 3s ease-in-out infinite;
+
+                    @include rtl{
+                        right: 20%;  
+                        left: auto;
+                    }
+                }
+            }
+            .gcircle{
+                &1{
+                    @include gcircle($gcolor1: #54C1FF6B, $gcolor2: #ffffff, $opacity: 0.5, $percent1: 42%, $percent2: 0%);
+                    left: calc(0% + -693px);
+                    top: 166px;
+
+                    @include rtl{
+                        right: calc(0% + -693px);
+                        left: auto;
+                    }
+                }
+            }
+        }
+
+    }
+}

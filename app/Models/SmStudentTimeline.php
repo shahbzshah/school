@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class SmStudentTimeline extends Model
+{
+    use HasFactory;
+    use \App\Models\Concerns\ScopedByTenant;
+
+    protected $casts = [
+        'id' => 'integer',
+        'date' => 'string',
+        'title' => 'string',
+        'description' => 'string',
+        'file' => 'string',
+        'created_at' => 'string',
+    ];
+}
+

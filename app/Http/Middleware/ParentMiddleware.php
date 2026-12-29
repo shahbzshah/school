@@ -1,0 +1,38 @@
+<?php
+
+namespace App\Http\Middleware;
+
+use App\User;
+use Closure;
+use Illuminate\Support\Facades\Session;
+
+class ParentMiddleware
+{
+    /**
+     * Handle an incoming request.
+     *
+     * @param  \Illuminate\Http\Request  $request
+     * @return mixed
+     */
+    public function handle($request, Closure $next)
+    {
+        if (User::checkAuth() === false || User::checkAuth() === null) {
+            return redirect()->route('system.config');
+        }
+
+        if (session_status() !== PHP_SESSION_ACTIVE) {
+            session_start();
+        }
+        $role_id = Session::get('role_id');
+        if ($role_id === 3) {
+            return $next($request);
+        }
+
+        if ($role_id) {
+            return redirect('dashboard');
+        }
+
+        return redirect('login');
+
+    }
+}

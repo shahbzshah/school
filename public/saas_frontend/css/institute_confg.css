@@ -1,0 +1,213 @@
+.institute_confg_section {
+  position: relative;
+  overflow: hidden;
+}
+
+.institute_confg_section .circle1 {
+  width: 634px;
+  height: 634px;
+  background-color: var(--system-pink2, #FF25A8);
+  border-radius: 100%;
+  -webkit-filter: blur(150px);
+  filter: blur(150px);
+  opacity: 0.2;
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  top: 70px;
+  animation: colorMix10 3s ease-in-out infinite;
+}
+
+html[dir="rtl"] .institute_confg_section .circle1 {
+  right: auto;
+  left: 0;
+}
+
+.institute_confg_section .circle2 {
+  width: 634px;
+  height: 634px;
+  background-color: var(--system-blue2, #2596FF);
+  border-radius: 100%;
+  -webkit-filter: blur(150px);
+  filter: blur(150px);
+  opacity: 0.2;
+  position: absolute;
+  z-index: 1;
+  left: 234px;
+  top: 1092px;
+  animation: colorMix11 3s ease-in-out infinite;
+}
+
+html[dir="rtl"] .institute_confg_section .circle2 {
+  right: 234px;
+  left: auto;
+}
+
+.institute_confg_section .circle3 {
+  width: 634px;
+  height: 634px;
+  background-color: var(--system-pink2, #FF25A8);
+  border-radius: 100%;
+  -webkit-filter: blur(150px);
+  filter: blur(150px);
+  opacity: 0.2;
+  position: absolute;
+  z-index: 1;
+  left: 0%;
+  bottom: 0px;
+  animation: colorMix10 3s ease-in-out infinite;
+}
+
+html[dir="rtl"] .institute_confg_section .circle3 {
+  right: 0%;
+  left: auto;
+}
+
+.institute_confg_section .circle4 {
+  width: 634px;
+  height: 634px;
+  background-color: var(--system-green2, #00BC78);
+  border-radius: 100%;
+  -webkit-filter: blur(150px);
+  filter: blur(150px);
+  opacity: 0.2;
+  position: absolute;
+  z-index: 1;
+  right: 262px;
+  bottom: 286px;
+  animation: colorMix5 3s ease-in-out infinite;
+}
+
+html[dir="rtl"] .institute_confg_section .circle4 {
+  left: 262px;
+  right: auto;
+}
+
+.institute_confg_section .gcircle1 {
+  width: 1070px;
+  height: 1070px;
+  background: linear-gradient(180deg, #54C1FF6B 0%, #ffffff 100%);
+  border-radius: 100%;
+  -webkit-filter: blur(150px);
+  filter: blur(150px);
+  opacity: 0.5;
+  position: absolute;
+  z-index: 1;
+  left: -693px;
+  top: 166px;
+}
+
+html[dir="rtl"] .institute_confg_section .gcircle1 {
+  right: -693px;
+  left: auto;
+}
+
+.institute_confg_section .container {
+  z-index: 2;
+  position: relative;
+}
+
+.institute_confg_box {
+  background: var(--system-white30, rgba(255, 255, 255, 0.3));
+  box-shadow: 0px 17px 44px 0px #B3B3B340;
+  border: 1px solid var(--system-white, #FFFFFF);
+  border-radius: 30px;
+  padding: 80px;
+}
+
+@media only screen and (min-width: 991px) and (max-width: 1279px) {
+  .institute_confg_box {
+    padding: 60px;
+  }
+}
+
+@media only screen and (min-width: 767px) and (max-width: 991px) {
+  .institute_confg_box {
+    padding: 40px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .institute_confg_box {
+    padding: 30px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .institute_confg_box {
+    padding: 20px;
+  }
+}
+
+.institute_confg_submit {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.institute_confg_submit a {
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 700;
+  font-family: var(--system-font2, "Inter");
+  color: var(--system-white, #FFFFFF);
+  background: #242331;
+  border-radius: 8px;
+  min-height: 65px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 240px;
+  transition: all .3s ease-in-out;
+}
+
+@media only screen and (min-width: 1439px) and (max-width: 1580px) {
+  .institute_confg_submit a {
+    font-size: 18px;
+    line-height: 30px;
+  }
+}
+
+@media only screen and (min-width: 1279px) and (max-width: 1439px) {
+  .institute_confg_submit a {
+    font-size: 18px;
+    line-height: 30px;
+  }
+}
+
+@media only screen and (min-width: 991px) and (max-width: 1279px) {
+  .institute_confg_submit a {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media only screen and (min-width: 767px) and (max-width: 991px) {
+  .institute_confg_submit a {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .institute_confg_submit a {
+    font-size: 14px;
+    line-height: 21px;
+  }
+}
+
+@media only screen and (max-width: 413px) {
+  .institute_confg_submit a {
+    font-size: 13px;
+    line-height: 21px;
+  }
+}
+
+@media only screen and (max-width: 991px) {
+  .institute_confg_submit a {
+    min-height: 45px;
+  }
+}
+
+.institute_confg_submit a:hover {
+  background: var(--system-secondary, #0E76F5);
+}

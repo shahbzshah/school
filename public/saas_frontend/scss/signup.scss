@@ -1,0 +1,415 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.signup_section {
+    background: linear-gradient(108.77deg, #FDF9EE 1.34%, #C8F5FF 46.2%, #FFD9E9 91.06%);
+    min-height: 100vh;
+    width: 100%;
+    padding-top: 120px;
+    padding-bottom: 150px;
+    overflow: hidden;
+
+    input {
+        border-color: #CDBEE0 !important;
+        @include font-14;
+    }
+
+    @include xxl {
+        padding-top: 100px;
+        padding-bottom: 110px;
+    }
+
+    @include xl {
+        padding-top: 80px;
+        padding-bottom: 100px;
+    }
+
+    @include lg {
+        padding-top: 60px;
+        padding-bottom: 80px;
+    }
+
+    @include mmd {
+        padding-top: 50px;
+        padding-bottom: 70px;
+    }
+
+    .content {
+        position: relative;
+        width: 788px;
+        margin: auto;
+        // overflow: hidden;
+
+        @include sm {
+            width: 520px;
+        }
+
+        @include msm {
+            width: calc(100%);
+            padding: 0 20px;
+        }
+
+        .gcircle {
+            &1 {
+                @include gcircle($size: 583px, $gcolor1: #54C1FF6B, $gcolor2: #ffffff, $deg: 180deg, $redius: 100%, $blur: 150px, $opacity: 0.5, $percent1: 42%, $percent2: 0%);
+                left: -280px;
+                bottom: 0px;
+
+                @include rtl {
+                    right: -280px;
+                    left: auto;
+                }
+            }
+
+            &2 {
+                @include gcircle($size: 613px, $gcolor1: #9039FF, $gcolor2: #ffffff, $deg: 180deg, $redius: 100%, $blur: 150px, $opacity: 0.3, $percent1: 32.93%, $percent2: 120.98%);
+                right: -280px;
+                top: 166px;
+
+                @include rtl {
+                    left: -280px;
+                    right: auto;
+                }
+            }
+        }
+    }
+
+    .domain_input {
+        gap: 8px;
+        background: $white;
+        box-shadow: 0px 4px 10px 0px #0000001A;
+        padding: 28px;
+        border-radius: 12px;
+        flex-wrap: wrap;
+
+        @include sm{
+            padding: 20px;
+        }
+
+        @media (max-width: 576px){
+            input{
+                width: 70px;
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+        }
+
+        .start,
+        .end {
+            font-weight: 600;
+            @include font-16;
+            color: $footer-btn;
+        }
+
+        input {
+            flex-grow: 1;
+            border: 1px solid #CDBEE0;
+            height: 44px;
+            border-radius: 12px;
+
+            @include mmd {
+                height: 40px;
+            }
+
+            @include sm {
+                height: 36px;
+            }
+        }
+    }
+
+    .domain_status {
+        gap: 6px;
+        // box-shadow: 0px 4px 10px 0px #0000001A;
+        border-radius: 12px;
+        // padding: 12px;
+        // background: $white;
+        width: fit-content;
+        max-width: 100%;
+
+        .icon {
+            width: 22px;
+            height: 22px;
+            min-width: 22px;
+            border-radius: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            svg {
+                width: 14px;
+                color: $white;
+            }
+        }
+
+        span {
+            font-weight: 400;
+            line-height: 1;
+            @include font-14;
+        }
+
+        &.available {
+            .icon {
+                background: #16B464;
+                border: 2px solid #34C77D;
+            }
+
+            span {
+                color: #16B464;
+            }
+        }
+
+        &.unavailable {
+            .icon {
+                background: #FF0000;
+                border: 2px solid #FF4D4D;
+            }
+
+            span {
+                color: #FF0000;
+            }
+        }
+    }
+
+    .form-label{
+        margin-bottom: 8px;
+    }
+
+    form {
+        background: $white50;
+        padding: 60px;
+        border: 1px solid $white;
+        margin: 0 auto;
+        border-radius: 17px;
+        z-index: 3;
+        position: relative;
+
+        @include xxl {
+            padding: 40px 50px;
+        }
+
+        @include xl {
+            padding: 35px 40px;
+        }
+
+        @include lg {
+            padding: 30px 40px;
+        }
+
+        @include mmd {
+            padding: 20px 30px;
+        }
+
+        .header {
+            .logo {
+                height: 50px;
+                margin-bottom: 30px;
+
+                @include xxl {
+                    margin-bottom: 20px;
+                }
+
+                @include xl {
+                    margin-bottom: 20px;
+                }
+
+                @include lg {
+                    margin-bottom: 20px;
+                }
+
+                @include mmd {
+                    margin-bottom: 10px;
+                }
+            }
+
+            .title {
+                @include font-30;
+                font-family: $font2;
+                font-weight: 700;
+                color: $heading;
+                margin-bottom: 10px;
+            }
+
+            p {
+                @include font-18;
+                font-family: $font2;
+                font-weight: 400;
+                color: $paragraph;
+                margin-bottom: 40px;
+
+                @include xxl {
+                    margin-bottom: 30px;
+                }
+
+                @include xl {
+                    margin-bottom: 20px;
+                }
+
+                @include lg {
+                    margin-bottom: 15px;
+                }
+
+                @include mmd {
+                    margin-bottom: 10px;
+                }
+            }
+        }
+
+        .form_submit_btn {
+            background: $btn_bg1;
+            border-radius: 6px;
+            height: 56px;
+
+            @include mmd {
+                height: 40px;
+            }
+        }
+
+        .form-footer {
+            color: $heading;
+            @include font-16;
+            font-weight: 500;
+            font-family: $font2;
+            margin-top: 46px;
+
+            @include xxl {
+                margin-top: 30px;
+            }
+
+            @include xl {
+                margin-top: 28px;
+            }
+
+            @include lg {
+                margin-top: 24px;
+            }
+
+            @include mmd {
+                margin-top: 20px;
+            }
+
+            a {
+                color: $btn_bg1;
+
+                &:hover {
+                    text-decoration: underline !important;
+                    text-underline-offset: 6px;
+                }
+            }
+        }
+
+        .form-control {
+            max-width: 100%;
+            border-radius: 8px;
+            background: transparent;
+        }
+    }
+}
+
+/* signup status */
+
+.status_btn_primary,
+.status_btn_secondary {
+    height: 44px;
+    border-radius: 6px;
+}
+
+.status_btn_primary {
+    background: var(--system-btn-bg1, #6F3DFF);
+}
+
+.status_btn_secondary {
+    background: var(--system-btn-bg2, #FF9248);
+}
+
+.signup_section{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.registration_status_wrapper{
+    background: #ffffff;
+    padding: 60px 60px;
+    border-radius: 10px;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+@media (max-width: 991px){
+    .registration_status_wrapper{
+        background: #ffffff;
+        padding: 20px 20px;
+        border-radius: 10px;
+        max-width: 100%;
+    }
+}
+
+.registration_status_wrapper .header{
+    color: #000;
+}
+
+.registration_status_wrapper .header img{
+    margin-bottom: 30px;
+}
+
+.plan-info {
+    width: 100%;
+    margin: 22px 0px;
+    background: var(--system-btn-bg1, #6F3DFF);
+    padding: 8px 9px;
+    border-radius: 6px;
+}
+
+.plan-info .plan-text{
+   color: #FFF;
+   width: 100%;
+   display: flex;
+   justify-content: start;
+}
+
+.plan-info .plan-text span {
+    display: block;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #FFF;
+    color: var(--system-btn-bg1, #6F3DFF);
+    text-align: center;
+    margin-right: 10px;
+}
+
+.select2-container--default .select2-selection--single{
+  background: transparent !important;
+}
+
+.school-attribute {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    margin-bottom: 8px;
+}
+.school-attribute div:first-child {
+    width: 20%;
+}
+
+.school-attribute div:last-child {
+    margin-left: 13px;
+}
+
+
+// select 2
+.select2-container--default .select2-results__option--highlighted[aria-selected]{
+    background: var(--system-btn-bg1, #6F3DFF);
+    color: $white;
+}
+
+.select2-results__option{
+    color: #444;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: var(--system-btn-bg1, #6F3DFF)
+}

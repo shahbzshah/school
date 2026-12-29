@@ -1,0 +1,200 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+.feature {
+    &_section {
+        padding-top: 90px;
+        position: relative;
+        overflow: hidden;
+
+        @include lg{
+            padding-top: 70px;
+        }
+
+        @include mmd{
+            padding-top: 50px;
+        }
+        .circle {
+            &1 {
+                @include circle($color: $green2, $opacity: 0.3);
+                left: 98px;
+                top: 50%;
+                transform: translateY(-50%);
+                animation: colorMix5 3s ease-in-out infinite;
+                @include rtl {
+                    right: 98px;
+                    left: auto;
+                }
+            }
+            &2 {
+                @include circle($opacity: 0.3);
+                right: 150px;
+                top: 120px;
+                animation: colorMix1 3s ease-in-out infinite;
+                @include rtl {
+                    right: auto;
+                    left: 150px;
+                }
+            }
+            &3 {
+                @include circle($color: $blue5, $opacity: 0.3);
+                left: 888px;
+                bottom: 20px;
+                animation: colorMix2 3s ease-in-out infinite;
+                @include rtl {
+                    right: 888px;
+                    left: auto;
+                }
+            }
+        }
+        .element1 {
+            position: absolute;
+            left: -80px;
+            bottom: 150px;
+            z-index: -1;
+            @include rtl {
+                right: -80px;
+                left: auto;
+            }
+        }
+        .element2 {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            z-index: -1;
+            transform: translateY(-50%);
+            max-width: 525px;
+            @include rtl {
+                right: auto;
+                left: 0;
+            }
+        }
+        .view_all_btn {
+            margin: 0 auto;
+            width: fit-content;
+            a {
+                display: inline-block;
+                background: $white;
+                color: $paragraph;
+                min-height: 60px;
+                min-width: 200px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-top: 65px;
+                box-shadow: 0px 4px 57px 0px #0000001A;
+                @include font-20;
+                font-weight: 500;
+
+                @include mmd{
+                    min-height: 40px;
+                    min-width: 150px;
+                }
+            }
+            &:hover {
+                a {
+                    background: $heading;
+                    color: $white;
+                }
+            }
+        }
+    }
+    &_container {
+        &_item {
+            background: $white30;
+            border: 1px solid $white50;
+            padding: 30px;
+            border-radius: 8px;
+            backdrop-filter: blur(3px);
+            @include transition;
+            &:hover {
+                opacity: 0.6;
+            }
+            &_icon {
+                margin-bottom: 34px;
+                border-radius: 8px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                @include lg {
+                    margin-bottom: 20px;
+                }
+                @include mmd {
+                    margin-bottom: 15px;
+                }
+                height: 56px;
+                width: 56px;
+                svg,
+                img {
+                    height: 24px;
+                    width: 24px;
+                }
+                @include lg {
+                    height: 40px;
+                    width: 40px;
+                    svg,
+                    img {
+                        height: 20px;
+                        width: 20px;
+                    }
+                }
+                @include mmd {
+                    height: 34px;
+                    width: 34px;
+                    svg,
+                    img {
+                        height: 16px;
+                        width: 16px;
+                    }
+                }
+                svg {
+                    color: white;
+                }
+                &.bg1 {
+                    background: linear-gradient(315.55deg, #EF4444 0%, #FF8989 92.87%);
+                }
+                &.bg2 {
+                    background: linear-gradient(318.24deg, #3B82F6 0%, #86B4FF 94.95%);
+                }
+                &.bg3 {
+                    background: linear-gradient(314.44deg, #F59E0B 0%, #FFD285 91.08%);
+                }
+                &.bg4 {
+                    background: linear-gradient(314.44deg, #14B8A6 0%, #48DFCE 91.08%);
+                }
+                &.bg5 {
+                    background: linear-gradient(315.55deg, #C344EF 0%, #89C6FF 92.87%);
+                }
+                &.bg6 {
+                    background: linear-gradient(318.24deg, #E73BF6 0%, #FF8686 94.95%);
+                }
+                &.bg7 {
+                    background: linear-gradient(314.44deg, #0BF569 0%, #00C78B 91.08%);
+                }
+                &.bg8 {
+                    background: linear-gradient(314.44deg, #002CCA 0%, $violet 91.08%);
+                }
+            }
+            &_title {
+                h2 {
+                    @include font-20;
+                    letter-spacing: 0.2px;
+                    font-family: $font1;
+                    color: $heading;
+                    font-weight: 700;
+                }
+            }
+            &_description {
+                p {
+                    @include font-15;
+                    letter-spacing: 0.3px;
+                    font-family: $font1;
+                    color: $paragraph2;
+                    line-height: 1.6!important;
+                    font-weight: 400;
+                    @include text_ellipsis(3);
+                }
+            }
+        }
+    }
+}

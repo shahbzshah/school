@@ -1,0 +1,130 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.institute {
+    &_confg {
+        &_section {
+            position: relative;
+            overflow: hidden;
+
+            .circle {
+                &1 {
+                    @include circle($color: $pink2, $opacity: 0.2);
+                    right: 0;
+                    top: 70px;
+                    animation: colorMix10 3s ease-in-out infinite;
+
+                    @include rtl {
+                        right: auto;
+                        left: 0;
+                    }
+                }
+
+                &2 {
+                    @include circle($color: $blue2, $opacity: 0.2);
+                    left: 234px;
+                    top: 1092px;
+                    animation: colorMix11 3s ease-in-out infinite;
+
+                    @include rtl {
+                        right: 234px;
+                        left: auto;
+                    }
+                }
+
+                &3 {
+                    @include circle($color: $pink2, $opacity: 0.2);
+                    left: 0%;
+                    bottom: 0px;
+                    animation: colorMix10 3s ease-in-out infinite;
+
+                    @include rtl {
+                        right: 0%;
+                        left: auto;
+                    }
+                }
+
+                &4 {
+                    @include circle($color: $green2, $opacity: 0.2);
+                    right: 262px;
+                    bottom: 286px;
+                    animation: colorMix5 3s ease-in-out infinite;
+
+                    @include rtl {
+                        left: 262px;
+                        right: auto;
+                    }
+                }
+            }
+
+            .gcircle1 {
+                @include gcircle;
+                left: -693px;
+                top: 166px;
+
+                @include rtl {
+                    right: -693px;
+                    left: auto;
+                }
+            }
+
+            .container{
+                z-index: 2;
+                position: relative;
+            }
+        }
+
+        &_box {
+            background: $white30;
+            box-shadow: 0px 17px 44px 0px #B3B3B340;
+            border: 1px solid $white;
+            border-radius: 30px;
+            padding: 80px;
+
+            @include lg{
+                padding: 60px;
+            }
+
+            @include md{
+                padding: 40px;
+            }
+
+            @include sm{
+                padding: 30px;
+            }
+
+            @include msm{
+                padding: 20px;
+            }
+        }
+
+        &_submit {
+            text-align: center;
+            margin-top: 100px;
+
+            a {
+                @include font-18;
+                font-weight: 700;
+                font-family: $font2;
+                color: $white;
+                background: #242331;
+                border-radius: 8px;
+                min-height: 65px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-width: 240px;
+                @include transition;
+
+                @include mmd{
+                    min-height: 45px;
+                }
+
+                &:hover {
+                    background: $secondary;
+                }
+            }
+        }
+    }
+}

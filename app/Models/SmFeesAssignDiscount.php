@@ -1,0 +1,28 @@
+<?php
+
+namespace App\Models;
+
+use App\Scopes\StatusAcademicSchoolScope;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class SmFeesAssignDiscount extends Model
+{
+    use HasFactory;
+    use \App\Models\Concerns\ScopedByTenant;
+
+    protected $guarded = ['id'];
+
+    public function feesDiscount()
+    {
+        return $this->belongsTo(SmFeesDiscount::class, 'fees_discount_id', 'id');
+    }
+
+    protected static function boot()
+    {
+        parent::boot();
+
+        static::addGlobalScope(new StatusAcademicSchoolScope);
+    }
+}
+

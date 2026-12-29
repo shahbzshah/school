@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="/public/modules/pdf/build/css/flipbook.min.css">
+    <script src="/public/backEnd/vendors/js/jquery-3.2.1.min.js"></script>
+    <script src="/public/modules/pdf/build/js/flipbook.min.js"></script>
+</head>
+<body>
+<div id="container"></div>
+<script>
+jQuery(document).ready(function () {
+    jQuery("#container").flipBook({
+        pdfUrl: '/public/uploads/pdfItem/pdf-4cebebe81648ed65e77456bde984c939.pdf',
+        assets: {
+            preloader: '/public/modules/pdf/build/assets/images/preloader.jpg',
+            flipMp3: '/public/modules/pdf/build/assets/mp3/turnPage.mp3',
+            spinner: '/public/modules/pdf/build/assets/images/spinner.gif',
+            backgroundMp3: '/public/modules/pdf/build/assets/mp3/background.mp3'
+        },
+        btnPrint: {enabled: false},
+        btnDownloadPages: {enabled: false},
+        btnDownloadPdf: {enabled: false},
+        btnSound: {enabled: false},
+        btnViewPdf: {enabled: false},
+        btnShare: {enabled: false},
+        btnTools: {enabled: false},
+        btnExpanHideOnMobile: {enabled: false}
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.mb-70{
+    margin-bottom: 70px;
+
+    @include lg{
+        margin-bottom: 50px;
+    }
+
+    @include md{
+        margin-bottom: 40px;
+    }
+
+    @include sm{
+        margin-bottom: 30px;
+    }
+}
+
+.otp_section {
+    background: linear-gradient(108.77deg, #FDF9EE 1.34%, #C8F5FF 46.2%, #FFD9E9 91.06%);
+    min-height: 100vh;
+    width: 100%;
+    padding-top: 120px;
+    padding-bottom: 150px;
+    overflow: hidden;
+
+    input {
+        border-color: #CDBEE0 !important;
+        @include font-14;
+        text-align: center;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 1;
+        text-align: center;
+        color: #797979!important;
+    }
+
+    @include xxl {
+        padding-top: 100px;
+        padding-bottom: 110px;
+    }
+
+    @include xl {
+        padding-top: 80px;
+        padding-bottom: 100px;
+    }
+
+    @include lg {
+        padding-top: 60px;
+        padding-bottom: 80px;
+    }
+
+    @include mmd {
+        padding-top: 50px;
+        padding-bottom: 70px;
+    }
+
+    .content {
+        position: relative;
+        width: 788px;
+        margin: auto;
+        // overflow: hidden;
+
+        @include sm {
+            width: 520px;
+        }
+
+        @include msm {
+            width: calc(100%);
+            padding: 0 20px;
+        }
+
+        .gcircle {
+            &1 {
+                @include gcircle($size: 583px, $gcolor1: #54C1FF6B, $gcolor2: #ffffff, $deg: 180deg, $redius: 100%, $blur: 150px, $opacity: 0.5, $percent1: 42%, $percent2: 0%);
+                left: -280px;
+                bottom: 0px;
+
+                @include rtl {
+                    right: -280px;
+                    left: auto;
+                }
+            }
+
+            &2 {
+                @include gcircle($size: 613px, $gcolor1: #9039FF, $gcolor2: #ffffff, $deg: 180deg, $redius: 100%, $blur: 150px, $opacity: 0.3, $percent1: 32.93%, $percent2: 120.98%);
+                right: -280px;
+                top: 166px;
+
+                @include rtl {
+                    left: -280px;
+                    right: auto;
+                }
+            }
+        }
+    }
+
+    form {
+        background: $white50;
+        padding: 60px;
+        border: 1px solid $white;
+        margin: 0 auto;
+        border-radius: 17px;
+        z-index: 3;
+        position: relative;
+
+        @include xxl {
+            padding: 40px 50px;
+        }
+
+        @include xl {
+            padding: 35px 40px;
+        }
+
+        @include lg {
+            padding: 30px 40px;
+        }
+
+        @include mmd {
+            padding: 20px 30px;
+        }
+
+        .header {
+            .logo {
+                height: 50px;
+                margin-bottom: 56px;
+
+                @include xxl {
+                    margin-bottom: 30px;
+                }
+
+                @include xl {
+                    margin-bottom: 20px;
+                }
+
+                @include lg {
+                    margin-bottom: 20px;
+                }
+
+                @include mmd {
+                    margin-bottom: 10px;
+                }
+            }
+
+            .title {
+                @include font-30;
+                font-family: $font2;
+                font-weight: 700;
+                color: $heading;
+                margin-bottom: 10px;
+            }
+
+            p {
+                @include font-18;
+                font-family: $font2;
+                font-weight: 400;
+                color: $paragraph;
+                margin-bottom: 40px;
+
+                @include xxl {
+                    margin-bottom: 30px;
+                }
+
+                @include xl {
+                    margin-bottom: 20px;
+                }
+
+                @include lg {
+                    margin-bottom: 15px;
+                }
+
+                @include mmd {
+                    margin-bottom: 10px;
+                }
+            }
+        }
+
+        .form_submit_btn {
+            background: $btn_bg1;
+            border-radius: 6px;
+            height: 56px;
+            @include font-18;
+            font-weight: 700;
+
+            @include mmd {
+                height: 40px;
+            }
+        }
+
+        .form-footer {
+            color: $heading;
+            @include font-24;
+            font-weight: 500;
+            font-family: $font2;
+            margin-top: 40px;
+
+            @include xxl {
+                margin-top: 30px;
+            }
+
+            @include xl {
+                margin-top: 28px;
+            }
+
+            @include lg {
+                margin-top: 24px;
+            }
+
+            @include mmd {
+                margin-top: 20px;
+            }
+
+            a {
+                color: $btn_bg1;
+
+                &:hover {
+                    text-decoration: underline !important;
+                    text-underline-offset: 6px;
+                }
+            }
+        }
+
+        .form-control {
+            max-width: 78px;
+            border-radius: 8px;
+            background: transparent;
+        }
+    }
+}

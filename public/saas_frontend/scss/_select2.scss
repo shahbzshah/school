@@ -1,0 +1,62 @@
+span.select2-selection, .select2-dropdown,.select2.select2-container {
+    min-height: 40px;
+    min-width: 245px;
+
+    @include lg{
+        min-width: 140px;
+    }
+
+    @include mmd{
+        min-width: 120px;
+    }
+}
+
+.select2-selection__rendered{
+    height: 100%;
+    display: flex !important;
+    align-items: center;
+
+    @include mmd{
+        font-size: 12px;
+    }
+}
+
+.select2-selection__arrow{
+    height: 100%!important;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected] {
+    background-color: $secondary;
+    color: $white;
+}
+
+// Default Select
+
+.default_select  + .select2{
+    max-width: 100%;
+    width: 100%;
+}
+
+.default_select  + .select2 span.select2-selection {
+    height: 50px!important;
+    border-radius: 12px!important;
+    padding: 0 15px;
+
+    @include mmd{
+        height: 40px!important;
+        border-radius: 6px!important;
+    }
+}
+
+.default_select  + .select2 .select2-selection__rendered {
+    padding: 0!important;
+}
+
+.default_select  + .select2 .select2-selection__arrow{
+    right: 10px!important;
+
+    @include rtl{
+        left: 10px!important;
+        right: auto!important;
+    }
+}

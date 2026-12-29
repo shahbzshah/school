@@ -1,0 +1,445 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+// Home page pricing section
+
+.pricing_section{
+    position: relative;
+    overflow: hidden;
+
+    .bg_graphics{
+        position: absolute;
+        left: 0;
+        bottom: 0;
+
+        @include rtl{
+            right: 0;
+            left: auto;
+        }
+    }
+    .circle{
+        &1{
+            @include circle($color: $pink3, $opacity: 0.3);
+            bottom: 10px;
+            left: 10px;
+            animation: colorMix3 3s ease-in-out infinite;
+
+            @include rtl{
+                right: 10px;
+                left: auto;
+            }
+        }
+
+        &2{
+            @include circle($color:$blue5, $opacity: 0.3);
+            left: 50%;
+            bottom: 50px;
+            transform: translateX(-50%);
+            animation: colorMix7 3s ease-in-out infinite;
+
+            @include rtl{
+                right: 50%;
+                left: auto;
+            }
+        }
+        &3{
+            @include circle($color: $green2, $opacity: 0.3);
+            top: 60px;
+            right: 98px;
+            animation: colorMix5 3s ease-in-out infinite;
+
+            @include rtl{
+                right: auto;
+                left: 98px;
+            }
+
+        }
+    }
+    .nav-pills{
+        background: $white;
+        width: fit-content;
+        padding: 4px;
+        border-radius: 100px;
+        border: 1px solid $border3;
+
+        .nav-link{
+            border-radius: 100px!important;
+            color: #A1A1AA;
+            @include font-14;
+            font-family: $font2;
+            font-weight: 600;
+
+            &.active{
+                background: $heading;
+                color: $white;
+            }
+        }
+    }
+    &_card{
+        background: $white40;
+        padding: 10px;
+        border-radius: 8px;
+        border-top: 2px solid $border4;
+        backdrop-filter: blur(2px);
+        padding-bottom: 20px;
+
+        &.type1{
+            border-top: 2px solid $gray;
+            .pricing_section_card_header{
+                background: linear-gradient(115.57deg, $black 15.15%, #A0A4A9 99.02%);
+            }
+            .pricing_section_card_footer{
+                button{
+                    background: $dark;
+
+                    &:hover{
+                        background: $black;
+                    }
+                }
+            }
+        }
+        &.type2{
+            border-top: 2px solid $yellow;
+            .pricing_section_card_header{
+                background: linear-gradient(115.57deg, #FF7121 15.15%, #FCC63C 99.02%);
+            }
+            .pricing_section_card_footer{
+                button{
+                    background: $yellow;
+
+                    &:hover{
+                        background: #FF7121;
+                    }
+                }
+            }
+        }
+        &.type3{
+            border-top: 2px solid $blue;
+            .pricing_section_card_header{
+                background: linear-gradient(115.57deg, #0852FF 15.15%, #5BB0FF 99.02%);
+            }
+            .pricing_section_card_footer{
+                button{
+                    background: $blue;
+
+                    &:hover{
+                        background: #0852FF;
+                    }
+                }
+            }
+        }
+        &.type4{
+            border-top: 2px solid $green;
+            .pricing_section_card_header{
+                background: linear-gradient(115.57deg, #13DA92 15.15%, #00A07A 99.02%);
+            }
+            .pricing_section_card_footer{
+                button{
+                    background: $green;
+
+                    &:hover{
+                        background: #13DA92;
+                    }
+                }
+            }
+        }
+
+        &_header{
+            padding: 10px 20px;
+            border-radius: 7px;
+            margin-bottom: 40px;
+
+            h3{
+                @include font-20;
+                font-family: $font2;
+                font-weight: 700;
+                color: $white;
+            }
+
+            p{
+                @include font-14;
+                font-family: $font2;
+                font-weight: 700;
+                color: $white;  
+            }
+        }
+        &_body{
+            padding-left: 15px;
+            padding-right: 15px;
+            .price{
+                h2{
+                    font-size: 36px;
+                    line-height: 42px;
+                    font-weight: 700;
+                    font-family: $font2;
+                    color: $heading;
+                    sub{
+                        font-size: 12px;
+                        line-height: 14px;
+                        font-weight: 400;
+                        font-family: $font2;
+                        color: #18181B;
+                    }
+                }
+            }
+            h4{
+                font-size: 16px;
+                font-weight: 600;
+                font-family: $font2;
+                line-height: 18px;
+                color: #18181B; 
+            }
+
+            ul{
+                li{
+                    font-size: 14px;
+                    font-weight: 400;
+                    font-family: $font2;
+                    line-height: 18px;
+                    display: flex;
+                    align-items: center;
+                    gap: 16px;
+                    
+                    &::before{
+                        content: url('../img/icons/checkmark.svg');
+                        width: 24px;
+                    }
+
+                    &:not(:last-child){
+                        margin-bottom: 20px;
+                    }
+                }
+            }
+        }
+        &_footer{
+            padding-left: 15px;
+            padding-right: 15px;
+            button{
+                width: 100%;
+                background: #A1A1AA;
+                color: $white;
+                padding: 12px 20px 12px 20px;
+                border-radius: 4px;
+                font-size: 16px;
+                line-height: 18px;
+                font-weight: 600;
+                font-family: $font2;
+                margin-top: 40px;
+                border: 0;
+            }
+        }
+    }
+}
+
+// Pricing comparison table
+
+.pricing_table{
+    &_section{
+        position: relative;
+        overflow: hidden;
+        &_content{
+            background: #EBDEFC;
+            padding-top: 60px;
+            padding-bottom: 60px;
+            z-index: 1;
+
+            @include mmd{
+                padding-top: 40px;
+                padding-bottom: 40px;
+            }
+
+            .container{
+                position: relative;
+            }
+        }
+
+        .container{
+            background: $white30;
+            border-radius: 20px;
+            border: 1px solid $white70;
+            z-index: 2;
+            padding: 20px;
+        }
+
+        &_header{
+            border-bottom: 1px solid $paragraph;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+        .title_area{
+            h2{
+                @include font-32;
+                color: $heading;
+                font-family: $font2;
+                font-weight: 700;
+            }
+            p{
+                @include font-18;
+                color: $heading;
+                font-family: $font2;
+                font-weight: 400;
+                margin-bottom: 0;
+            }
+        }
+
+        .offer{
+            @include font-12;
+            font-family: $font2;
+            font-weight: 500;
+            color: #2563EB;
+        }
+
+        &_title {
+            border-radius: 8px;
+            h3{
+                @include font-20;
+                font-family: $font2;
+                font-weight: 700;
+                color: $white;
+                padding: 12.5px
+            }
+
+            &.type1{
+                background-color: $pricing-section1;
+            }
+            &.type2{
+                background-color: $pricing-section2;
+            }
+            &.type3{
+                background-color: $pricing-section3;
+            }
+        }
+        &_comparison{
+            background: none;
+            thead{
+                position: relative;
+                z-index: 1;
+                tr{
+                    th{
+                        background: none;
+                    }
+                }
+            }
+            tbody{
+                tr{
+                    td{
+                        min-width: 250px;
+                        width: 20%;
+                        vertical-align: middle;
+                        @include font-18;
+                        font-family: $font2;
+                        font-weight: 500;
+                        padding-top: 16px;
+                        padding-bottom: 16px;
+                        background: none;
+
+                        &:not(:first-child){
+                            text-align: center;
+                        }
+                    }
+                }
+            }
+        }
+        .nav-pills{
+            background: $white;
+            padding: 3px;
+            border: 1px solid #E4E4E7;
+            border-radius: 100px;
+
+            .nav-item{
+                .nav-link{
+                    border-radius: 100px;
+                    color: #5A5A64;
+                    @include font-14;
+                    font-family: $font2;
+                    font-weight: 600;
+
+                    &.active{
+                        color: $white;
+                    }
+                }
+            }
+        }
+        .circle{
+            &1{
+                @include circle($color: $pink2, $opacity: 0.3 );
+                top: 150px;
+                right: 0;
+                animation: colorMix10 3s ease-in-out infinite;
+
+                @include rtl{
+                    left: 0;
+                    right: auto;
+                }
+            }
+            &2{
+                @include circle($color: $blue2, $opacity: 0.3 );
+                left: 232px;
+                bottom: -20px;
+                animation: colorMix11 3s ease-in-out infinite;
+
+                @include rtl{
+                    right: 232px;
+                    left: auto;
+                }
+            }
+        }
+    }
+    &_single_card{
+        background: $white;
+        padding: 20px;
+        border-top: 2px solid var(--card-color-type);
+        border-radius: 8px;
+
+        &.type1{
+            --card-color-type: #A1A1AA;
+        }
+        &.type2{
+            --card-color-type: #F6AA2A;
+        }
+        &.type3{
+            --card-color-type: #10B981;
+        }
+        &.type4{
+            --card-color-type: #2563EB;
+        }
+        &_title{
+            @include font-20;
+            font-family: $font2;
+            font-weight: 700;
+            color: $heading;
+            margin-bottom: 50px;
+        }
+        &_price{
+            @include font-32;
+            font-family: $font2;
+            font-weight: 700;
+            color: $heading;
+            margin-bottom: 40px;
+            sub{
+                @include font-12;
+                font-weight: 400;
+                font-family: $font2;
+                color: $heading;
+            }
+        }
+
+        &_btn{
+            a{
+                display: block;
+                width: 100%;
+                min-height: 42px;
+                text-align: center;
+                background: var(--card-color-type);
+                color: $white;
+                border-radius: 4px;
+                @include font-16;
+                font-weight: 600;
+                font-family: $font2;
+                padding: 12px 20px 12px 20px;
+                display: block;
+            }
+        }
+    }
+}

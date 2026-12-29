@@ -1,0 +1,30 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class SmExamAttendanceChild extends Model
+{
+    use HasFactory;
+    use \App\Models\Concerns\ScopedByTenant;
+
+    protected $guarded = ['id'];
+
+    public function studentInfo()
+    {
+        return $this->belongsTo(SmStudent::class, 'student_id', 'id')->with('class', 'section');
+    }
+
+    public function studentRecord()
+    {
+        return $this->belongsTo(StudentRecord::class, 'student_record_id', 'id');
+    }
+
+    public function shift()
+    {
+        return $this->belongsTo(Shift::class, 'shift_id', 'id');
+    }
+}
+

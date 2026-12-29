@@ -1,0 +1,572 @@
+*{
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    z-index: 2;
+}
+:root{
+    --hero-overflow: 135px;
+    --header-size: 80px;
+
+    @include mmd{
+        --hero-overflow: 80px;
+    }
+
+    @include sm{
+        --hero-overflow: 60px;
+    }
+}
+
+body {
+    font-size: 16px;
+    font-weight: 400;
+    color: $paragraph;
+    // max-width: 1920px;
+    margin: 0 auto;
+}
+
+#preloader{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(255,255,255,0.7);
+    z-index: 99;
+    backdrop-filter: blur(2px);
+    i{
+        animation: rotate 1s linear infinite;
+        color: $secondary;
+    }
+}
+
+.w-0{
+    width: 0!important;
+    transition: width 1s ease-in-out;
+    display: inline-block;
+}
+
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+@media (min-width: 1500px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1436px;
+    }
+}
+
+.w-75{
+    @include lg{
+        max-width: 80%!important;
+    }
+
+    @include mmd{
+        max-width: 90%!important;
+    }
+}
+
+.w-sm-75{
+    @media(min-width: 576px){
+        width: 75%;
+    }
+}
+
+.gap-30{
+    gap: 30px;
+
+    @include mmd{
+        gap: 20px;
+    }
+}
+.row-gap-40{
+    row-gap: 40px;
+
+    @include mmd{
+        row-gap: 28px;
+    }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: $font1;
+    font-weight: 500;
+}
+
+hr{
+    border-color: $heading;
+}
+
+p {
+    margin: 0;
+    color: $paragraph;
+    font-family: $font2;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+ul,
+ol,
+li {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none !important;
+    @include transition;
+}
+
+input:not(.form-check-input),
+textarea,
+button {
+    padding: 10px 15px;
+    border: 1px solid $paragraph;
+    outline: none;
+    @include transition;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+    outline: none;
+    border-color: $border;
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+    @include transition;
+}
+
+
+/*Hide number spin button*/
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.gap-10 {
+    gap: 10px;
+}
+
+.gap-20 {
+    gap: 20px;
+}
+
+.row-gap-24 {
+    row-gap: 24px;
+}
+
+.row-gap-60{
+    row-gap: 60px;
+
+    @include lg{
+        row-gap: 40px;
+    }
+
+    @include mmd{
+        row-gap: 35px;
+    }
+
+    @include sm{
+        row-gap: 30px;
+    }
+}
+
+.section_padding_120{
+    padding-top: 120px;
+    padding-bottom: 120px;
+
+    @include lg{
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    @include mmd{
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}
+
+.section_padding_100{
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    @include lg{
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    @include md{
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    @include sm{
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+}
+
+.section_padding_90{
+    padding-top: 90px;
+    padding-bottom: 90px;
+
+    @include lg{
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    @include mmd{
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }   
+}
+
+.section_padding_80{
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.section_padding_70{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+// Section Heading
+.section_head{
+    text-align: center;
+    margin-bottom: 50px;
+
+    @include lg{
+        margin-bottom: 40px;
+    }
+    @include mmd{
+        margin-bottom: 30px;
+    }
+
+    &.full-width{
+        width: 50%;
+        margin-left: auto;
+        margin-right: auto;
+
+        @include lg{
+            width: 60%;
+        }
+
+        @include mmd{
+            width: 70%;
+        }
+
+        @include sm{
+            width: 100%;
+        }
+    }
+
+    h2{
+        @include font-42;
+        font-family: $font1;
+        font-weight: 600;
+        color: $heading;
+    }
+    h5{
+        @include font-18;
+        font-family: $font2;
+        font-weight: 400;
+        color: $heading;
+    }
+}
+
+input.form-control{
+    @include inputStyle;
+    background: $white;
+
+    @include mmd{
+        min-height: 40px;
+        height: 40px;
+        border-radius: 6px;
+    }
+
+    &.type2{
+        background: rgba(0,0,0,0.05);
+        border-radius: 8px;
+
+        &.w-300{
+            max-width: 300px;
+
+            @include mmd{
+                max-width: 200px;
+            }
+        }
+    }
+}
+
+textarea.form-control{
+    @include textareaStyle;
+    background: $white;
+    &.type2{
+
+    }
+}
+
+label.form-label, label.form-check-label{
+    font-weight: 500;
+    @include font-16;
+    font-family: $font2;
+    color: $heading;
+    margin-bottom: 16px;
+
+    @include mmd{
+        margin-bottom: 10px;
+    }
+}
+
+.mb-20{
+    margin-bottom: 20px;
+}
+.mb-30{
+    margin-bottom: 30px;
+}
+
+.mb-40{
+    margin-bottom: 40px;
+}
+
+.mb-130{
+    margin-bottom: 130px;
+
+    @include xl{
+        margin-bottom: 100px;
+    }
+
+    @include lg{
+        margin-bottom: 80px;
+    }
+
+    @include md{
+        margin-bottom: 60px;
+    }
+
+    @include sm{
+        margin-bottom: 40px;
+    }
+}
+
+.header_clear{
+    margin-top: var(--header-size);
+
+    @include mmd{
+        --header-size: 60px;
+    }
+}
+.text-green{
+    color: #059669;
+}
+
+.dark_btn{
+    min-height: 65px;
+    min-width: 240px;
+    background: #242331;
+    padding: 20px 59px 20px 59px;
+    border-radius: 8px;
+    color: $white;
+    @include font-18;
+    font-family: $font2;
+    border: 0;
+    font-weight: 700;
+    @include transition;
+
+    @include mmd{
+        min-height: 45px;
+        @include font-16;
+        padding: 10px;
+
+    }
+    &:hover{
+        background: $secondary;
+    }
+}
+
+.secondary_btn{
+    display: block;
+    min-height: 55px;
+    min-width: 100%;
+    background: $btn_bg1;
+    border-radius: 8px;
+    color: $white;
+    @include font-18;
+    font-family: $font2;
+    border: 0;
+    font-weight: 700;
+    @include transition;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include centerelement;
+
+
+    @include mmd{
+        min-height: 40px;
+    }
+
+    &:hover{
+        background: $secondary;
+    }
+}
+
+.apply_coupon_btn {
+    @include font-18;
+    font-family: $font2;
+    font-weight: 400;
+    background: $secondary;
+    color: $white;
+    padding: 4px 30px;
+    border-radius: 8px;
+    border: 0;
+    @include transition;
+    height: 50px;
+
+    @include mmd{
+        height: 40px;
+    }
+    
+    &:hover{
+        background: #1BD67C;
+    }
+}
+
+.invalid_massage{
+    color: $invalid;
+    margin-top: 4px;
+}
+
+.mb-20{
+    @include mmd{
+        margin-bottom: 10px;
+    }
+}
+
+.mb-30{
+    @include mmd{
+        margin-bottom: 16px;
+    }
+}
+.w-xsm-80{
+    @include xsm{
+        width: 80%;
+    }
+}
+
+.hero_text{
+    perspective: 1000px;
+}
+
+.changing_text {
+    color: #4A328E;
+    @include transition;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.split-parent {
+    overflow: hidden;
+  }
+  
+  .split-child {
+    display: inline-block;
+  }
+  
+  .changing_text {
+    display: inline-grid;
+    overflow: hidden;
+    animation-duration: 5s;
+    animation-iteration-count: 5;
+    animation-timing-function: ease-in-out;
+  }
+  .changing_text > * {
+    grid-area: 1/1/2/2;
+  }
+
+.default_checkbox {
+    cursor: pointer;
+
+    &:hover{
+        color: #6F3DFF;
+    }
+    input[type="checkbox"] {
+        display: none;
+    
+        & + .label-text{
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        & + .label-text:before {
+          display: inline-block;
+          transition: all 0.3s ease-in-out;
+          width: 17px;
+          height: 17px;
+          background: #6F3DFF1A;
+          border: 1px solid #6F3DFFB2;
+          border-radius: 4px;
+          content: '';
+          position: absolute;
+          top: calc(50% + 1px);
+          transform: translateY(-50%);
+          left: 0px;
+        }
+    
+        & + .label-text:after {
+            display: inline-block;
+            opacity: 0;
+            transition: all 0.3s ease-in-out;
+            width: 9px;
+            height: 9px;
+            border-radius: 100%;
+            background: #6F3DFF;
+            content: '';
+            position: absolute;
+            top: calc(50% + 1px);
+            transform: translateY(-50%);
+            left: 4px;
+        }
+        
+        &:checked + .label-text::after {
+          opacity: 1;
+        }
+      }
+}
+
+input, textarea, select{
+    @include rtl{
+        text-align: right;
+    }
+}
+  
+
+
+// scrollbar customization
+@import 'scrollbar';
+
+// select 2 customization
+@import 'select2';

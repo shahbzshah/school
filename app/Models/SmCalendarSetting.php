@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use App\Scopes\SchoolScope;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class SmCalendarSetting extends Model
+{
+    use HasFactory;
+    use \App\Models\Concerns\ScopedByTenant;
+
+    protected static function boot()
+    {
+        parent::boot();
+
+        return static::addGlobalScope(new SchoolScope);
+    }
+}
+

@@ -1,0 +1,481 @@
+{
+    "AWSS3": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Amazon AWS S3 Module For Hosting File & Video. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "AiContent": {
+        "version": "1.4",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "maito:support@spondonit.com",
+        "notes": "This is AI Content Generator module. Generate content via AI.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Alumni": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Alumni module to manage institute alumni, members and events. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "AppSlider": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is for school affiliate banner for mobile app. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": [
+            "Saas"
+        ]
+    },
+    "BBB": {
+        "version": "2.2.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is BigBlueButton module for live virtual class and meeting in this system at a time. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "BehaviourRecords": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/google-meet-module-for-infixedu-gmeet-live-class/42463761",
+        "notes": "This is Behaviour Records Module for manage student behaviour records & Activity. Thanks for using .",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "Branch": {
+        "version": "1.0.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "Welcome to the Branch, Module Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "BulkPrint": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "This is Bulkprint module for print invoice ,certificate and id card. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "CbseExam": {
+        "version": "1.2.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "Welcome to the CbseExam, Module Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "CcAveune": {
+        "version": "1.3",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "maito:support@spondonit.com",
+        "notes": "This CcAveune Module For MegahEnt . Manage online payment for fees & wallet.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Certificate": {
+        "version": "1.7.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "maito:support@spondonit.com",
+        "notes": "This is the module to generate Certificate's for students and employees.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Chat": {
+        "version": "1.2",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Chat module for communicate to each other. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "CustomMenu": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "Welcome to the CustomMenu, Module: Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": [
+            "Saas"
+        ]
+    },
+    "DownloadCenter": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/google-meet-module-for-infixedu-gmeet-live-class/42463761",
+        "notes": "This Module is named Download Center for managing study materials more efficiently. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "ExamPlan": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "Exam Plan and Seat Plan Module",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "Fees": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is module for advanced fees collection",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "Forum": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "Welcome to the Forum, Module: Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": [
+            "Saas"
+        ]
+    },
+    "Gmeet": {
+        "version": "2.2.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/google-meet-module-for-infixedu-gmeet-live-class/42463761",
+        "notes": "This is Gmeet module for live virtual class and meeting in this system at a time. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "GoogleDrive": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "Welcome to the GoogleDrive, Module Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "HimalayaSms": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is sms gateway module for sending sms via api. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "InAppLiveClass": {
+        "version": "1.2.0",
+        "update_url": "https://www.aorasoft.com/",
+        "addon_url": "maito:support@spondonit.com",
+        "notes": "This InAppLiveClass Module For MegahEnt . Manage Online Class and Meeting Reports.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "InfixBiometrics": {
+        "version": "3.2.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "This is InfixBiometrics module for live virtual class and meeting in this system at a time. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Jitsi": {
+        "version": "1.6.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is Jitsi module for live virtual class and meeting in this system at a time. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "KhaltiPayment": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "Khalti Is A Online Payment Gatway Module For Collect Fees Online",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Lead": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Lead Module. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Lesson": {
+        "version": "0.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Lesson Planner Module for manage module. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "Lms": {
+        "version": "1.8.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is Lms module for learning management. Teacher & Admin Can create course and student & parent can enroll using online & offline payment gateway . Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "MenuManage": {
+        "version": "0.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is MenuManage module for manage and organize your sidebar menu. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "MercadoPago": {
+        "version": "2.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://spondonit.com/contact",
+        "notes": "This is MercadoPago Payment Module For Online Payment. Thanks For Using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "MomoPay": {
+        "version": "1.0",
+        "update_url": "https://www.aorasoft.com/",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "Welcome to the MomoPay, Module Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "News": {
+        "version": "1.2.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "Welcome to the News Module: Keeping Your Organization Connected. Thank You for Using Our Service",
+        "is_default": 0,
+        "item_id": null,
+        "requires": [
+            "Saas"
+        ]
+    },
+    "OnlineExam": {
+        "version": "1.2.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is OnlineExam module for take online exam Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "PDF": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "Welcome to the PDF Module: Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": [
+            "Saas"
+        ]
+    },
+    "ParentRegistration": {
+        "version": "3.2.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://aorasoft.com",
+        "notes": "This is Parent Registration module for Registration. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Partner": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "Welcome to the Partner, Module Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "PhonePay": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://spondonit.com/contact",
+        "notes": "This is PhonePay module for manage Phonepe  online payment gateway . Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "QRCodeAttendance": {
+        "version": "2.2.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "Welcome to the QRCodeAttendance, Module: Thanks for using",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Raudhahpay": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is Raudhahpay online payment gateway module. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "RazorPay": {
+        "version": "3.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/razorpay-payment-gateway-for-infixedu/27721206?s_rank=11",
+        "notes": "This is Razor Pay module for Online payemnt. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "RolePermission": {
+        "version": "0.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Role Permission Module for manage module. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "Saas": {
+        "version": "3.6.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is Saas module for manage multiple school or institutes.Every school managed by individual admin. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "SslCommerz": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "This is SSLCommerz module for Online payemnt. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "StudentAbsentNotification": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Student Absent Notification module to notify parents when a student is absent. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+
+    "TemplateSettings": {
+        "version": "0.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Template setting module for Email & SMS Template. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "ToyyibPay": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "This is ToyyibPay module for Online payemnt. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "TwoFactorAuth": {
+        "version": "1.1",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/google-meet-module-for-infixedu-gmeet-live-class/42463761",
+        "notes": "This is TwoFactorAuth module for verfication two factor authentication code using email or text sms. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "University": {
+        "version": "1.3.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "Manage Your University Using This Module",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "VideoWatch": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is Video Watch module for students and parents to watch lesson videos. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "Wallet": {
+        "version": "1.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": null,
+        "notes": "This is an virtual wallet. Thanks for using.",
+        "is_default": 1,
+        "item_id": null,
+        "requires": []
+    },
+    "WhatsappSupport": {
+        "version": "1.3.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "maito:support@spondonit.com",
+        "notes": "This is WhatsApp Support module. Send message via WhatsApp.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "XenditPayment": {
+        "version": "2.0.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "mailto:support@spondonit.com",
+        "notes": "This is online payment gateway module for specially indonesian currency. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    },
+    "Zoom": {
+        "version": "2.5.0",
+        "update_url": "https://spondonit.com/contact",
+        "addon_url": "https://codecanyon.net/item/infixedu-zoom-live-class/27623128?s_rank=12",
+        "notes": "This is Zoom module for live virtual class and meeting in this system at a time. Thanks for using.",
+        "is_default": 0,
+        "item_id": null,
+        "requires": []
+    }
+}

@@ -1,0 +1,65 @@
+@mixin fhd {
+    @media only screen and (min-width: 1439px) and (max-width: 1850px) {
+        @content;
+    }
+}
+
+@mixin xxxl {
+    @media only screen and (min-width: 1581px) {
+        @content;
+    }
+}
+
+@mixin xxl {
+    @media only screen and (min-width: 1439px) and (max-width: 1580px) {
+        @content;
+    }
+}
+
+@mixin xl {
+    @media only screen and (min-width: 1279px) and (max-width: 1439px) {
+        @content;
+    }
+}
+
+@mixin lg {
+    @media only screen and (min-width: 991px) and (max-width: 1279px) {
+        @content;
+    }
+}
+
+@mixin md {
+    @media only screen and (min-width: 767px) and (max-width: 991px) {
+        @content;
+    }
+}
+
+@mixin mmd {
+    @media only screen and (max-width: 991px) {
+        @content;
+    }
+}
+
+@mixin sm {
+    @media only screen and (max-width: 768px) {
+        @content;
+    }
+}
+
+@mixin msm {
+    @media only screen and (max-width: 576px) {
+        @content;
+    }
+}
+
+@mixin ssm {
+    @media only screen and (max-width: 479px) {
+        @content;
+    }
+}
+
+@mixin xsm {
+    @media only screen and (max-width: 413px) {
+        @content;
+    }
+}

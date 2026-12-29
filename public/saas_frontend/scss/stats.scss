@@ -1,0 +1,62 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.stats_section{
+        background: linear-gradient(90deg, #2B1A6F 0%, #5332D5 100%);
+        padding: 56px;
+        color: $white;
+        position: relative;
+        overflow: hidden;
+
+        .ellipsis{
+            &1{
+                @include ellipsis($height: 423px, $width: 450px, $color: #D60EF6, $opacity: 0.4);
+                left: 260px;
+                top: -134px;
+
+                @include rtl{
+                    right: 260px;
+                    left: auto;
+                }
+            }
+
+            &2{
+                @include ellipsis($height: 675px, $width: 400px, $color: #C836FB, $opacity: 0.4);
+                right: 260px;
+                top: -134px;
+
+                @include rtl{
+                    left: 260px;
+                    right: auto;
+                }
+            }
+        }
+    &_item{
+        
+        &_icon{
+            background: $white;
+            height: 80px;
+            width: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 10px;
+        }
+        &_value{
+            @include font-32;
+            font-family: $font1;
+            font-weight: 700;
+            text-align: center;
+        }
+        &_name{
+            @include font-24;
+            font-family: $font1;
+            font-weight: 400;
+            text-align: center;
+        }
+    }
+}

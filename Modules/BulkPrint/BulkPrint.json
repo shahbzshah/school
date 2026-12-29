@@ -1,0 +1,20 @@
+{
+    "BulkPrint": {
+        "item_id": "23876323",
+        "migration": [
+            "Modules/BulkPrint/Database/Migrations/2021_06_06_070142_create_invoice_settings_table.php"
+        ],
+        "names": [
+            "create_invoice_settings"
+        ],
+        "versions": [
+            "1.0"
+        ],
+        "url": [
+            "https://spondonit.com/contact"
+        ],
+        "notes": [
+            "This is Bulkprint module for print invoice ,certificate and id card. Thanks for using."
+        ]
+    }
+}

@@ -1,0 +1,291 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+#header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    padding-top: 7.5px;
+    padding-bottom: 7.5px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    &::before{
+        content: '';
+        position: fixed;
+        top: -100px;
+        left: 0;
+        right: 0;
+        height: 80px;
+        background: $white;
+        box-shadow: 0px 4px 57px 0px #0000001A;
+        @include transition;
+
+        @include mmd{
+            height: 60px;
+        }
+    }
+
+    @include mmd{
+        padding-top: 2px;
+        padding-bottom: 2px;
+        min-height: 60px;
+    }
+
+    @include md{
+        min-height: 50px;
+    }
+
+    &.whitebg{
+        &::before{
+            top: 0
+        }
+    }
+
+    .nav_top_btn{
+        @include transition;
+        &[aria-expanded="true"]{
+            @include mmd{
+                opacity: 0;
+            }
+        }
+    }
+
+    #navbar{
+        
+        @include transition;
+        .nav_backdrop{
+            content: '';
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 100%;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.6);
+            opacity: 0;
+            pointer-events: none;
+            visibility: hidden;
+            backdrop-filter: blur(4px);
+            @include transition;
+        }
+    }
+
+    #logo{
+        height: 50px;
+        width: auto;
+    }
+
+    .menu_container{
+        @include transition;
+
+        @include mmd{
+            padding-bottom: 20px;
+        }
+        
+        @include mmd{
+            background: $white;
+            position: fixed;
+            width: 300px;
+            overflow: auto;
+            top: 0;
+            bottom: 0;
+            left: -300px;
+
+            @include rtl{
+                right: -300px;
+                left: auto;
+            }
+        }
+    }
+
+    #navbar{
+        &.show{
+            .menu_container{
+                @include mmd{
+                    left: 0px;
+
+                    @include rtl{
+                        right: 0px;
+                        left: auto;
+                    }
+                }
+            }
+        }
+        &:not(.show){
+            display: initial;
+        }
+    }
+
+    .navbar-toggler {
+        padding: 4px 4px;
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+        height: 40px;
+        border-radius: 0;
+        border: 0;
+
+        &:focus {
+            box-shadow: none;
+        }
+
+        span {
+            display: block;
+            width: 20px;
+            height: 2px;
+            position: relative;
+            background: black;
+            z-index: 1;
+            transform-origin: 4px 0px;
+            transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0),
+                background 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0),
+                opacity 0.55s ease;
+
+            &:first-child {
+                transform-origin: 0% 0%;
+            }
+
+            &:nth-last-child(2) {
+                transform-origin: 0% 100%;
+            }
+        }
+
+        &[aria-expanded='true'] {
+            span {
+                opacity: 1;
+                transform: rotate(45deg) translate(3px, 0px);
+                background: $heading;
+
+                &:nth-last-child(2) {
+                    transform: rotate(-45deg) translate(-2px, 7px);
+                }
+
+                &:nth-last-child(3) {
+                    opacity: 0;
+                    transform: rotate(0deg) scale(0);
+                }
+            }
+        }
+    }
+
+    .navbar-nav{
+        gap: 30px;
+
+        @include mmd{
+            align-items: flex-start!important;
+        }
+
+        @include rtl{
+            @include mmd{
+                align-items: flex-end!important;
+            }
+        }
+        .nav-item{
+            padding: 0;
+
+            @include mmd{
+                width: 100%;
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+            &.top_btn{
+                display: flex;
+                gap: 8px;
+                a{
+                    min-width: 110px;
+                    text-transform: uppercase;
+                    text-align: center;
+                    font-family: $font1;
+                    font-weight: 400;
+                }
+                .primary{
+                    background: $footer-btn;
+                    color: $white;
+                    padding: 11.5px 15px;
+                    border-radius: 4px;
+                    @include transition;
+                    &:hover{
+                        background: $secondary;
+                        color: $white;
+                    }
+                }
+                .secondary{
+                    background: $heading;
+                    color: $white;
+                    padding: 11.5px 15px;
+                    border-radius: 4px;
+                    @include transition;
+                    &:hover{
+                        background: $secondary;
+                        color: $white;
+                    }
+                }
+            }
+            .nav-link{
+                color: $heading;
+                @include font-16;
+                font-weight: 500;
+                padding: 0;
+                font-family: $font1;
+                white-space: nowrap;
+
+                &.active, &:hover{
+                    color: $secondary;
+                }
+            }
+        }
+    }
+
+    .navbar-brand{
+        margin: 0;
+        padding: 0;
+        img{
+            max-height: 50px;
+            max-width: 220px;
+            object-fit: contain;
+            height: 100%;
+            width: 100%;
+
+            @include mmd{
+                max-height: 40px;
+            }
+
+            @include sm{
+                max-height: 30px;
+            }
+        }
+    }
+
+    .sidebar_header{
+        padding: 20px;
+        gap: 20px;
+
+        .navbar-brand{
+            margin: 0;
+            padding: 0;
+            img{
+                max-height: 50px;
+                max-width: 220px;
+                width: 100%;
+                object-fit: contain;
+            }
+        }
+    }
+
+    
+    .navbar-collapse{
+        &.show{
+            .nav_backdrop{
+                opacity: 0.6!important;
+                pointer-events: auto!important;
+                visibility: visible!important;
+            }
+        }
+    }
+}

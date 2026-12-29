@@ -1,0 +1,185 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.testimonial {
+    &_section{   
+        background: linear-gradient(100.7deg, #FFFFFF -7.37%, #EFE9F0 104.28%);
+    
+        .owl-nav{
+            button{
+                position: absolute;
+                top: 50px;
+                left: -20px;
+                background: $paragraph!important;
+                width: 56px;
+                height: 56px;
+                border-radius: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                @include rtl{
+                    left: auto;
+                    right: -20px;
+
+                    i{
+                        transform: scaleX(-1);
+                    }
+                }
+
+
+                @include lg{
+                    width: 50px;
+                    height: 50px;
+                }
+                @include md{
+                    width: 40px;
+                    height: 40px;
+                }
+    
+                i{
+                    font-size: 11px;
+                    color: $white;
+
+                    @include lg{
+                        font-size: 20px;
+                    }
+                    @include md{
+                        font-size: 16px;
+                    }
+                }
+    
+                &:hover{
+                    background: $heading!important;
+                }
+    
+                &:last-child{
+                    left: auto;
+                    right: -20px;
+
+                    @include rtl{
+                        left: -20px;
+                        right: auto;
+                    }
+                }
+            }
+        }
+    }
+    &_slider {
+        &_item{
+            text-align: center;
+            &_quote{
+                svg,img{
+                    width: 48px;
+                    height: auto;
+                    color: $secondary;
+
+                    @include md{
+                        width: 36px;
+                    }
+
+                    @include sm{
+                        width: 28px;
+                    }
+                }
+            }
+            &_content{
+                padding: 20px 100px;
+
+                @include lg{
+                    padding: 20px 60px;
+                }
+                @include md{
+                    padding: 20px 40px;
+                }
+                @include sm{
+                    padding: 20px;
+                }
+                @include ssm{
+                    padding: 10px;
+                }
+                
+
+                p{
+                    color: $paragraph;
+                    @include font-24;
+                    font-weight: 400;
+                    font-family: $font2;
+                    font-style: oblique 10deg;
+                    line-height: 36px!important;
+
+                    @include md{
+                        line-height: 26px!important;
+                    }
+                    @include sm{
+                        line-height: 22px!important;
+                    }
+                    
+                }
+            }
+            &_feedback{
+                &_user{
+                    margin-top: 50px;
+
+                    @include mmd{
+                        margin-top: 30px;
+                    }
+
+                    img{
+                        height: 108px;
+                        width: 108px!important;
+                        border-radius: 100%;
+                        object-fit: cover;
+                        object-position: center;
+                        margin-left: auto;
+                        margin-right: auto;
+
+                        @include lg{
+                            height: 80px;
+                            width: 80px!important;
+                        }
+                        @include mmd{
+                            height: 60px;
+                            width: 60px!important;
+                        }
+                    }
+                    h3{
+                        @include font-35;
+                        font-family: $font1;
+                        font-weight: 700;
+                        color: $secondary;
+                        margin-top: 20px;
+
+                        @include lg{
+                            margin-top: 16px;
+                        }
+                        @include mmd{
+                            margin-top: 10px;
+                        }
+                    }
+                    h5{
+                        font-family: $font1;
+                        font-weight: 600;
+                        @include font-20;
+                        color: $heading;
+                    }
+                    .rating{
+                        gap: 10px;
+                        @include sm{
+                            gap: 6px;
+                        }
+                        i{
+                            color: $star;
+                            font-size: 28px;
+
+                            @include sm{
+                                font-size: 20px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,768 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+.hero {
+    &_top_content {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        height: 100%;
+        position: relative;
+    }
+    &_bottom_content {
+        position: relative;
+        width: 100%;
+        pointer-events: none;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: -200px;
+
+        @include sm{
+            margin-top: -100px;
+        }
+        @include ssm{
+            margin-top: -40px;
+        }
+        .hero_image {
+            transform-style: preserve-3d;
+            perspective: 800px;
+            img {
+                aspect-ratio: 1030/505;
+                object-fit: contain;
+                width: 1030px;
+                transform: rotateX(45deg);
+                transform-origin: bottom;
+                transition: 2s all ease-in-out;
+                pointer-events: auto!important;
+                // position: absolute;
+
+                @include lg {
+                    width: 800px;
+                }
+                @include md {
+                    max-width: 80%;
+                }
+                @include sm {
+                    max-width: 70%;
+                }
+            }
+        }
+    }
+    &_area {
+        position: relative;
+        height: 100%;
+        top: 0!important;
+
+        .lamp_image {
+            position: absolute;
+            bottom: -170px;
+            right: -16%;
+            @include upDownAnimation($time: 4s);
+            @include fhd {
+                right: -4%;
+                bottom: -140px;
+            }
+            @include xxl {
+                right: 0%;
+                bottom: -125px;
+            }
+            @include xl {
+                right: -6%;
+                bottom: -100px;
+            }
+            @include lg {
+                right: -6%;
+                bottom: -80px;
+            }
+            @include mmd {
+                display: none;
+            }
+            img {
+                height: 265px;
+                width: 265px;
+                object-fit: contain;
+                object-position: center;
+                @include fhd {
+                    height: 180px;
+                    width: 180px;
+                }
+                @include xl {
+                    height: 160px;
+                    width: 160px;
+                }
+                @include lg {
+                    height: 150px;
+                    width: 150px;
+                }
+                @include md {
+                    height: 140px;
+                    width: 140px;
+                }
+                @include sm {
+                    height: 100px;
+                    width: 100px;
+                }
+                @include msm {
+                    height: 60px;
+                    height: 60px;
+                }
+            }
+        }
+        &_content {
+            --header-space: 80px;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%) translateY(0px);
+            width: 100%;
+            @include mmd {
+                --header-space: 60px;
+            }
+        }
+        &_inner {
+            --header-size: 80px;
+            min-height: 100vh;
+            position: relative;
+            padding-top: var(--header-size);
+            position: relative;
+            overflow: hidden;
+            @include mmd {
+                --header-size: 56px;
+            }
+            .circle {
+                &1 {
+                    @include circle($color: #FDF2FF, $opacity: 0.2, $animationColor: $pink);
+                    right: 40%;
+                    top: -150px;
+                    animation: colorMix1 3s ease-in-out infinite;
+                }
+                &2 {
+                    @include circle($color: $pink, $opacity: 0.2, $animationColor: $yellow2);
+                    left: 200px;
+                    top: 90px;
+                    animation: colorMix2 3s ease-in-out infinite;
+                    @include rtl {
+                        left: auto;
+                        right: 200px;
+                    }
+                }
+                &3 {
+                    @include circle($color: $yellow2, $opacity: 0.2, $animationColor: $yellow2);
+                    left: 50%;
+                    transform: translateX(-50%);
+                    bottom: -20%;
+                    animation: colorMix3 3s ease-in-out infinite;
+                }
+                &4 {
+                    @include circle($color: #FFFFFF, $opacity: 0.2, $animationColor: #A254BE);
+                    right: 40%;
+                    bottom: -20%;
+                    animation: colorMix4 3s ease-in-out infinite;
+                }
+                &5 {
+                    @include circle($color: #A254BE, $opacity: 0.2, $animationColor: #FDF2FF);
+                    right: 0px;
+                    bottom: -20%;
+                    animation: colorMix1 3s ease-in-out infinite;
+                }
+                &6 {
+                    @include circle($color: #8E52BD, $opacity: 0.2, $animationColor: #8E52BD);
+                    left: -134px;
+                    top: -50px;
+                    animation: colorMix3 3s ease-in-out infinite;
+                    @include rtl {
+                        left: auto;
+                        right: -134px;
+                    }
+                }
+            }
+            .inner {
+                padding-top: 100px;
+            }
+            .icon-elements {
+                .icon-element {
+                    &1 {
+                        @include hero-circle-element($size: 100px);
+                        top: 191px;
+                        left: 230px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        @include upDownAnimation($time: 3.5s);
+                        @include rtl {
+                            left: auto;
+                            right: 339px;
+                        }
+                        img {
+                            height: 50px;
+                            width: 50px;
+                        }
+                        @include fhd {
+                            left: 160px;
+                            top: 145px;
+                            @include rtl {
+                                left: auto;
+                                right: 230px;
+                            }
+                        }
+                        @include xl {
+                            left: 120px;
+                            top: 165px;
+                            @include rtl {
+                                left: auto;
+                                right: 120px;
+                            }
+                        }
+                        @include xl {
+                            height: 70px;
+                            width: 70px;
+                            img {
+                                height: 30px;
+                                width: 30px;
+                            }
+                        }
+                        @include lg {
+                            left: 100px;
+                            top: 155px;
+                            height: 60px;
+                            width: 60px;
+                            @include rtl {
+                                left: auto;
+                                right: 100px;
+                            }
+                            img {
+                                height: 25px;
+                                width: 25px;
+                            }
+                        }
+                        @include md {
+                            left: 60px;
+                            top: 95px;
+                            height: 50px;
+                            width: 50px;
+                            @include rtl {
+                                left: auto;
+                                right: 60px;
+                            }
+                            img {
+                                height: 20px;
+                                width: 20px;
+                            }
+                        }
+
+                        @include sm {
+                            left: 60px;
+                            top: 95px;
+                            height: 50px;
+                            width: 50px;
+                            @include rtl {
+                                left: auto;
+                                right: 60px;
+                            }
+                            img {
+                                height: 20px;
+                                width: 20px;
+                            }
+                        }
+
+                        @include ssm {
+                            display: none;
+                        }
+                    }
+                    &2 {
+                        @include hero-circle-element($size: 100px);
+                        top: 517px;
+                        left: 93px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        @include upDownAnimation($time: 4.5s);
+                        @include rtl {
+                            left: auto;
+                            right: 93px;
+                        }
+                        img {
+                            height: 50px;
+                            width: 50px;
+                        }
+                        @include fhd {
+                            top: 400px;
+                        }
+                        @include xl {
+                            top: 300px;
+                        }
+                        @include xl {
+                            height: 70px;
+                            width: 70px;
+                            img {
+                                height: 30px;
+                                width: 30px;
+                            }
+                        }
+                        @include lg {
+                            top: 50%;
+                            left: 50px;
+                            height: 50px;
+                            width: 50px;
+                            img {
+                                height: 25px;
+                                width: 25px;
+                            }
+                        }
+                        @include md {
+                            top: 50%;
+                            left: 50px;
+                            height: 40px;
+                            width: 40px;
+                            @include rtl {
+                                left: auto;
+                                right: 50px;
+                            }
+                            img {
+                                height: 20px;
+                                width: 20px;
+                            }
+                        }
+
+                        @include sm {
+                            top: 50%;
+                            left: 50px;
+                            height: 40px;
+                            width: 40px;
+                            @include rtl {
+                                left: auto;
+                                right: 50px;
+                            }
+                            img {
+                                height: 20px;
+                                width: 20px;
+                            }
+                        }
+                        @include msm {
+                            display: none;
+                        }
+                    }
+                    &3 {
+                        @include hero-circle-element($size: 76px);
+                        bottom: 20px;
+                        left: 321px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        @include upDownAnimation($time: 2.9s);
+                        @include rtl {
+                            left: auto;
+                            right: 321px;
+                        }
+                        img {
+                            height: 35px;
+                            width: 35px;
+                        }
+                        @include fhd {
+                            left: 140px;
+                            bottom: 50px;
+                            @include rtl {
+                                left: auto;
+                                right: 140px;
+                            }
+                        }
+                        @include xl {
+                            left: 120px;
+                            bottom: 50px;
+                            @include rtl {
+                                left: auto;
+                                right: 120px;
+                            }
+                        }
+                        @include xl {
+                            height: 55px;
+                            width: 55px;
+                            img {
+                                height: 25px;
+                                width: 25px;
+                            }
+                        }
+                        @include lg {
+                            height: 45px;
+                            width: 45px;
+                            left: 50px;
+                            bottom: 70px;
+                            @include rtl {
+                                left: auto;
+                                right: 50px;
+                            }
+                            img {
+                                height: 22px;
+                                width: 22px;
+                            }
+                        }
+                        @include md {
+                            height: 38px;
+                            width: 38px;
+                            left: 40px;
+                            bottom: 70px;
+                            @include rtl {
+                                left: auto;
+                                right: 40px;
+                            }
+                            img {
+                                height: 18px;
+                                width: 18px;
+                            }
+                        }
+                        @include sm {
+                            height: 38px;
+                            width: 38px;
+                            left: 40px;
+                            bottom: 70px;
+                            @include rtl {
+                                left: auto;
+                                right: 40px;
+                            }
+                            img {
+                                height: 18px;
+                                width: 18px;
+                            }
+                        }
+
+                        @include ssm {
+                            display: none;
+                        }
+                    }
+                    &4 {
+                        @include hero-circle-element($size: 68px);
+                        top: 208px;
+                        right: 208px;
+                        transform: rotate(-19deg);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        @include upDownAnimation($time: 2.4s);
+                        img {
+                            height: 30px;
+                            width: 30px;
+                        }
+                        @include fhd {
+                            right: 170px;
+                            top: 180px;
+                            @include rtl {
+                                right: auto;
+                                left: 250px;
+                            }
+                        }
+                        @include xl {
+                            right: 150px;
+                            top: 120px;
+                            @include rtl {
+                                right: auto;
+                                left: 150px;
+                            }
+                        }
+                        @include xl {
+                            height: 45px;
+                            width: 45px;
+                            img {
+                                height: 20px;
+                                width: 20px;
+                            }
+                        }
+                        @include lg {
+                            height: 35px;
+                            width: 35px;
+                            right: 100px;
+                            top: 140px;
+                            @include rtl {
+                                right: auto;
+                                left: 100px;
+                            }
+                            img {
+                                height: 18px;
+                                width: 18px;
+                            }
+                        }
+                        @include md {
+                            height: 30px;
+                            width: 30px;
+                            right: 50px;
+                            top: 90px;
+                            @include rtl {
+                                right: auto;
+                                left: 50px;
+                            }
+                            img {
+                                height: 16px;
+                                width: 16px;
+                            }
+                        }
+
+                        @include sm {
+                            height: 30px;
+                            width: 30px;
+                            right: 50px;
+                            top: 90px;
+                            @include rtl {
+                                right: auto;
+                                left: 50px;
+                            }
+                            img {
+                                height: 16px;
+                                width: 16px;
+                            }
+                        }
+
+                        @include ssm {
+                            display: none;
+                        }
+                    }
+                    &5 {
+                        @include hero-circle-element($size: 100px);
+                        top: 471px;
+                        right: 110px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        @include upDownAnimation($time: 3.2s);
+                        @include rtl {
+                            right: auto;
+                            left: 110px;
+                        }
+                        img {
+                            height: 50px;
+                            width: 50px;
+                        }
+                        @include fhd {
+                            top: 350px;
+                        }
+                        @include xl {
+                            top: 250px;
+                            right: 60px;
+                            @include rtl {
+                                right: auto;
+                                left: 60px;
+                            }
+                        }
+                        @include xl {
+                            height: 70px;
+                            width: 70px;
+                            img {
+                                height: 30px;
+                                width: 30px;
+                            }
+                        }
+                        @include lg {
+                            height: 50px;
+                            width: 50px;
+                            top: 240px;
+                            right: 60px;
+                            @include rtl {
+                                right: auto;
+                                left: 60px;
+                            }
+                            img {
+                                height: 22px;
+                                width: 22px;
+                            }
+                        }
+                        @include md {
+                            height: 35px;
+                            width: 35px;
+                            top: 50%;
+                            right: 60px;
+                            @include rtl {
+                                right: auto;
+                                left: 60px;
+                            }
+                            img {
+                                height: 15px;
+                                width: 15px;
+                            }
+                        }
+
+                        @include sm {
+                            height: 35px;
+                            width: 35px;
+                            top: 50%;
+                            right: 60px;
+                            @include rtl {
+                                right: auto;
+                                left: 60px;
+                            }
+                            img {
+                                height: 15px;
+                                width: 15px;
+                            }
+                        }
+
+                        @include msm {
+                            display: none;
+                        }
+                    }
+                    &6 {
+                        @include hero-circle-element($size: 70px);
+                        bottom: 10px;
+                        right: 10px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        @include upDownAnimation($time: 4.5s);
+                        @include rtl {
+                            right: auto;
+                            left: 10px;
+                        }
+                        img {
+                            height: 30px;
+                            width: 30px;
+                        }
+                        @include fhd {
+                            right: 30px;
+                            bottom: 15px;
+                            @include rtl {
+                                right: auto;
+                                left: 30px;
+                            }
+                        }
+                        @include xl {
+                            right: 30px;
+                            bottom: 90px;
+                            @include rtl {
+                                right: auto;
+                                left: 30px;
+                            }
+                        }
+                        @include xl {
+                            height: 50px;
+                            width: 50px;
+                            img {
+                                height: 25px;
+                                width: 25px;
+                            }
+                        }
+                        @include lg {
+                            height: 35px;
+                            width: 35px;
+                            right: 30px;
+                            bottom: 45px;
+                            @include rtl {
+                                right: auto;
+                                left: 30px;
+                            }
+                            img {
+                                height: 16px;
+                                width: 16px;
+                            }
+                        }
+                        @include md {
+                            height: 28px;
+                            width: 28px;
+                            right: 20px;
+                            bottom: 80px;
+                            @include rtl {
+                                right: auto;
+                                left: 20px;
+                            }
+                            img {
+                                height: 16px;
+                                width: 16px;
+                            }
+                        }
+
+                        @include sm {
+                            height: 28px;
+                            width: 28px;
+                            right: 20px;
+                            bottom: 80px;
+                            @include rtl {
+                                right: auto;
+                                left: 20px;
+                            }
+                            img {
+                                height: 16px;
+                                width: 16px;
+                            }
+                        }
+
+                        @include ssm {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    &_text {
+        h1 {
+            @include font-72;
+            font-family: $font1;
+            font-weight: 800;
+            color: $heading;
+            margin-bottom: 40px;
+            @include fhd {
+                margin-bottom: 26px;
+            }
+            @include xl {
+                margin-bottom: 20px;
+            }
+            @include lg {
+                margin-bottom: 16px;
+            }
+            @include mmd {
+                margin-bottom: 16px;
+            }
+            @include sm {
+                margin-bottom: 10px;
+            }
+        }
+    }
+    &_description {
+        font-family: $font2;
+        font-weight: 400;
+        color: $paragraph;
+        @include font-20;
+        margin-bottom: 40px;
+        @include lg {
+            margin-bottom: 20px;
+        }
+        @include mmd {
+            margin-bottom: 20px;
+        }
+        @include sm {
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        &.width-50{
+            width: 50%;
+            @include lg{
+                width: 60%!important;
+            }
+        
+            @include mmd{
+                width: 90%!important;
+            }
+        }
+    }
+    &_image {
+        img {
+            @include xl {
+                --hero-overflow: 100px;
+            }
+            @include lg {
+                --hero-overflow: 80px;
+            }
+            @include mmd {
+                --hero-overflow: 80px;
+            }
+            // margin-bottom: calc(var(--hero-overflow) * (-1));
+        }
+    }
+    &_links {
+        .primary {
+            @include button($bg: $btn_bg1);
+        }
+        .secondary {
+            @include button($bg: $heading);
+        }
+    }
+}

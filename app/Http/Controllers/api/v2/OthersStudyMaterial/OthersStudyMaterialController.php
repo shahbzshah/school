@@ -1,0 +1,56 @@
+<?php
+
+namespace App\Http\Controllers\api\v2\OthersStudyMaterial;
+
+use App\Http\Controllers\Controller;
+use App\Http\Resources\AssignmentResource;
+use App\Models\SmTeacherUploadContent;
+use App\Models\StudentRecord;
+use App\Scopes\GlobalAcademicScope;
+use App\Scopes\StatusAcademicSchoolScope;
+use Illuminate\Http\Request;
+
+class OthersStudyMaterialController extends Controller
+{
+    public function othersDownload(Request $request)
+    {
+        $request->validate([
+            'record_id' => 'required',
+        ]);
+
+        $record = StudentRecord::where('school_id', auth()->user()->school_id)->where('id', $request->record_id)->firstOrFail();
+
+        $assignment = SmTeacherUploadContent::withoutGlobalScope(GlobalAcademicScope::class)
+            ->with(['classes' => function ($q): void {
+                $q->withoutGlobalScope(StatusAcademicSchoolScope::class)->where('school_id', auth()->user()->school_id);
+            }, 'sections' => function ($q): void {
+                $q->withoutGlobalScope(StatusAcademicSchoolScope::class)->where('school_id', auth()->user()->school_id);
+            }])
+            ->where('content_type', 'ot')
+            ->whereNull('course_id')
+            ->whereNull('chapter_id')
+            ->whereNull('lesson_id')
+            ->where('school_id', auth()->user()->school_id)
+            ->where('academic_id', $record->academic_id)
+            ->where(function ($que) use ($record) {
+                return $que->where('available_for_all_classes', 1)
+                    ->orWhere(function ($query) use ($record) {
+                        $query->where('class', $record->class_id)
+                            ->where(function ($q) use ($record) {
+                                $q->where('section', $record->section_id)
+                                    ->orWhereNull('section');
+                            });
+                    });
+            })
+            ->orderBy('id', 'DESC')
+            ->get();
+
+        $anonymousResourceCollection = AssignmentResource::collection($assignment);
+
+        return response()->json([
+                'success' => true,
+                'data' => $anonymousResourceCollection,
+                'message' => 'Other material list',
+            ]);
+    }
+}

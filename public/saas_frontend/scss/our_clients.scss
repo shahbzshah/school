@@ -1,0 +1,47 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.our_clients{
+    &_section{
+        background: linear-gradient(90deg, $violet 0%, $blue4 100%);
+        padding-top: 40px;
+        padding-bottom: 75px;
+
+        @include mmd{
+            padding-bottom: 60px;
+        }
+
+        @include sm{
+            padding-bottom: 40px;
+        }
+
+        h2{
+            color: $white;
+            @include font-24;
+            font-weight: 500;
+            font-family: $font1;
+        }
+        .our_clients_slider{
+            &_item{
+                background: $white;
+                border: 1px solid $border2;
+                height: 116px;
+                border-radius: 10px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 0 20px;
+
+                @include mmd{
+                    height: 60px;
+                }
+                img{
+                    height: 32px;
+                    width: auto!important;
+                    object-fit: contain;
+                }
+            }
+        }
+    }
+}

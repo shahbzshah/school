@@ -1,0 +1,15 @@
+{
+    "TwoFactorAuth": {
+        "migration": [],
+        "names": [],
+        "versions": [
+            "1.1=0"
+        ],
+        "url": [
+            "https://spondonit.com/contact"
+        ],
+        "notes": [
+            "This is TwoFactorAuth module for verfication two factor authentication code using email or text sms. Thanks for using."
+        ]
+    }
+}

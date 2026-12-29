@@ -1,0 +1,536 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.checkout_section{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    position: relative;
+    overflow: hidden;
+
+    @include mmd{
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .circle{
+        &1{
+            @include circle($color: #FF25A8, $opacity: 0.2, $size: 444px);
+            right: 50px;
+            top: 50px;
+            animation: colorMix10 3s ease-in-out infinite;
+            z-index: -1;
+
+            @include rtl{
+                right: auto;
+                left: 50px;
+            }
+        }
+
+        &2{
+            @include circle($color: #5E25FF, $opacity: 0.2, $size: 444px);
+            right: 0px;
+            bottom: -50px;
+            animation: colorMix7 3s ease-in-out infinite;
+            z-index: -1;
+
+            @include rtl{
+                right: auto;
+                left: 0px;
+            }
+        }
+
+        &3{
+            @include circle($color: $green2, $opacity: 0.2);
+            left: 200px;
+            bottom: 20%;
+            animation: colorMix5 3s ease-in-out infinite;
+            z-index: -1;
+
+            @include rtl{
+                right: 200px;
+                left: auto;
+            }
+        }
+    }
+
+    .gcircle{
+        &1{
+            @include gcircle($size: 1070px, $gcolor1: #54C1FF6B, $gcolor2: #ffffff, $deg: 180deg, $redius: 100%, $blur: 150px, $opacity: 0.5, $percent1: 42%, $percent2: 0%);
+            left: -50%;
+            top: 90px;
+            z-index: -1;
+
+            @include rtl{
+                right: -50%;
+                left: auto;
+            }
+        }
+    }
+
+    h4{
+        @include font-20;
+        font-family: $font2;
+        font-weight: 700;
+        color: $heading;
+    }
+
+    &_left{
+        box-shadow: 0px 4px 57px 0px #0000001A;
+        padding: 45px;
+        background: $white30;
+        border: 1px solid $white70;
+        height: 100%;
+        border-radius: 8px;
+        z-index: 5;
+
+        @include mmd{
+            padding: 30px;
+        }
+
+        @include sm{
+            padding: 20px;
+        }
+    }
+
+    &_right{
+        box-shadow: 0px 4px 57px 0px #0000001A;
+        background: $white30;
+        border: 1px solid $white70;
+        height: 100%;
+        border-radius: 8px;
+        z-index: 5;
+
+        h5{
+            @include font-16;
+            font-family: $font2;
+            font-weight: 700;
+            color: #161C2D;
+        }
+
+
+        .feature{
+            &_title{
+                @include font-16;
+                font-family: $font2;
+                font-weight: 600;
+                color: #18181B;
+                margin-bottom: 20px;
+            }
+            &_list{
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                row-gap: 20px;
+
+                @include ssm{
+                    grid-template-columns: repeat(1, 1fr);
+                }
+                li{
+                    @include font-14;
+                    font-family: $font2;
+                    font-weight: 400;
+                    color: #18181B;
+                    position: relative;
+                    display: flex;
+                    gap: 20px;
+    
+                    &::before{
+                        content: url('../img/icons/checkmark.svg');
+                        width: 17px;
+                        height: 14px;
+                    }
+                }
+            }
+        }
+        }
+
+    &_package_summery{
+        border-width: 0px 1px 1px 1px;
+        border-style: solid;
+        border-color: $border3;
+        border-top: 2px solid $yellow;
+        border-radius: 8px;
+        padding: 32px 32px 16px 37px;
+        margin-left: -1px;
+        margin-right: -1px;
+
+        @include mmd{
+            padding: 30px;
+        }
+
+        @include sm{
+            padding: 20px;
+        }
+
+        .title{
+            @include font-20;
+            font-family: $font2;
+            font-weight: 700;
+            color: #18181B;
+        }
+
+        .sub_title{
+            font-family: Inter;
+            @include font-20;
+            font-weight: 400;
+            text-align: left;
+
+            @include rtl{
+                text-align: right;
+            }
+        }
+
+        .price{
+            @include font-32;
+            font-weight: 700;
+            font-family: $font2;
+            color: #18181B;
+
+            sub{
+                @include font-14;
+                font-weight: 400;
+                font-family: $font2;
+            }
+        }
+
+    }
+    &_purchase_summery{
+        padding: 30px 45px;
+
+        @include mmd{
+            padding: 25px 30px;
+        }
+
+        @include sm{
+            padding: 20px 20px;
+        }
+
+        .item{
+            &:not(:last-child){
+                margin-bottom: 20px;
+            }
+        }
+        .type {
+            position: relative;
+            @include font-18;
+            font-family: $font2;
+            font-weight: 400;
+
+            &.total{
+                font-weight: 700;
+                @include font-20;
+                color: $heading;
+            }
+        }
+
+        .dotted-line{
+            height: 1px;
+            border-bottom: 1px dashed #818995;
+            flex-grow: 1;
+        }
+
+        .amount{
+            @include font-20;
+            letter-spacing: -0.5px;
+            font-weight: 500;
+            font-family: $font2;
+            color: #161C2D;
+
+            &.total{
+                font-weight: 700;
+                @include font-20;
+                color: $heading;
+            }
+        }
+    }
+    .secondary_btn{
+        margin-top: 70px;
+        margin-bottom: 30px;
+
+        @include lg{
+            margin-top: 50px;
+        }
+        @include mmd{
+            margin-top: 40px;
+        }
+        @include sm{
+            margin-top: 30px;
+        }
+    }
+
+    &_package{
+        padding: 15px;
+        padding-left: 37px;
+        padding-right: 32px;
+
+        @include rtl{
+            padding-right: 37px;
+            padding-left: 32px;
+        }
+
+        @include mmd{
+            padding-left: 30px;
+            padding-right: 30px;
+        }
+
+        @include sm{
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+    }
+
+    &_success{
+        background: $white;
+        box-shadow: 0px 4px 57px 0px #0000001A;
+        border-radius: 30px;
+        padding: 80px;
+        padding-top: 50px;
+
+        @include xxl{
+            padding: 60px;
+        }
+
+        @include xl{
+            padding: 50px;
+        }
+        @include lg{
+            padding: 40px;
+        }
+        @include mmd{
+            padding: 30px;
+        }
+        @include sm{
+            padding: 20px;
+        }
+
+        .success{
+            &_img{
+                width: 200px;
+                height: 200px;
+                margin: 0 auto;
+
+                @include mmd{
+                    width: 120px;
+                    height: 120px;
+                }
+            }
+            &_message{
+                color: $paragraph;
+                @include font-20;
+                font-weight: 400;
+                font-family: $font2;
+                text-align: center;
+                margin-top: 20px;
+                max-width: 70%;
+                margin-left: auto;
+                margin-right: auto
+            }
+            &_action{
+                margin-top: 66px;
+
+                @include lg{
+                    margin-top: 40px;
+                }
+
+                @include mmd{
+                    margin-top: 30px;
+                }
+
+                @include sm{
+                    margin-top: 20px;
+                }
+                a{
+                    &.type1{
+                        @include button;
+                        @include ssm{
+                            width: 100%;
+                        }
+                    }
+                    &.type2{
+                        @include button($bg: $heading, $hoverbg: $secondary);
+                        @include ssm{
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .separetor{
+        height: 1px;
+        border-bottom: 1px dashed #B7BABD;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    &_payment_method{
+        .form-check{
+            background: #0000000D;
+            padding: 11px 15px;
+            border-radius: 8px;
+
+            @include mmd{
+                padding: 6px 12px;
+            }
+
+            &-input{
+                margin-left: 0;
+
+                @include rtl{
+                    margin-right: 0;
+                    margin-left: auto;
+                }
+            }
+
+            &-label{
+                color: #161C2D;
+                font-size: 15px;
+                line-height: 26px;
+                font-weight: 700;
+                font-family: $font2;
+                margin-left: 10px;
+                margin-bottom: 0;
+
+                @include rtl{
+                    margin-right: 10px;
+                    margin-left: 0;
+                }
+            }
+        }
+    }
+
+    .terms_agree{
+        margin-top: 20px;
+        margin-bottom: 80px;
+        font-size: 15px;
+        line-height: 26px;
+        letter-spacing: -0.1px;
+        font-weight: 400;
+        font-family: $font2;
+        color: #161C2D; 
+
+        @include mmd{
+            margin-bottom: 40px;
+        }
+
+        @include sm{
+            margin-bottom: 30px;
+        }
+
+        a{
+            color: #473BF0;
+
+            &:hover{
+                text-decoration: underline!important    ;
+                text-underline-offset: 4px;
+            }
+        }
+    }
+    &_next_btn{
+        min-height: 55px;
+        color: $white;
+        background: #6F3DFF;
+        font-family: $font2;
+        font-weight: 700;
+        @include font-16;
+        border-radius: 6px;
+        padding: 0 35px;
+        line-height: 1.3;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 0;
+        border-radius: 8px;
+
+        @include mmd{
+            min-height: 40px;
+        }
+
+        &:hover{
+            background: $heading;
+        }
+    }
+
+    .payment_method_icon{
+        height: 48px;
+        object-fit: contain;
+        object-position: center;
+
+        @include mmd{
+            height: 36px;
+        }
+
+        @include sm{
+            height: 26px;
+        }
+
+        @include xsm{
+            display: none;
+        }
+    }
+}
+
+.apply_coupon{
+    @include ssm{
+        input,button{
+            width: 100%;
+            max-width: 100%!important;
+        }
+    }
+}
+
+.coupon_applied{
+    &_info {
+        border: 1px solid #6F3DFF;
+        min-height: 40px;
+        padding-left: 10px;
+        border-radius: 6px;
+        overflow: hidden;
+        min-width: 220px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        @include rtl{
+            padding-right: 10px;
+            padding-left: 0;
+        }
+    
+        p{
+            color: #2A1932;
+            font-family: $font2;
+            font-weight: 700;
+            @include font-16;
+        }
+    
+        span{
+            background: #6F3DFF;
+            min-height: 40px;
+            display: inline-block;
+            padding: 0 10px;
+            color: white;
+            font-weight: 700;
+            font-family: $font2;
+            @include font-16;
+            display: flex;
+            align-items: center;
+            height: 100%;
+        }
+    }
+    &_remove{
+        color: $heading;
+        font-family: $font2;
+        font-weight: 400;
+        @include font-16;
+        text-decoration: underline!important;
+        text-underline-offset: 4px;
+        background: transparent;
+        border: 0;
+
+
+        &:hover{
+            color: $secondary;
+        }
+    }
+}

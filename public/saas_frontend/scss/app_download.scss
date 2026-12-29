@@ -1,0 +1,164 @@
+@import 'variables';
+@import 'mixins';
+@import 'media_quers';
+
+.app_download_section{
+    background: linear-gradient(135.66deg, #FF9898 14.73%, #8054FF 86.33%);
+    position: relative;
+    max-height: 425px;
+    height: 425px;
+    border-radius: 20px;
+    padding: 50px;
+    margin-top: 250px;
+
+    @include xl{
+        margin-top: 180px;
+    }
+
+    @include lg{
+        padding: 40px;
+        height: 350px;
+        max-height: 350px;
+        margin-top: 200px;
+    }
+
+    @include mmd{
+        padding: 25px;
+        height: 280px;
+        max-height: 280px;
+        margin-top: 100px;
+    }
+
+    @include sm{
+        max-height: 180px;
+        height: 180px;
+        border-radius: 10px;
+    }
+    @include ssm{
+        max-height: 160px;
+        height: 160px;
+        border-radius: 10px;
+    }
+
+    .row{
+        height: 100%;
+    }
+
+    &::before{
+        content: url(../img/app_download/bg.png);
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        height: 370px;
+        width: auto;
+        overflow: hidden;
+
+        @include lg{
+            height: 250px;
+            width: 500px;
+        }
+
+        @include mmd{
+            height: 240px;
+            width: 400px;
+        }
+
+        @include sm{
+            height: 150px;
+            width: 300px;
+        }
+    }
+    &_img{
+        width: 416px;
+        height: auto;
+        z-index: 2;
+        position: absolute;
+        bottom: 0;
+        right: 90px;
+
+        @include lg{
+            right: 60px;
+            width: 350px;
+        }
+
+        @include mmd{
+            width: 260px;
+            right: 50px;
+        }
+
+        @include sm{
+            right: 40px;
+            width: 180px;
+        }
+        @include ssm{
+            right: 30px;
+            width: 150px;
+        }
+
+        @include xsm{
+            display: none;
+        }
+        @include rtl{
+            left: 90px;
+            right: auto;
+
+            @include lg{
+                left: 60px;
+                right: auto;
+            }
+    
+            @include mmd{
+                left: 50px;
+                right: auto;
+            }
+    
+            @include sm{
+                left: 40px;
+                right: auto;
+            }
+            @include ssm{
+                left: 30px;
+                right: auto;
+            }
+        }
+    }
+
+    h2{
+        @include font-48;
+        font-family: $font1;
+        font-weight: 600;
+        color: $white;
+        margin-bottom: 40px;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+                line-clamp: 2; 
+        -webkit-box-orient: vertical;
+
+        @include sm{
+            margin-bottom: 20px;
+        }
+    }
+
+    .links{
+
+        @include ssm{
+            gap: 10px!important;
+        }
+        a{
+            img{
+                height: 58px;
+                width: auto;
+
+                @include mmd{
+                    height: 35px;
+                }
+
+                @include ssm{
+                    height: 25px;
+                }
+            }
+        }
+    }
+}

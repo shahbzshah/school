@@ -1,0 +1,39 @@
+<?php
+
+namespace Database\Factories;
+
+use App\Models\SmStaff;
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+class SmStaffFactory extends Factory
+{
+    /**
+     * Define the model's default state.
+     *
+     * @return array
+     */
+    public $roles = [4, 5, 6, 7, 8, 9];
+
+    public $i = 0;
+
+    /**
+     * The name of the factory's corresponding model.
+     *
+     * @var string
+     */
+    protected $model = SmStaff::class;
+
+    public function definition()
+    {
+        return [
+            'full_name' => $this->faker->firstNameMale,
+            'basic_salary' => 30000,
+            'designation_id' => 1,
+            'department_id' => 1,
+            'user_id' => 1,
+            'role_id' => 4,
+            'gender_id' => 1,
+            'school_id' => 1,
+        ];
+    }
+}
