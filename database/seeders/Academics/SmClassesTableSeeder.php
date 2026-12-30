@@ -62,7 +62,7 @@ class SmClassesTableSeeder extends Seeder
 
                     SmParent::factory()->times(1)->create([
                         'school_id' => $school_id,
-                        'guardians_email' => 'guardian_'.$student->id.'@megahent.com',
+                        'guardians_email' => 'guardian_'.$student->id.'@megahschool.com',
                     ])->each(function ($parent) use ($student, $school_id): void {
                         $student->parent_id = $parent->id;
                         $student->save();

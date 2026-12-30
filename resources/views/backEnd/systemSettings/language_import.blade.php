@@ -34,7 +34,7 @@
                         @endif
                         <div class="white-box sm_mb_20  ">
                             <div class="add-visitor">
-                                <a href="https://ticket.aorasoft.com/single/content/917" target="_blank"><strong class="text-info">Before Upload Please Read Documentation Properly</strong></a>
+                                <a href="https://megahschool.com" target="_blank"><strong class="text-info">Before Upload Please Read Documentation Properly</strong></a>
                                 <input type="hidden" value="{{ $language->language_universal }}" name="language">
                                 <div class="row">
                                     <div class="col-12">

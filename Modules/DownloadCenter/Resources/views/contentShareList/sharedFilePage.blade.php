@@ -10,7 +10,7 @@
     @else
         <link rel="icon" href="{{ assetPath('public/uploads/settings/favicon.png') }}" type="image/png" />
     @endif
-    <title>{{ @schoolConfig()->school_name ? @schoolConfig()->school_name : 'MegahEnt ERP' }} |
+    <title>{{ @schoolConfig()->school_name ? @schoolConfig()->school_name : 'Megah School ERP' }} |
         @lang('downloadCenter.shared_content')
     </title>
     <style>

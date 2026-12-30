@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-    <title> MegahEnt school management software & School management system </title>
-    <meta name="description" content="MegahEnt is 100+ unique feature enable school management software system. It can manage all type of school, academy and any educational institution. ">
+    <title> Megah School school management software & School management system </title>
+    <meta name="description" content="Megah School is 100+ unique feature enable school management software system. It can manage all type of school, academy and any educational institution. ">
     <meta name="keywords" content="School Management Software, School Management System, School ERP software, school ERP system, Academy management software">
     <meta name="ahrefs-site-verification" content="578d1aa1e01051e3ac46df77d602eb6846f676a092e33c9befa5ce2395403bd2">
     <meta name="google-site-verification" content="oXBw6wz6Ie5UTDB4h1JRUXHDZE2n-uGO2lm1HVYcA-c" />
@@ -30,8 +30,8 @@
         [ {
           "context" : "http://schema.org",
           "@type" : "SoftwareApplication",
-          "name" : "MegahEnt - Best School Management software system",
-          "url" : "http://megahent.com/",
+          "name" : "Megah School - Best School Management software system",
+          "url" : "http://megahschool.com/",
           "author" : {
             "@type" : "Company",
             "name" : "Spondon IT"
@@ -39,10 +39,10 @@
           "datePublished" : "2019-05-28",
           "publisher" : {
             "@type" : "School Management ERP software",
-            "name" : "MegahEnt"
+            "name" : "Megah School"
           },
           "applicationCategory" : "ERP Software",
-          "downloadUrl" : "http://megahent.com",
+          "downloadUrl" : "http://megahschool.com",
           "operatingSystem" : "2019",
           "requirements" : "in a complete",
           "softwareVersion" : "2.0",
@@ -63,22 +63,22 @@
 
     <!-- Twitter Card data -->
     <meta name="twitter:card" content="summary"/>
-    <meta name="twitter:site" content="@MegahEnt"/>
-    <meta name="twitter:creator" content="@MegahEnt"/>
-    <meta name="twitter:url" content="//infix.com/"/>
+    <meta name="twitter:site" content="@Megah School"/>
+    <meta name="twitter:creator" content="@Megah School"/>
+    <meta name="twitter:url" content="https://megahschool.com/"/>
     <meta name="twitter:title" The Ultimate Education Management System For School,  Institute & Academy"/>
-    <meta name="twitter:description" content="MegahEnt is a well known School management system and its ERP based Software. So try the free demo today!. Cause MegahEnt offers 100+  featured, well-documented and latest academic management software system.. By this multipurpose software system, you can easily manage your school,  university or any kind of organization educational institute. So we can provide you speedy, Secure and clean coded Flexible academy and school management system at affordable prices!"/>
+    <meta name="twitter:description" content="Megah School is a well known School management system and its ERP based Software. So try the free demo today!. Cause Megah School offers 100+  featured, well-documented and latest academic management software system.. By this multipurpose software system, you can easily manage your school,  university or any kind of organization educational institute. So we can provide you speedy, Secure and clean coded Flexible academy and school management system at affordable prices!"/>
 
 
     <!-- Open Graph data -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="//megahent.com/"/>
-    <meta property="og:title" content="School Management ERP Software & School Management System - MegahEnt"/>
+    <meta property="og:url" content="//megahschool.com/"/>
+    <meta property="og:title" content="School Management ERP Software & School Management System - Megah School"/>
 
-    <meta property="og:description" content="MegahEnt is a well known School management system and its ERP based Software. So try the free demo today!. Cause MegahEnt offers 100+  featured, well-documented and latest academic management software system.. By this multipurpose software system, you can easily manage your school,  university or any kind of organization educational institute. So we can provide you speedy, Secure and clean coded Flexible academy and school management system at affordable prices!"/>
-    <meta property="og:site_name" content="MegahEnt" />
+    <meta property="og:description" content="Megah School is a well known School management system and its ERP based Software. So try the free demo today!. Cause Megah School offers 100+  featured, well-documented and latest academic management software system.. By this multipurpose software system, you can easily manage your school,  university or any kind of organization educational institute. So we can provide you speedy, Secure and clean coded Flexible academy and school management system at affordable prices!"/>
+    <meta property="og:site_name" content="Megah School" />
 
-    <link rel="canonical" href="http://megahent.com" hreflang="en-us" />
+    <link rel="canonical" href="http://megahschool.com" hreflang="en-us" />
 
     <link rel="icon" href="{{assetPath('public/landing/img/favicon.ico')}}">
     <!-- Bootstrap CSS -->
@@ -105,10 +105,10 @@
                     <div class="banner_text_iner">
                         <h1>The Ultimate Education Management System for School,  Institute & Academy </h1>
                         <p>Managing various administrative tasks in one place is now quite easy and time
-                            savior with this MegahEnt and Give your valued time to your institute that will
+                            savior with this Megah School and Give your valued time to your institute that will
                             increase next generation productivity for our society.</p>
                         @if(!moduleStatusCheck('Saas'))
-                            <a  class="btn_1" target="_blank" href="mailto:hello@aorasoft.com?subject=Request for MegahEnt SaaS Application Demo!&body=Could you please arrange a demo for the MegahEnt SaaS application at your earliest convenience?"> <i class="ti-email"></i> For Saas Demo</a>
+                            <a  class="btn_1" target="_blank" href="mailto:info@megahschool.com?subject=Request for Megah School SaaS Application Demo!&body=Could you please arrange a demo for the Megah School SaaS application at your earliest convenience?"> <i class="ti-email"></i> For Saas Demo</a>
                         @endif
                         <a href="{{url('/home')}}" class="btn_2" target="_blank"> <i class="ti-package"></i> Try Live Demo</a>
                     </div>
@@ -153,8 +153,8 @@
                             </li>
                         </ul>
                     </div>
-                    <!-- <a class="btn_1 d-none d-lg-block" target="_blank" href="http://salespanel.megahent.com/">Purchase</a> -->
-                    <a class="btn_1 d-none d-lg-block" target="_blank" href="https://aorasoft.com">Purchase</a>
+                    <!-- <a class="btn_1 d-none d-lg-block" target="_blank" href="http://salespanel.megahschool.com/">Purchase</a> -->
+                    <a class="btn_1 d-none d-lg-block" target="_blank" href="https://megahschool.com">Purchase</a>
                 </nav>
             </div>
         </div>
@@ -182,7 +182,7 @@
                     <div class="single_feature_part">
                         <span class="single_feature_icon"><i class="ti-layout-grid3"></i></span>
                         <h4>Tons of Features</h4>
-                        <p>MegahEnt has all in one place. You’ll find everything what you are looking into education
+                        <p>Megah School has all in one place. You’ll find everything what you are looking into education
                             management system software. </p>
                     </div>
                 </div>
@@ -202,7 +202,7 @@
                     <div class="single_feature_part">
                         <span class="single_feature_icon"><i class="ti-layers"></i></span>
                         <h4>Proper Documentation</h4>
-                        <p>You know! Smart Idea always comes to well planners. And Our MegahEnt is Smart for its Well
+                        <p>You know! Smart Idea always comes to well planners. And Our Megah School is Smart for its Well
                             Documentation.
                         </p>
                     </div>
@@ -230,7 +230,7 @@
         <div class="row align-items-center">
             <div class="col-md-12 col-lg-12">
                 <div class="video_section_text text-center">
-                    <h2>Take A look Our MegahEnt Overview in Video</h2>
+                    <h2>Take A look Our Megah School Overview in Video</h2>
 
                     <p>What’s query you have in mind? How it works? Have look a Look in our videos you’ll crystal
                         clear about it.</p>
@@ -470,8 +470,8 @@
             <div class="col-xl-6 col-md-8">
                 <div class="section_tittle text-center">
                     <h5>AMazing Features</h5>
-                    <h2>More Features Has MegahEnt</h2>
-                    <p>it's vast! MegahEnt has more additional feature that will expect in a complete solution.</p>
+                    <h2>More Features Has Megah School</h2>
+                    <p>it's vast! Megah School has more additional feature that will expect in a complete solution.</p>
                 </div>
             </div>
         </div>
@@ -635,7 +635,7 @@
             <div class="col-xl-7 col-md-8">
                 <div class="section_tittle text-center">
                     <h5>Application Support</h5>
-                    <h2>MegahEnt Support Centre</h2>
+                    <h2>Megah School Support Centre</h2>
                     <p>Need faster help? Ask your queries here. You’ll get instant help from us.</p>
                 </div>
             </div>
@@ -643,7 +643,7 @@
         <div class="row justify-content-center">
 
             <div class="col-md-6">
-                <a href="https://ticket.aorasoft.com/infixedu" target="_blank">
+                <a href="https://megahschool.com" target="_blank">
                     <div class="single_feature">
                         <div class="single_feature_part">
                                 <span class="single_feature_icon"><i class="ti-headphone-alt"></i>
@@ -653,7 +653,7 @@
                 </a>
             </div>
             <div class="col-md-6">
-                <a class="support-link" target="_blank" href="https://ticket.aorasoft.com/infixedu">
+                <a class="support-link" target="_blank" href="https://megahschool.com">
                     <div class="single_feature">
                         <div class="single_feature_part">
                             <span class="single_feature_icon"><i class="ti-write"></i></span>
@@ -677,10 +677,10 @@
 
                     <img src="{{assetPath('public/landing/img/logo.png')}}" alt="">
                     <h2>So Finally You Are Here! Now, All You Know About Our Features.</h2>
-                    <p>We Believe! It won’t a wrong decision in Purchasing our MegahEnt for your Institute.</p>
-                    <!-- <a href="http://salespanel.megahent.com/" class="footer_btn"> <i class="ti-shopping-cart-full"></i> -->
-                    <a href="https://aorasoft.com" target="_blank" class="footer_btn"> <i class="ti-shopping-cart-full"></i>
-                        <h3>Purchase infix</h3>
+                    <p>We Believe! It won’t a wrong decision in Purchasing our Megah School for your Institute.</p>
+                    <!-- <a href="http://salespanel.megahschool.com/" class="footer_btn"> <i class="ti-shopping-cart-full"></i> -->
+                    <a href="https://megahschool.com" target="_blank" class="footer_btn"> <i class="ti-shopping-cart-full"></i>
+                        <h3>Megah School</h3>
                         <p>The Ultimate Education ERP</p>
                     </a>
                 </div>
@@ -689,7 +689,7 @@
         <div class="row justify-content-center">
             <div class="col-lg-8">
                 <div class="copyright_text">
-                    <p> <img src="{{assetPath('public/landing/img/copyright.svg')}}" alt="#"> 2019-2020 MegahEnt - Ultimate Education ERP. All Rights
+                    <p> <img src="{{assetPath('public/landing/img/copyright.svg')}}" alt="#"> 2019-2020 Megah School - Ultimate Education ERP. All Rights
                         Reserved to <a href="#">Codetheme </a> .</p>
                 </div>
             </div>

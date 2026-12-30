@@ -84,7 +84,7 @@ class InvitationRepository
             ->whereIn('id', array_merge($to, $from))
             ->get();
 
-        // ==MegahEnt==
+        // ==Megah School==
 
         if (app('general_settings')->get('chat_open') === 'no' && app('general_settings')->get('chat_can_teacher_chat_with_parents') === 'no') {
             foreach ($users as $index => $user) {
@@ -94,7 +94,7 @@ class InvitationRepository
             }
         }
 
-        // ==End MegahEnt==
+        // ==End Megah School==
 
         foreach ($users as $user) {
             $last = $user->ownConversations->where('to_id', auth()->id())

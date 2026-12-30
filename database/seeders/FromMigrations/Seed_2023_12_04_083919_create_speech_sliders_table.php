@@ -23,7 +23,7 @@ class Seed_2023_12_04_083919_create_speech_sliders_table extends Seeder
                                 'name' => fake()->name,
                                 'title' => 'Speech From '.$data,
                                 'designation' => $data,
-                                'speech' => 'MegahEnt is a traditional and reputed school, the students use their talents to develop creative spirit in creating skilled citizens, and the light of education has shown people the way of life.',
+                                'speech' => 'Megah School is a traditional and reputed school, the students use their talents to develop creative spirit in creating skilled citizens, and the light of education has shown people the way of life.',
                                 'image' => sprintf('public/uploads/theme/edulia/speech_slider/speech-%s.jpg', $key),
                                 'school_id' => 1,
                             ],

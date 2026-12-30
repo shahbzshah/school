@@ -317,9 +317,9 @@
                                                     <img src="{{asset(generalSetting()->logo)}}" alt="{{generalSetting()->school_name }}">
                                                 </div>
                                                 <div class="">
-                                                    <h4>{{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}}</h4>
-                                                    <h5>{{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}}</h5>
-                                                    <h5>{{isset(generalSetting()->email)?generalSetting()->email:'hello@aorasoft.com'}}</h5>
+                                                    <h4>{{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}}</h4>
+                                                    <h5>{{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}}</h5>
+                                                    <h5>{{isset(generalSetting()->email)?generalSetting()->email:'info@megahschool.com'}}</h5>
                                                     <h5>{{isset(generalSetting()->phone)?generalSetting()->phone:'+96897002784'}}</h5>
                                                 </div>
                                             </div>

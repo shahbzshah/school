@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>CBC settings</title>
+    <title>Megah School | CBC settings</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <style>
         body { font-family: Arial, sans-serif; background: #f4f6fb; color: #1f2937; margin: 0; padding: 24px; }
@@ -29,6 +29,13 @@
 </head>
 <body>
 <div class="wrap">
+    <div class="card" style="display:flex; align-items:center; gap:14px;">
+        <img src="{{ assetPath('public/uploads/settings/logo.png') }}" alt="Megah School" style="height:48px;">
+        <div>
+            <div style="font-weight:bold; font-size:18px;">Megah School</div>
+            <div class="muted">CBC settings</div>
+        </div>
+    </div>
     <div class="card">
         <h1>CBC settings</h1>
         <p class="muted">Use Competency-Based Curriculum (CBC) or 8-4-4 for this school. CBC covers PP1 to Grade 9 and uses competency levels EE, ME, AE and BE.</p>

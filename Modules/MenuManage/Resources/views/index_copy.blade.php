@@ -210,7 +210,7 @@
                                                                 value="{{ $row2->infix_module_id }}">
                                                             <input id="Sub_Module_{{ $row2->infix_module_id }}"
                                                                 name="module_id[]" value="{{ $row2->infix_module_id }}"
-                                                                class="infix_csk common-radio module_id_{{ $module_info->infix_module_id }} module_link"
+                                                                class="megah_csk common-radio module_id_{{ $module_info->infix_module_id }} module_link"
                                                                 type="checkbox"
                                                                 {{ $check_sidebar != '' ? (in_array($row2->infix_module_id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                             <label
@@ -237,7 +237,7 @@
                                                                         <input id="Option_{{ $row3->id }}"
                                                                             name="module_id[]"
                                                                             value="{{ $row3->infix_module_id }}"
-                                                                            class="infix_csk common-radio module_id_{{ $module_info->infix_module_id }} module_option_{{ $module_info->infix_module_id }}_{{ $row2->infix_module_id }} module_link_option"
+                                                                            class="megah_csk common-radio module_id_{{ $module_info->infix_module_id }} module_option_{{ $module_info->infix_module_id }}_{{ $row2->infix_module_id }} module_link_option"
                                                                             type="checkbox"
                                                                             {{ !empty($check_sidebar) ? (in_array($row3->infix_module_id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                                         <label class="nowrap"
@@ -292,7 +292,7 @@
                                                             value="{{ $row2->id }}">
                                                         <input id="Sub_Module_{{ $row2->id }}" name="module_id[]"
                                                             value="{{ $row2->id }}"
-                                                            class="infix_csk common-radio module_id_{{ $module_info->id }} module_link"
+                                                            class="megah_csk common-radio module_id_{{ $module_info->id }} module_link"
                                                             type="checkbox"
                                                             {{ $check_sidebar != '' ? (in_array($row2->id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                         <label
@@ -312,7 +312,7 @@
                                                                         value="{{ $row3->id }}">
                                                                     <input id="Option_{{ $row3->id }}"
                                                                         name="module_id[]" value="{{ $row3->id }}"
-                                                                        class="infix_csk common-radio module_id_{{ $module_info->id }} module_option_{{ $module_info->id }}_{{ $row2->id }} module_link_option"
+                                                                        class="megah_csk common-radio module_id_{{ $module_info->id }} module_option_{{ $module_info->id }}_{{ $row2->id }} module_link_option"
                                                                         type="checkbox"
                                                                         {{ !empty($check_sidebar) ? (in_array($row3->id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                                     <label class="nowrap"
@@ -372,7 +372,7 @@
                                                                 value="{{ $row2->id }}">
                                                             <input id="Sub_Module_{{ $row2->id }}" name="module_id[]"
                                                                 value="{{ $row2->id }}"
-                                                                class="infix_csk common-radio module_id_{{ $module_info->id }} module_link"
+                                                                class="megah_csk common-radio module_id_{{ $module_info->id }} module_link"
                                                                 type="checkbox"
                                                                 {{ $check_sidebar != '' ? (in_array($row2->id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                             <label
@@ -392,7 +392,7 @@
                                                                             value="{{ $row3->id }}">
                                                                         <input id="Option_{{ $row3->id }}"
                                                                             name="module_id[]" value="{{ $row3->id }}"
-                                                                            class="infix_csk common-radio module_id_{{ $module_info->id }} module_option_{{ $module_info->id }}_{{ $row2->id }} module_link_option"
+                                                                            class="megah_csk common-radio module_id_{{ $module_info->id }} module_option_{{ $module_info->id }}_{{ $row2->id }} module_link_option"
                                                                             type="checkbox"
                                                                             {{ !empty($check_sidebar) ? (in_array($row3->id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                                         <label class="nowrap"

@@ -19,20 +19,20 @@ class SmNewsSeeder extends Seeder
 
         $staticNews = [
             [
-                'title' => 'Digital Transformation in Education: MegahEnt Paving the Way',
-                'body' => 'MegahEnt is leading the charge in digital transformation, revolutionizing the way education is delivered. With cloud-based solutions and real-time data analytics, MegahEnt enables institutions to streamline operations, enhance student engagement, and foster a culture of innovation. This shift not only modernizes the classroom but also prepares students for a digital-first world.',
+                'title' => 'Digital Transformation in Education: Megah School Paving the Way',
+                'body' => 'Megah School is leading the charge in digital transformation, revolutionizing the way education is delivered. With cloud-based solutions and real-time data analytics, Megah School enables institutions to streamline operations, enhance student engagement, and foster a culture of innovation. This shift not only modernizes the classroom but also prepares students for a digital-first world.',
             ],
             [
-                'title' => 'Success Stories: How MegahEnt ERP Empowers Schools Worldwide',
-                'body' => "MegahEnt's ERP system has empowered schools across the globe to transform their administration and academic processes. By simplifying management, enhancing communication, and improving resource allocation, MegahEnt has helped schools deliver better educational experiences. Schools in multiple countries report increased efficiency, reduced costs, and greater student satisfaction thanks to this robust ERP solution.",
+                'title' => 'Success Stories: How Megah School ERP Empowers Schools Worldwide',
+                'body' => "Megah School's ERP system has empowered schools across the globe to transform their administration and academic processes. By simplifying management, enhancing communication, and improving resource allocation, Megah School has helped schools deliver better educational experiences. Schools in multiple countries report increased efficiency, reduced costs, and greater student satisfaction thanks to this robust ERP solution.",
             ],
             [
-                'title' => 'MegahEnt Launches Enhanced Features for a Seamless School Year',
-                'body' => 'The new features launched by MegahEnt are designed to support schools in creating a seamless and productive academic year. From updated enrollment tools and attendance tracking to advanced reporting capabilities, these enhancements offer educators and administrators more control and insight than ever before, driving educational success across all levels.',
+                'title' => 'Megah School Launches Enhanced Features for a Seamless School Year',
+                'body' => 'The new features launched by Megah School are designed to support schools in creating a seamless and productive academic year. From updated enrollment tools and attendance tracking to advanced reporting capabilities, these enhancements offer educators and administrators more control and insight than ever before, driving educational success across all levels.',
             ],
             [
-                'title' => 'Innovations in School Management: The Future of MegahEnt',
-                'body' => 'MegahEnt is pioneering innovations in school management, incorporating AI-driven analytics and mobile-friendly platforms that make educational management more efficient and data-informed. These advancements empower educators and administrators to manage resources, track student performance, and optimize curricula with unprecedented ease, setting new standards in education technology.',
+                'title' => 'Innovations in School Management: The Future of Megah School',
+                'body' => 'Megah School is pioneering innovations in school management, incorporating AI-driven analytics and mobile-friendly platforms that make educational management more efficient and data-informed. These advancements empower educators and administrators to manage resources, track student performance, and optimize curricula with unprecedented ease, setting new standards in education technology.',
             ],
         ];
 

@@ -585,7 +585,7 @@ table.dataTable td {
 }
 
 @media only screen and (max-width:575px) {
-    .header_right .infix_session:not(.dropdown .infix_session),
+    .header_right .megah_session:not(.dropdown .megah_session),
     .header_right .languageChange:not(.dropdown .languageChange) {
         display: none !important;
     }

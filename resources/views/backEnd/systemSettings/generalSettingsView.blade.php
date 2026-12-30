@@ -702,7 +702,7 @@
 
                                                 @else
 
-                                                Copyright 2019 All rights reserved by Codethemes
+                                                Copyright 2019 All rights reserved by Megah School
                                                 @endif
                                             </div>
                                         </div>

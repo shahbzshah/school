@@ -414,7 +414,7 @@
                                                                                 <input id="Sub_Module_{{ $row2->id }}"
                                                                                     name="child_module_id[]"
                                                                                     value="{{ $row2->id }}"
-                                                                                    class="infix_csk common-radio  module_id_{{ $module_info->id }} module_link"
+                                                                                    class="megah_csk common-radio  module_id_{{ $module_info->id }} module_link"
                                                                                     checked type="checkbox">
 
                                                                                 <label

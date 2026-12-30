@@ -2,7 +2,7 @@
 
 return [
     'Welcome to' => 'مرحبا بك',
-    'InfixEdu' => 'MegahEnt',
+    'Megah School' => 'Megah School',
     'Students' => 'الطلبة',
     'Leave' => 'الإجازات',
     'Staff' => 'الموظفين',

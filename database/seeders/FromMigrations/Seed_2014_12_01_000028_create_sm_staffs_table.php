@@ -29,7 +29,7 @@ class Seed_2014_12_01_000028_create_sm_staffs_table extends Seeder
                 'first_name' => 'Super',
                 'last_name' => 'Admin',
                 'full_name' => 'Super Admin',
-                'email' => 'admin@megahent.com',
+                'email' => 'admin@megahschool.com',
                 'role_id' => 1,
                 'school_id' => 1,
                 'created_at' => date('Y-m-d h:i:s'),

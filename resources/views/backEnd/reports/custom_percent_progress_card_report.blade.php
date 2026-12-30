@@ -356,14 +356,14 @@
                                                         <div class="col-lg-8 text-center">
                                                             <h3 class="text-white"
                                                                 style="font-size: 30px; margin-bottom: 0px;">
-                                                                {{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}}
+                                                                {{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}}
                                                             </h3>
                                                             <p class="text-white mb-0" style="font-size: 16px;">
-                                                                {{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}}
+                                                                {{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}}
                                                             </p>
                                                             <p class="text-white mb-0" style="font-size: 16px;">
                                                                 @lang('common.email')
-                                                                : {{isset(generalSetting()->email)?generalSetting()->email:'hello@aorasoft.com'}}
+                                                                : {{isset(generalSetting()->email)?generalSetting()->email:'info@megahschool.com'}}
                                                                 , @lang('common.phone')
                                                                 : {{isset(generalSetting()->phone)?generalSetting()->phone:'+96897002784'}}
                                                             </p>

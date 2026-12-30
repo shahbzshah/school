@@ -1017,10 +1017,10 @@
                                          alt="{{generalSetting()->school_name}}">
                                 </div>
                                 <div class="company_info">
-                                    <h3>{{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}}</h3>
-                                    <h5>{{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}}</h5>
+                                    <h3>{{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}}</h3>
+                                    <h5>{{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}}</h5>
                                     <h5>@lang('common.email')
-                                        : {{isset(generalSetting()->email)?generalSetting()->email:'hello@aorasoft.com'}}
+                                        : {{isset(generalSetting()->email)?generalSetting()->email:'info@megahschool.com'}}
                                         , @lang('common.phone')
                                         : {{isset(generalSetting()->phone)?generalSetting()->phone:'+96897002784'}}</h5>
                                 </div>
@@ -1655,10 +1655,10 @@
                                     </h2>
                                 </div>
                                 <div class="company_info">
-                                    <h3>{{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}}</h3>
-                                    <h5>{{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}}</h5>
+                                    <h3>{{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}}</h3>
+                                    <h5>{{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}}</h5>
                                     <h5>@lang('exam.email')
-                                        : {{isset(generalSetting()->email)?generalSetting()->email:'hello@aorasoft.com'}}
+                                        : {{isset(generalSetting()->email)?generalSetting()->email:'info@megahschool.com'}}
                                         , @lang('exam.phone')
                                         : {{isset(generalSetting()->phone)?generalSetting()->phone:'+96897002784 '}}</h5>
                                 </div>
@@ -1684,10 +1684,10 @@
                                                                 </h2>
                                                             </div>
                                                             <div class="company_info">
-                                                                <h3>{{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}}</h3>
-                                                                <h5>{{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}}</h5>
+                                                                <h3>{{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}}</h3>
+                                                                <h5>{{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}}</h5>
                                                                 <h5>@lang('common.email')
-                                                                    : {{isset(generalSetting()->email)?generalSetting()->email:'hello@aorasoft.com'}}
+                                                                    : {{isset(generalSetting()->email)?generalSetting()->email:'info@megahschool.com'}}
                                                                     , @lang('common.phone')
                                                                     : {{isset(generalSetting()->phone)?generalSetting()->phone:'+96897002784 '}}</h5>
                                                             </div>

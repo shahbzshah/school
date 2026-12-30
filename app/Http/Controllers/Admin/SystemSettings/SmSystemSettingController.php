@@ -342,7 +342,9 @@ class SmSystemSettingController extends Controller
         }
         $active_sms_service = SmSmsGateway::where('school_id', Auth::user()->school_id)->where('active_status', 1)->first();
 
-        return view('backEnd.systemSettings.smsSettings', compact('sms_services', 'active_sms_service', 'all_sms_services'));
+        $messaging = app(\App\Services\Messaging\MessageService::class)->settingsPageData((int) Auth::user()->school_id);
+
+        return view('backEnd.systemSettings.smsSettings', compact('sms_services', 'active_sms_service', 'all_sms_services', 'messaging'));
     }
 
     public function languageSettings()
@@ -1727,7 +1729,9 @@ class SmSystemSettingController extends Controller
 
         $bank_accounts = SmBankAccount::where('school_id', Auth::user()->school_id)->get();
 
-        return view('backEnd.systemSettings.paymentMethodSettings', compact('PaymentMethods', 'paymeny_gateway', 'paymeny_gateway_settings', 'payment_methods', 'bank_accounts'));
+        $mpesaSetting = \App\Models\SmMpesaSetting::forSchool((int) Auth::user()->school_id);
+
+        return view('backEnd.systemSettings.paymentMethodSettings', compact('PaymentMethods', 'paymeny_gateway', 'paymeny_gateway_settings', 'payment_methods', 'bank_accounts', 'mpesaSetting'));
 
     }
 

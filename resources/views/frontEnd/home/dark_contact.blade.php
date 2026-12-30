@@ -133,7 +133,7 @@
                                 
                             </div>
                             <div class="primary_input mt-20">
-                                <input class="primary_input_field form-control" placeholder="info@codethemes.com" type="text" id="">
+                                <input class="primary_input_field form-control" placeholder="info@megahschool.com" type="text" id="">
                                 
                             </div>
                             <div class="primary_input mt-20">
@@ -181,25 +181,25 @@
 							<h4>Health Care</h4>
 						</div>
 						<ul>
-							<li><a href="#"></a>MegahEnt Health Care</a></li><a href="#">
-                            <li><a href="#"></a>MegahEnt Children’s Health</a></li>
+							<li><a href="#"></a>Megah School Health Care</a></li><a href="#">
+                            <li><a href="#"></a>Megah School Children’s Health</a></li>
 							<li><a href="#"></a>Interdisciplinary Research</a></li>
-							<li><a href="#"></a>MegahEnt Online</a></li>
-							<li><a href="#"></a>MegahEnt Research Centers</a></li>
+							<li><a href="#"></a>Megah School Online</a></li>
+							<li><a href="#"></a>Megah School Research Centers</a></li>
 						</ul>
 					</aside>
 				</div>
 				<div class="col-lg-3 col-sm-6">
 					<aside class="f_widget ab_widget">
 						<div class="f_title">
-							<h4>About MegahEnt</h4>
+							<h4>About Megah School</h4>
 						</div>
 						<ul>
-							<li><a href="#"></a>MegahEnt Health Care</a></li><a href="#">
-                            <li><a href="#"></a>MegahEnt Children’s Health</a></li>
+							<li><a href="#"></a>Megah School Health Care</a></li><a href="#">
+                            <li><a href="#"></a>Megah School Children’s Health</a></li>
 							<li><a href="#"></a>Interdisciplinary Research</a></li>
-							<li><a href="#"></a>MegahEnt Online</a></li>
-							<li><a href="#"></a>MegahEnt Research Centers</a></li>
+							<li><a href="#"></a>Megah School Online</a></li>
+							<li><a href="#"></a>Megah School Research Centers</a></li>
 						</ul>
 					</aside>
 				</div>
@@ -221,7 +221,7 @@
 			<div class="row single-footer-widget">
 				<div class="col-lg-8 col-md-9">
 					<div class="copy_right_text">
-						<p>Copyright © 2018 All rights reserved <a href="#">MegahEnt</a>. The Ultimate Education ERP</p>
+						<p>Copyright © 2018 All rights reserved <a href="#">Megah School</a>. The Ultimate Education ERP</p>
 					</div>
 				</div>
 				<div class="col-lg-4 col-md-3">

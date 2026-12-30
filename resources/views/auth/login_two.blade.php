@@ -3,7 +3,7 @@ $setting = generalSetting();
 if (isset($setting->copyright_text)) {
     generalSetting()->copyright_text = $setting->copyright_text;
 } else {
-    generalSetting()->copyright_text = "Copyright © " . date('Y') . " All rights reserved | This application is made with by Codethemes";
+    generalSetting()->copyright_text = "Copyright © " . date('Y') . " All rights reserved | This application is made with by Megah School";
 }
 if (isset($setting->logo)) {
     generalSetting()->logo = $setting->logo;

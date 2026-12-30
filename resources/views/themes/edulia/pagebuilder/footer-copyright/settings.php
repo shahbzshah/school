@@ -9,7 +9,7 @@ return [
         [
             'id' => 'footer-copy-right-text',
             'type' => 'text',
-            'value' => '© 2026 MegahEnt. All rights reserved. Made By CodeThemes.',
+            'value' => '© 2026 Megah School. All rights reserved. Made By Megah School.',
             'class' => '',
             'label_title' => __('edulia.footer_copy_right_text'),
             'label_desc' => '',

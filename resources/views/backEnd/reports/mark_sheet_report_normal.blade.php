@@ -543,11 +543,11 @@
                                                              alt="{{generalSetting()->school_name}}">
                                                     </div>
                                                     <div class="col-lg-6 ml-30">
-                                                        <h3 class="text-white"> {{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}} </h3>
-                                                        <p class="text-white mb-0"> {{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}} </p>
+                                                        <h3 class="text-white"> {{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}} </h3>
+                                                        <p class="text-white mb-0"> {{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}} </p>
                                                         <p class="text-white mb-0">
                                                             @lang('common.email'): <span
-                                                                    class="text-lowercase">{{isset(generalSetting()->email)?generalSetting()->email:'hello@aorasoft.com'}}</span>,
+                                                                    class="text-lowercase">{{isset(generalSetting()->email)?generalSetting()->email:'info@megahschool.com'}}</span>,
                                                             @lang('common.phone')
                                                             : {{isset(generalSetting()->phone)?generalSetting()->phone:'+96897002784'}}
                                                         </p>

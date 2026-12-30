@@ -58,13 +58,13 @@
         <div class="marksheet_container" id="print_sheet">
             <div class="institute_info text-center mb-2">
                 <h3 class="institute_name text-uppercase mb-0">
-                    {{ isset(generalSetting()->school_name) ? generalSetting()->school_name : 'MegahEnt School Management ERP' }}
+                    {{ isset(generalSetting()->school_name) ? generalSetting()->school_name : 'Megah School Management ERP' }}
                 </h3>
                 <p class="institute_address">
-                    {{ isset(generalSetting()->address) ? generalSetting()->address : 'MegahEnt School Address' }}</p>
+                    {{ isset(generalSetting()->address) ? generalSetting()->address : 'Megah School Address' }}</p>
                 <p class="institute_address" style="font-size: 16px;">
                     @lang('common.email'): <span
-                            class="text-lowercase">{{ isset(generalSetting()->email) ? generalSetting()->email : 'hello@aorasoft.com' }}</span>,
+                            class="text-lowercase">{{ isset(generalSetting()->email) ? generalSetting()->email : 'info@megahschool.com' }}</span>,
                     @lang('common.phone'):
                     {{ isset(generalSetting()->phone) ? generalSetting()->phone : '+96897002784' }}
                 </p>

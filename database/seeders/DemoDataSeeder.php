@@ -252,7 +252,7 @@ class DemoDataSeeder extends Seeder
             ],
             [
                 'notice_title' => 'Announcement: Summer Vacation 2024 Scheduled from July 1 to July 31',
-                'notice_message' => 'We are delighted to announce that MegahEnt School will be on summer vacation from July 1, 2024, to July 31, 2024. This extended break offers an excellent opportunity for students to relax, enjoy time with family, and explore personal interests. We encourage our students to make the most of this time by engaging in fun and educational activities, and to come back refreshed for the new term. Please note that school activities will resume on August 1, 2024. We wish everyone a joyful and relaxing vacation!',
+                'notice_message' => 'We are delighted to announce that Megah School will be on summer vacation from July 1, 2024, to July 31, 2024. This extended break offers an excellent opportunity for students to relax, enjoy time with family, and explore personal interests. We encourage our students to make the most of this time by engaging in fun and educational activities, and to come back refreshed for the new term. Please note that school activities will resume on August 1, 2024. We wish everyone a joyful and relaxing vacation!',
                 'notice_date' => date('Y-m-d', strtotime('2024-05-25')),
                 'publish_on' => date('Y-m-d', strtotime('2024-05-25')),
                 'inform_to' => '[2]',
@@ -268,7 +268,7 @@ class DemoDataSeeder extends Seeder
             ],
             [
                 'notice_title' => 'Announcement: Summer Vacation 2024 Scheduled from July 1 to July 31',
-                'notice_message' => 'We are delighted to announce that MegahEnt School will be on summer vacation from July 1, 2024, to July 31, 2024. This extended break provides an excellent opportunity for teachers to relax, plan for the upcoming term, and engage in personal or professional development activities. We encourage you to use this time effectively and return refreshed for the new term. Please note that school activities will resume on August 1, 2024. We wish all our teachers a joyful and restful vacation!',
+                'notice_message' => 'We are delighted to announce that Megah School will be on summer vacation from July 1, 2024, to July 31, 2024. This extended break provides an excellent opportunity for teachers to relax, plan for the upcoming term, and engage in personal or professional development activities. We encourage you to use this time effectively and return refreshed for the new term. Please note that school activities will resume on August 1, 2024. We wish all our teachers a joyful and restful vacation!',
                 'notice_date' => date('Y-m-d', strtotime('2024-05-25')),
                 'publish_on' => date('Y-m-d', strtotime('2024-05-25')),
                 'inform_to' => '[4]',
@@ -284,7 +284,7 @@ class DemoDataSeeder extends Seeder
             ],
             [
                 'notice_title' => 'Announcement: Summer Vacation 2024 Scheduled from July 1 to July 31',
-                'notice_message' => 'We are pleased to announce that MegahEnt School will be on summer vacation from July 1, 2024, to July 31, 2024. This break offers a chance for the administrative team to review operations, plan for the upcoming term, and implement any necessary updates or improvements to the school’s facilities and systems. Please ensure that any pending administrative tasks are completed before the vacation period begins. Regular school activities will resume on August 1, 2024. Wishing all admin staff a productive and refreshing break!',
+                'notice_message' => 'We are pleased to announce that Megah School will be on summer vacation from July 1, 2024, to July 31, 2024. This break offers a chance for the administrative team to review operations, plan for the upcoming term, and implement any necessary updates or improvements to the school’s facilities and systems. Please ensure that any pending administrative tasks are completed before the vacation period begins. Regular school activities will resume on August 1, 2024. Wishing all admin staff a productive and refreshing break!',
                 'notice_date' => date('Y-m-d', strtotime('2024-05-25')),
                 'publish_on' => date('Y-m-d', strtotime('2024-05-25')),
                 'inform_to' => '[5]',

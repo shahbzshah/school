@@ -84,6 +84,10 @@ class MpesaController extends Controller
             $this->mpesa->ensurePaymentMethod($schoolId);
         }
 
+        if ($request->input('return_to') === 'payment-method-settings') {
+            return redirect()->to(route('payment-method-settings').'#M-Pesa')->with('success', 'M-Pesa settings saved.');
+        }
+
         return redirect()->route('mpesa.settings')->with('success', 'M-Pesa settings saved.');
     }
 

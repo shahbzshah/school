@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/vendors/js/select2/select2.css"/>
     <!-- main css -->
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/style.css"/>
-    <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/infix.css"/>
+    <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/megah.css"/>
    
 </head>
 
@@ -50,7 +50,7 @@
 
             <div class="single-report-admit">
                 <div class="card-header">
-                    <h2 class="text-center text-uppercase" style="color: whitesmoke">Welcome to MegahEnt </h2>
+                    <h2 class="text-center text-uppercase" style="color: whitesmoke">Welcome to Megah School </h2>
                 
                 </div>
             </div>

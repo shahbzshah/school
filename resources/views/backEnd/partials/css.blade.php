@@ -7,10 +7,10 @@
 <link rel="stylesheet" href="{{assetPath('public/backEnd/assets/css/croppie.css')}}" />
  @if(userRtlLtl() ==1)
 <link rel="stylesheet" href="{{ assetPath('public/backEnd/assets/css/rtl/style.css')}}" />
-<link rel="stylesheet" href="{{ assetPath('public/backEnd/assets/css/rtl/infix.css')}}" />
+<link rel="stylesheet" href="{{ assetPath('public/backEnd/assets/css/rtl/megah.css')}}" />
 @else
 <link rel="stylesheet" href="{{ assetPath('public/backEnd/assets/css/backend_static_style.css') }}" />
-<link rel="stylesheet" href="{{ assetPath('public/backEnd/assets/css/infix.css') }}" />
+<link rel="stylesheet" href="{{ assetPath('public/backEnd/assets/css/megah.css') }}" />
 @endif
 
 <link rel="stylesheet" href="{{ assetPath('public/backEnd/assets/vendors/vendors_static_style.css') }}" />

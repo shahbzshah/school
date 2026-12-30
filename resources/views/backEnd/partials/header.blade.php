@@ -17,7 +17,7 @@
     @else
         <link rel="icon" href="{{assetPath('public/uploads/settings/favicon.ico')}}" type="image/x-icon"/>
     @endif
-    <title>{{@schoolConfig()->school_name ? @schoolConfig()->school_name : 'MegahEnt ERP'}} |
+    <title>{{@schoolConfig()->school_name ? @schoolConfig()->school_name : 'Megah School ERP'}} |
         @yield('title')
     </title>
     <meta name="_token" content="{!! csrf_token() !!}"/>

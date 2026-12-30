@@ -179,7 +179,7 @@
                                                                 name="all_modules_id[]">
                                                             <input id="Sub_Module_{{ $row2->infix_module_id }}"
                                                                 name="module_id[]" value="{{ $row2->infix_module_id }}"
-                                                                class="infix_csk common-radio  module_id_{{ $student_parent_module->infix_module_id }} module_link"
+                                                                class="megah_csk common-radio  module_id_{{ $student_parent_module->infix_module_id }} module_link"
                                                                 type="checkbox"
                                                                 {{ $check_sidebar != '' ? (in_array($row2->infix_module_id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                             <label
@@ -230,7 +230,7 @@
                                                                 name="all_modules_id[]">
                                                             <input id="Sub_Module_{{ $row2->id }}"
                                                                 name="module_id[]" value="{{ $row2->id }}"
-                                                                class="infix_csk common-radio  module_id_{{ $student_parent_module->id }} module_link"
+                                                                class="megah_csk common-radio  module_id_{{ $student_parent_module->id }} module_link"
                                                                 type="checkbox"
                                                                 {{ $check_sidebar != '' ? (in_array($row2->id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                             <label
@@ -285,7 +285,7 @@
                                                             name="all_modules_id[]">
                                                         <input id="Sub_Module_{{ $row2->id }}" name="module_id[]"
                                                             value="{{ $row2->id }}"
-                                                            class="infix_csk common-radio  module_id_{{ $student_parent_module->id }} module_link"
+                                                            class="megah_csk common-radio  module_id_{{ $student_parent_module->id }} module_link"
                                                             type="checkbox"
                                                             {{ $check_sidebar != '' ? (in_array($row2->id, $already_assigned) ? 'checked' : '') : 'checked' }}>
                                                         <label

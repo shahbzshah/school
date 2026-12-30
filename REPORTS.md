@@ -195,3 +195,28 @@ Entry format:
 - Skipped: wiring CBC ratings into existing exam marks entry and parent/student portal views; browser visual review of report card with sample ratings.
 - Blockers: none.
 - Next phase: Rebrand sweep (then demo school).
+
+## Phase 6 — Integration finish, demo school and rebrand sweep — 2026-12-30
+- Status: done (code, live migrations, demo seed, focused tests and browser check with Playwright + Edge on the demo subdomain); live M-Pesa STK push and live SMS/WhatsApp send not run
+- Built:
+  - M-Pesa settings now open as a tab inside `/payment-method-settings#M-Pesa`; Messaging settings open as a tab inside `/sms-settings?tab=messaging`. Both tabs share partials, save through the existing controllers and return to the parent tab with hidden `return_to`; standalone `/mpesa-settings` and `/messaging-settings` still work.
+  - Migration `database/migrations/2026_12_31_000001_assign_general_settings_role5.php` creates missing permissions for `general_settings`, `payment-method-settings`, `sms-settings`, `mpesa.settings`, `messaging.settings`, `cbc.settings` for each school and assigns them to role 5. Idempotent; clears menu cache.
+  - Demo school `Megah Demo School` (id 2, domain `demo`) seeded by `database/seeders/DemoKenyaSeeder.php`: admin `admin@demo.megahschool.test`, parent `parent@demo.megahschool.test`, student `student@demo.megahschool.test`, password `DemoPass#2026`; student Amina Mwangi (admission 1001, Grade 4); KES 1 fee invoice `DEMO-KES1-001`; pending M-Pesa transaction `DEMO-MPESA-001`; 4 CBC assessments with EE/ME/AE/BE ratings.
+  - Rebrand: `2026_12_31_000002_rebrand_megah_school.php` updates school/settings names, copyright and logo/favicon paths; text sweep across views, lang files, seeders, Modules views, config and `.env`; copied CSS to `megah.css` and replaced `infix.css` links; renamed UI holdover identifiers; login pages, CBC settings/report and menus show Megah School name and logo; compiled translation cache invalidated.
+- Evidence:
+  - Live MySQL (`infixedu`): both 2026_12_31 migrations ran `DONE`; demo seed ran; `sm_schools` has id 1 `Megah School` domain `school` and id 2 `Megah Demo School` domain `demo`; role 5 has the six route permissions for both schools.
+  - Playwright Python + Edge against `http://demo.localhost:8128` (local PHP server, debug bar disabled for the check run) logged:
+    - login title `Megah School | Login`, body has Megah School, visible Infix false, raw HTML infix count 0;
+    - demo admin dashboard title `Megah Demo School | Admin Dashboard`; labels `General Settings`, `M-Pesa Settings`, `Messaging Settings`, `CBC Settings`, `Payment Method Settings`, `Sms Settings` all present in HTML;
+    - `/payment-method-settings` M-Pesa tab visible and shows `M-Pesa settings` + `Save M-Pesa settings`;
+    - `/sms-settings` Messaging tab visible and shows `Save messaging settings` + `Send one notice`;
+    - `/cbc/report/2` title `Megah Demo School | CBC report card`, shows Amina Mwangi, Grade 4, Term 1 2026, EE/ME/AE/BE rows and logo alt `Megah School`;
+    - visible Infix false on all five pages. Raw HTML still has 2 occurrences of the internal translation key `InfixBiometrics` on admin pages (not visible; module slug kept). Screenshots saved under `docs/screenshots/`: `login-megah-school.png`, `demo-admin-submenu.png`, `payment-method-settings-mpesa-tab.png`, `sms-settings-messaging-tab.png`, `cbc-report-card.png`.
+  - `php vendor/bin/phpunit --colors=never tests/Feature/MpesaFeesTest.php tests/Feature/MessagingPhase4Test.php tests/Feature/CbcPhase5Test.php tests/Feature/KenyaMenuLinksTest.php tests/Feature/KenyaIntegrationTest.php` -> `OK (32 tests, 272 assertions)`.
+  - `php -l` on all 68 changed/new non-Blade PHP files -> 0 failures. Five changed Blade files (`auth/login*.blade.php`, `frontEnd/register.blade.php`) fail `php -l` at line 32 (`activeStyle() = ...`) on HEAD too; pre-existing, not caused by this change.
+- Environment: PHP 8.3.38 portable; MySQL XAMPP `infixedu`; SQLite `:memory:` for PHPUnit; Playwright Python with Edge (Selenium Manager hangs with no Chrome); branch `main`.
+- Security: demo password is for the demo tenant only; M-Pesa secrets remain encrypted per school; role 5 permissions are scoped by `school_id`; migrations do not delete data; no production keys committed.
+- Risks: (1) Live M-Pesa sandbox STK push was not sent to a phone; the M-Pesa tab, seeded pending transaction and fee invoice are ready for the test, but credentials still need entry on the tab. (2) Live SMS/WhatsApp delivery was not sent. (3) Internal identifiers remain: module slug/translation key `InfixBiometrics`, table `infix_module_infos`, route URLs `infix/invoice-*`, old unused `infix.css` files and DB connection name `infixedu`; none is visible UI text. (4) `demo-admin-submenu.png` shows the dashboard with General Settings collapsed; child labels are visible in the payment/SMS screenshots and verified in HTML. (5) Old Blade files with pre-existing `activeStyle()` syntax errors were not touched.
+- Skipped: live M-Pesa sandbox STK push to a real phone; live SMS/WhatsApp send; parent portal screenshot; real browser check of every menu entry.
+- Blockers: none.
+- Next: enter demo M-Pesa sandbox credentials on the tab and run a live STK test.

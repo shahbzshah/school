@@ -302,10 +302,10 @@ $setting_info=generalSetting();
                   </div>
                   <div class="school_name">
                   <h2>
-                    {{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}} 
+                    {{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}} 
                   </h2>
                   <p>
-                    {{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}} 
+                    {{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}} 
                   </p>       
                 </div>
                 </div>

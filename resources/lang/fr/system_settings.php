@@ -663,9 +663,9 @@ return [
 
     'expaire_date' => "Date d'expiration",
 
-    'infix_edu' => 'MegahEnt',
+    'megah_school' => 'Megah School',
 
-    'infix_clasified' => 'MegahEnt classifié',
+    'megah_school_classified' => 'Megah School classifié',
 
     'purchase_list' => "Liste d'achats",
 

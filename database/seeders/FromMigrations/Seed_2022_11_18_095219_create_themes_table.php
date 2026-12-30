@@ -22,7 +22,7 @@ class Seed_2022_11_18_095219_create_themes_table extends Seeder
                                 'school_id' => $school->id,
                             ]);
                             $theme->path_main_style = 'style.css';
-                            $theme->path_infix_style = 'infix.css';
+                            $theme->path_infix_style = 'megah.css';
                             $theme->is_default = $key === 0 ? 1 : 0;
                             $theme->color_mode = 'gradient';
                             $theme->background_type = 'color';
