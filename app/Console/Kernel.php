@@ -55,6 +55,7 @@ class Kernel extends ConsoleKernel
             $schedule->command('reset:application')->everySixHours()->withoutOverlapping();
         } else {
             $schedule->command('absent_notification:sms')->everyMinute()->withoutOverlapping(10);
+            $schedule->command('messages:process')->everyMinute()->withoutOverlapping(10);
             if (moduleStatusCheck('Lead') === true) {
                 $schedule->command('lead:reminder')->everyTenMinutes()->withoutOverlapping();
             }

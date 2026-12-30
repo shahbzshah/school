@@ -20,10 +20,25 @@ use GuzzleHttp\Client;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Http;
 
+if (! function_exists('sms_school_id')) {
+    function sms_school_id(): int
+    {
+        if (Auth::check() && Auth::user() && Auth::user()->school_id) {
+            return (int) Auth::user()->school_id;
+        }
+
+        if (app()->bound('school') && app('school') && isset(app('school')->id)) {
+            return (int) app('school')->id;
+        }
+
+        return 1;
+    }
+}
+
 if (! function_exists('activeSmsGateway')) {
     function activeSmsGateway()
     {
-        $school_id = Auth::check() && saasSettings('sms_settings') ? Auth::user()->school_id : 1;
+        $school_id = sms_school_id();
 
         return SmSmsGateway::where('school_id', $school_id)->where('active_status', '=', 1)->first();
     }
@@ -32,7 +47,7 @@ if (! function_exists('activeSmsGateway')) {
 if (! function_exists('get_mobile_sms_data')) {
     function get_mobile_sms_data()
     {
-        $school_id = Auth::check() && saasSettings('sms_settings') ? Auth::user()->school_id : 1;
+        $school_id = sms_school_id();
 
         return SmSmsGateway::where('active_status', 1)->where('gateway_name', 'Mobile SMS')->where('school_id', $school_id)->first();
     }
@@ -63,7 +78,7 @@ if (! function_exists('send_custom_sms')) {
     function send_custom_sms($reciver_number, $message, $active_gateway = null)
     {
         if (! $active_gateway) {
-            $school_id = Auth::check() && saasSettings('sms_settings') ? Auth::user()->school_id : 1;
+            $school_id = sms_school_id();
             $active_gateway = SmSmsGateway::where('active_status', 1)->where('school_id', $school_id)->first();
         }
 
@@ -248,7 +263,7 @@ if (! function_exists('send_sms')) {
             }
         }
 
-        $school_id = Auth::check() && saasSettings('sms_settings') ? Auth::user()->school_id : 1;
+        $school_id = sms_school_id();
 
         $activeSmsGateway = SmSmsGateway::where('school_id', $school_id)->where('active_status', 1)->first();
         // if (! $activeSmsGateway) {

@@ -1761,6 +1761,14 @@ Route::group(['middleware' => ['XSS', 'subscriptionAccessUrl']], function () {
         Route::get('mpesa-settings', 'MpesaController@settings')->name('mpesa.settings');
         Route::post('mpesa-settings', 'MpesaController@saveSettings')->name('mpesa.settings.save');
 
+        // Messaging settings (templates, opt-outs, send log, cost cap)
+        Route::get('messaging-settings', 'MessagingController@settings')->name('messaging.settings');
+        Route::post('messaging-settings', 'MessagingController@saveSettings')->name('messaging.settings.save');
+        Route::post('messaging/opt-out', 'MessagingController@optOut')->name('messaging.optout');
+        Route::post('messaging/opt-out/{id}/remove', 'MessagingController@removeOptOut')->name('messaging.optout.remove');
+        Route::post('messaging/fee-reminder/{student}', 'MessagingController@sendFeeReminder')->name('messaging.fee_reminder');
+        Route::post('messaging/send', 'MessagingController@sendNotice')->name('messaging.send');
+
         // payment Method Settings
         Route::get('payment-method-settings', 'Admin\SystemSettings\SmSystemSettingController@paymentMethodSettings')->name('payment-method-settings')->middleware('userRolePermission:payment-method-settings');
         Route::post('update-paypal-data', 'Admin\SystemSettings\SmSystemSettingController@updatePaypalData')->name('updatePaypalData');
