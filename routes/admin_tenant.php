@@ -1769,6 +1769,13 @@ Route::group(['middleware' => ['XSS', 'subscriptionAccessUrl']], function () {
         Route::post('messaging/fee-reminder/{student}', 'MessagingController@sendFeeReminder')->name('messaging.fee_reminder');
         Route::post('messaging/send', 'MessagingController@sendNotice')->name('messaging.send');
 
+        // CBC settings, competency ratings and report card (per school)
+        Route::get('cbc-settings', 'CbcController@settings')->name('cbc.settings');
+        Route::post('cbc-settings', 'CbcController@saveSettings')->name('cbc.settings.save');
+        Route::post('cbc/seed', 'CbcController@seed')->name('cbc.seed');
+        Route::post('cbc/assessment', 'CbcController@saveAssessment')->name('cbc.assessment.save');
+        Route::get('cbc/report/{student}', 'CbcController@report')->name('cbc.report');
+
         // payment Method Settings
         Route::get('payment-method-settings', 'Admin\SystemSettings\SmSystemSettingController@paymentMethodSettings')->name('payment-method-settings')->middleware('userRolePermission:payment-method-settings');
         Route::post('update-paypal-data', 'Admin\SystemSettings\SmSystemSettingController@updatePaypalData')->name('updatePaypalData');

@@ -85,6 +85,7 @@ class MessagingPhase4Test extends TestCase
     protected function tearDown(): void
     {
         Carbon::setTestNow();
+        date_default_timezone_set('UTC');
         foreach (['lakeview'] as $domain) {
             @unlink(storage_path('app/chat/'.$domain.'_settings.json'));
         }
@@ -485,5 +486,72 @@ class MessagingPhase4Test extends TestCase
         $this->assertCount(2, $this->sms->sent);
         $this->assertStringContainsString('Term 1', $this->sms->sent[1]['message']);
         $this->assertSame(2, SmMessageLog::where('school_id', 1)->where('status', 'sent')->count());
+    }
+
+    public function test_old_absent_cron_uses_messaging_service_with_optout_and_log(): void
+    {
+        $previousTz = date_default_timezone_get();
+        $tzId = DB::table('sm_time_zones')->insertGetId([
+            'code' => 'KE',
+            'time_zone' => 'Africa/Nairobi',
+            'created_at' => now(),
+            'updated_at' => now(),
+        ]);
+        DB::table('sm_general_settings')->where('school_id', 1)->update(['time_zone_id' => $tzId]);
+        session()->forget('time_zone_setup');
+        date_default_timezone_set(timeZone());
+        $time = date('H:i');
+        $date = date('Y-m-d');
+
+        $studentId = $this->makeStudent(1, '0712345678');
+        $optedOutId = $this->makeStudent(1, '0722000000');
+        $this->service()->optOut(1, '0722000000', 'sms', 'Parent request');
+
+        DB::table('absent_notification_time_setups')->insert([
+            'time_from' => $time,
+            'time_to' => $time,
+            'active_status' => 1,
+            'school_id' => 1,
+            'created_at' => now(),
+            'updated_at' => now(),
+        ]);
+
+        // Present row makes today a school day for this school.
+        DB::table('sm_subject_attendances')->insert([
+            'attendance_type' => 'P',
+            'attendance_date' => $date,
+            'student_id' => $studentId,
+            'school_id' => 1,
+            'active_status' => 1,
+            'created_at' => now(),
+            'updated_at' => now(),
+        ]);
+
+        foreach ([$studentId, $optedOutId] as $id) {
+            DB::table('sm_subject_attendances')->insert([
+                'attendance_type' => 'A',
+                'attendance_date' => $date,
+                'student_id' => $id,
+                'school_id' => 1,
+                'active_status' => 1,
+                'created_at' => now(),
+                'updated_at' => now(),
+            ]);
+        }
+
+        $this->artisan('absent_notification:sms')->assertSuccessful();
+        date_default_timezone_set($previousTz);
+
+        $this->assertCount(1, $this->sms->sent);
+        $this->assertStringContainsString('absent', strtolower($this->sms->sent[0]['message']));
+
+        $sent = SmMessageLog::where('school_id', 1)->where('template_key', 'absent_alert')->where('status', 'sent')->first();
+        $this->assertNotNull($sent);
+        $this->assertSame('254712345678', $sent->recipient_phone);
+
+        $blocked = SmMessageLog::where('school_id', 1)->where('template_key', 'absent_alert')->where('status', 'blocked')->first();
+        $this->assertNotNull($blocked);
+        $this->assertSame('opt_out', $blocked->block_reason);
+        $this->assertSame('254722000000', $blocked->recipient_phone);
     }
 }

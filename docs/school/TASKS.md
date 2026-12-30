@@ -206,6 +206,7 @@ The following sections outline the tasks for each core feature phase.
 - [x] SaaS multi-school isolation (2026-12-30: subdomain tenant resolution, login scoping, cross-school block, super-admin school provisioning UI; tests in `tests/Feature/SaasMultiSchoolIsolationTest.php`)
 - [x] M-Pesa fees (2026-12-30: per-school Daraja STK Push, encrypted settings, IP/token/amount/school-verified idempotent callback, auto fee posting, receipt/balance, SMS/WhatsApp confirmation hook; tests in `tests/Feature/MpesaFeesTest.php`, 12 tests OK)
 - [x] WhatsApp/SMS (2026-12-30: transactional fee reminder, receipt, absent alert, report-ready and term-opening templates with school name, per-school opt-out, send log, cost cap, rate limit and retry queue; fixed multi-school SMS helper; tests in `tests/Feature/MessagingPhase4Test.php`, 10 tests OK)
-- [ ] CBC
+- [x] CBC (2026-12-30: PP1-Grade 9 levels and learning areas seeded per school, competency ratings EE/ME/AE/BE, CBC report card template, curriculum setting per school for CBC or 8-4-4; tests in `tests/Feature/CbcPhase5Test.php`, 5 tests OK)
+- [x] Kenya follow-ups (2026-12-30: TrustProxies proxy headers for HTTPS login, M-Pesa/Messaging/CBC menu links with permissions, live DB migrated and settings pages confirmed in browser screenshots under `docs/screenshots/`, old absent cron now uses messaging service with opt-out/log/cap)
 - [ ] Rebrand sweep
 - [ ] Demo school
