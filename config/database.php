@@ -53,6 +53,7 @@ return [
             'prefix' => '',
             'strict' => false,
             'engine' => null,
+            'options' => env('MYSQL_ATTR_SSL_CA') ? [PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA')] : [],
         ],
 
         'mysql2' => [
