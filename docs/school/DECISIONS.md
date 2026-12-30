@@ -10,10 +10,11 @@ Decisions in this file are the single source of truth. Every document in this pa
 
 | Decision | Value | Status |
 | --- | --- | --- |
-| Database | — | UNDECIDED — docs disagree (PostgreSQL vs SQLite vs MySQL) |
-| Frontend | — | Undecided |
+| Database | MySQL (production); SQLite `:memory:` for automated tests only | Locked 2026-12-30 (owner) |
+| Frontend | Blade + HTML | Locked (canonical stack) |
 | Backend | Laravel (PHP) | Locked |
-| App auth | — | Undecided |
+| App direction | Extend the existing InfixEdu-based app; do NOT build a parallel schema | Locked 2026-12-30 (owner) |
+| App auth | Existing Laravel session auth + roles (InfixEdu) | Locked (existing app) |
 | Speech mode | — | Undecided |
 | Sync model | — | Undecided |
 | Hosting / deploy | — | Undecided |

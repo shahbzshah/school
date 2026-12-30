@@ -16,7 +16,7 @@ The project is broken down into phased vertical slices, each shippable end to en
   * Definition of done: Project structure is set up, and dependencies are installed
 
 ### Phase 1: Data Layer + Schema
-- [ ] Define database schema for user management, course management, attendance tracking, grade management, and payment processing
+- [x] Define database schema for user management, course management, attendance tracking, grade management, and payment processing (2026-12-30: satisfied by the existing InfixEdu app schema; tables and models already exist — mapped in REPORTS.md Phase 1; owner decision: extend the existing app, do NOT build a parallel schema)
   * Deliverable: Database schema definition
   * Files involved: `database/migrations/*`, `app/Models/*`
   * Acceptance criteria:
@@ -24,7 +24,7 @@ The project is broken down into phased vertical slices, each shippable end to en
     + Migration files are created for each table
     + Model files are created for each table
   * Definition of done: Database schema is defined, and migration files are created
-- [ ] Run database migrations to create tables
+- [x] Run database migrations to create tables (2026-12-30: preflight `migrate:status` shows existing migrations Ran; no new migration needed)
   * Deliverable: Database tables are created
   * Files involved: `database/migrations/*`
   * Acceptance criteria:
@@ -197,3 +197,15 @@ The following sections outline the tasks for each core feature phase.
 - Existing task list: none found (no TASKS.md at the root or in docs/)
 - Dependency versions exactly as pinned in the repo (no latest-version comparison is made): php@^8.3, africastalking/africastalking@v3.0.0, anhskohbo/no-captcha@^3.2, ashallendesign/email-utilities@^1.2, barryvdh/laravel-dompdf@^3.1, brian2694/laravel-toastr@^5.53, fakerphp/faker@^1.24, google/apiclient@^2.12, guzzlehttp/guzzle@^6.0|^7.2.0, intervention/image@^2.5, ixudra/curl@^6.22, jenssegers/agent@^2.6, laravel/framework@^13.0, laravel/passport@^v13.7.5, laravel/pulse@^1.4, laravel/sanctum@^4.3, laravel/tinker@^3.0, laravelcollective/html@^6.1, league/omnipay@^3.2, maatwebsite/excel@^3.1, mercadopago/dx-php@^2.4, nwidart/laravel-modules@^8.2, omnipay/paypal@^3.0, php-http/message@^1.16
 - Note: GitHub truncated the file listing — the tree shown is partial.
+
+## Kenya Customization Phases (owner direction, 2026-12-30)
+
+> `megah-school-builder-pack.md` was not found in the workspace. These phases come from the owner message and the REPORTS.md Phase 1 gap map.
+
+- [x] Gap map of the 5 PRD features to existing modules (REPORTS.md Phase 1) — 2026-12-30
+- [ ] SaaS multi-school isolation
+- [ ] M-Pesa fees
+- [ ] WhatsApp/SMS
+- [ ] CBC
+- [ ] Rebrand sweep
+- [ ] Demo school
