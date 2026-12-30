@@ -7,6 +7,10 @@ if (config('app.app_sync')) {
     Route::get('/', 'LandingController@index')->name('/');
 }
 
+// Daraja STK callback. Public, no session/auth. The per-school token in the
+// URL and the pending transaction record tie the callback to one school.
+Route::post('mpesa/callback/{token}', 'MpesaController@callback')->name('mpesa.callback');
+
 Route::group(['middleware' => ['subdomain']], function ($routes) {
     require 'tenant.php';
 });

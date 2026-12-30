@@ -322,6 +322,12 @@ Route::group(['middleware' => []], function () {
     });
 
     Route::get('paypal-return-status', 'SmCollectFeesByPaymentGateway@getPaymentStatus');
+
+    // M-Pesa STK Push (student/parent pays a pending fee transaction).
+    Route::middleware(['auth'])->group(function () {
+        Route::get('mpesa/pay/{transaction}', 'MpesaController@pay')->name('mpesa.pay');
+        Route::post('mpesa/stkpush', 'MpesaController@stkPush')->name('mpesa.stkpush');
+    });
     Route::get('/ajaxGetVehicle', 'Admin\StudentInfo\SmStudentAjaxController@ajaxGetVehicle');
     Route::get('/ajaxRoomDetails', 'Admin\StudentInfo\SmStudentAjaxController@ajaxRoomDetails');
 

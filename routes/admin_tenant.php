@@ -1757,6 +1757,10 @@ Route::group(['middleware' => ['XSS', 'subscriptionAccessUrl']], function () {
         Route::post('delete-donor-custom-field', 'SmCustomFieldController@delete_donor_custom_field')->name('delete-donor-custom-field')->middleware('userRolePermission:delete-donor-custom-field');
         // Custom Field End
 
+        // M-Pesa settings (per school Paybill/Till and Daraja keys)
+        Route::get('mpesa-settings', 'MpesaController@settings')->name('mpesa.settings');
+        Route::post('mpesa-settings', 'MpesaController@saveSettings')->name('mpesa.settings.save');
+
         // payment Method Settings
         Route::get('payment-method-settings', 'Admin\SystemSettings\SmSystemSettingController@paymentMethodSettings')->name('payment-method-settings')->middleware('userRolePermission:payment-method-settings');
         Route::post('update-paypal-data', 'Admin\SystemSettings\SmSystemSettingController@updatePaypalData')->name('updatePaypalData');

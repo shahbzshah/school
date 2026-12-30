@@ -204,7 +204,7 @@ The following sections outline the tasks for each core feature phase.
 
 - [x] Gap map of the 5 PRD features to existing modules (REPORTS.md Phase 1) — 2026-12-30
 - [x] SaaS multi-school isolation (2026-12-30: subdomain tenant resolution, login scoping, cross-school block, super-admin school provisioning UI; tests in `tests/Feature/SaasMultiSchoolIsolationTest.php`)
-- [ ] M-Pesa fees
+- [x] M-Pesa fees (2026-12-30: per-school Daraja STK Push, encrypted settings, IP/token/amount/school-verified idempotent callback, auto fee posting, receipt/balance, SMS/WhatsApp confirmation hook; tests in `tests/Feature/MpesaFeesTest.php`, 12 tests OK)
 - [ ] WhatsApp/SMS
 - [ ] CBC
 - [ ] Rebrand sweep

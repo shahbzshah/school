@@ -215,7 +215,7 @@ class FeesExtendedController extends Controller
 
         if ($fees_invoice) {
             $balance = ($fees_invoice->Tamount + $fees_invoice->Tfine) - ($fees_invoice->Tpaidamount + $fees_invoice->Tweaver);
-            if ($balance === 0) {
+            if (round((float) $balance, 2) <= 0) {
                 $fees_invoice->payment_status = 'paid';
                 $fees_invoice->update();
                 Cache::forget('have_due_fees_'.$transcation->user_id);

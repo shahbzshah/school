@@ -430,6 +430,8 @@ class StudentFeesController extends Controller
                         Toastr::error('SSLCommerz Module Not Active', 'Failed');
                         return redirect()->back();
                     }                    
+                } elseif ($data['payment_method'] === 'M-Pesa') {
+                    return redirect()->route('mpesa.pay', $storeTransaction->id);
                 }elseif($data['payment_method'] == 'MomoPay'){
                     $momo_trans_id =(string) Str::uuid();
                     session()->put('momo_trans_id',$momo_trans_id);
