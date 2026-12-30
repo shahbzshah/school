@@ -13,7 +13,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends git unzip libzi
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 WORKDIR /var/www/html
 COPY . .
-RUN composer install --no-dev --no-scripts --optimize-autoloader --no-interaction --ignore-platform-reqs \
+RUN mkdir -p bootstrap/cache storage/framework/cache storage/framework/sessions storage/framework/views storage/logs \
+ && composer install --no-dev --no-scripts --optimize-autoloader --no-interaction --ignore-platform-reqs \
  && chown -R www-data:www-data storage bootstrap/cache public uploads 2>/dev/null || true \
  && chmod -R 775 storage bootstrap/cache
 RUN sed -i 's|DocumentRoot /var/www/html|DocumentRoot /var/www/html|' /etc/apache2/sites-available/000-default.conf \
