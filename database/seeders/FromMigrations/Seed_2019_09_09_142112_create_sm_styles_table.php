@@ -15,7 +15,7 @@ class Seed_2019_09_09_142112_create_sm_styles_table extends Seeder
                     $s = new SmStyle();
                     $s->style_name = 'Default';
                     $s->path_main_style = 'style.css';
-                    $s->path_infix_style = 'infix.css';
+                    $s->path_infix_style = 'megah.css';
                     $s->primary_color = '#415094';
                     $s->primary_color2 = '#7c32ff';
                     $s->title_color = '#222222';
@@ -36,7 +36,7 @@ class Seed_2019_09_09_142112_create_sm_styles_table extends Seeder
                     $s = new SmStyle();
                     $s->style_name = 'Lawn Green';
                     $s->path_main_style = 'lawngreen_version/style.css';
-                    $s->path_infix_style = 'lawngreen_version/infix.css';
+                    $s->path_infix_style = 'lawngreen_version/megah.css';
                     $s->primary_color = '#415094';
                     $s->primary_color2 = '#03e396';
                     $s->title_color = '#222222';
@@ -59,7 +59,7 @@ class Seed_2019_09_09_142112_create_sm_styles_table extends Seeder
                     // $s = new  SmStyle();
                     // $s->style_name = 'Sky Blue';
                     // $s->path_main_style = 'blue_version/style.css';
-                    // $s->path_infix_style = 'blue_version/infix.css';
+                    // $s->path_infix_style = 'blue_version/megah.css';
                     // $s->primary_color = '#415094';
                     // $s->primary_color2 = '#2c7be5';
                     // $s->title_color = '#222222';
@@ -83,7 +83,7 @@ class Seed_2019_09_09_142112_create_sm_styles_table extends Seeder
                     // $s = new  SmStyle();
                     // $s->style_name = 'Orange';
                     // $s->path_main_style = 'orange_version/style.css';
-                    // $s->path_infix_style = 'orange_version/infix.css';
+                    // $s->path_infix_style = 'orange_version/megah.css';
                     // $s->primary_color = '#415094';
                     // $s->primary_color2 = '#f2662f';
                     // $s->title_color = '#222222';
@@ -106,7 +106,7 @@ class Seed_2019_09_09_142112_create_sm_styles_table extends Seeder
                     // $s = new  SmStyle();
                     // $s->style_name = 'Paste';
                     // $s->path_main_style = 'paste_version/style.css';
-                    // $s->path_infix_style = 'paste_version/infix.css';
+                    // $s->path_infix_style = 'paste_version/megah.css';
                     // $s->primary_color = '#415094';
                     // $s->primary_color2 = '#05dce9';
                     // $s->title_color = '#222222';
@@ -129,7 +129,7 @@ class Seed_2019_09_09_142112_create_sm_styles_table extends Seeder
                     // $s = new  SmStyle();
                     // $s->style_name = 'Dark Blue';
                     // $s->path_main_style = 'darkblue_version/style.css';
-                    // $s->path_infix_style = 'darkblue_version/infix.css';
+                    // $s->path_infix_style = 'darkblue_version/megah.css';
                     // $s->primary_color = '#415094';
                     // $s->primary_color2 = '#4046f4';
                     // $s->title_color = '#222222';
@@ -152,7 +152,7 @@ class Seed_2019_09_09_142112_create_sm_styles_table extends Seeder
                     // $s = new  SmStyle();
                     // $s->style_name = 'Pink';
                     // $s->path_main_style = 'pink_version/style.css';
-                    // $s->path_infix_style = 'pink_version/infix.css';
+                    // $s->path_infix_style = 'pink_version/megah.css';
                     // $s->primary_color = '#415094';
                     // $s->primary_color2 = '#ff1e6d';
                     // $s->title_color = '#222222';
@@ -175,7 +175,7 @@ class Seed_2019_09_09_142112_create_sm_styles_table extends Seeder
                     // $s = new  SmStyle();
                     // $s->style_name = 'Dark';
                     // $s->path_main_style = 'dark_version/style.css';
-                    // $s->path_infix_style = 'dark_version/infix.css';
+                    // $s->path_infix_style = 'dark_version/megah.css';
                     // $s->primary_color = '#000';
                     // $s->primary_color2 = '#000';
                     // $s->title_color = '#222222';

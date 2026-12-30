@@ -6,7 +6,7 @@
     if (isset($setting->copyright_text)) {
         $copyright_text = $setting->copyright_text;
     } else {
-        $copyright_text = "Copyright © " . date('Y') . " All rights reserved | This application is made with by Codethemes";
+        $copyright_text = "Copyright © " . date('Y') . " All rights reserved | This application is made with by Megah School";
     }
     if (isset($setting->logo)) {
         $logo = $setting->logo;

@@ -22,7 +22,7 @@ class Seed_2019_06_01_113053_create_sm_contact_pages_table extends Seeder
                             'address_text' => 'Santa monica bullevard',
                             'phone' => '+96897002784',
                             'phone_text' => 'Mon to Fri 9am to 6 pm',
-                            'email' => 'hello@aorasoft.com',
+                            'email' => 'info@megahschool.com',
                             'email_text' => 'Send us your query anytime!',
                             'latitude' => '23.707310',
                             'longitude' => '90.415480',

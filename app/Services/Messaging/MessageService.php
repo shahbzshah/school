@@ -42,6 +42,24 @@ class MessageService
         );
     }
 
+    public function settingsPageData(int $schoolId): array
+    {
+        $settings = $this->settingsForSchool($schoolId);
+        $custom = SmMessageTemplate::where('school_id', $schoolId)->get();
+        $templates = [];
+        foreach (MessageTemplates::keys() as $key) {
+            foreach (['sms', 'whatsapp'] as $channel) {
+                $row = $custom->where('template_key', $key)->where('channel', $channel)->first();
+                $templates[$key][$channel] = $row ? $row->body : MessageTemplates::body($key);
+            }
+        }
+
+        $logs = SmMessageLog::where('school_id', $schoolId)->orderByDesc('id')->limit(100)->get();
+        $optouts = SmMessageOptOut::where('school_id', $schoolId)->orderByDesc('id')->get();
+
+        return compact('settings', 'templates', 'logs', 'optouts');
+    }
+
     public function normalizePhone(?string $phone): string
     {
         $digits = preg_replace('/\D+/', '', (string) $phone);

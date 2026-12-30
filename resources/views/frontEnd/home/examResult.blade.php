@@ -1,4 +1,4 @@
-@php $page_title="All about MegahEnt School management system; School management software"; @endphp
+@php $page_title="All about Megah School management system; School management software"; @endphp
 @extends('frontEnd.home.front_master')
 @push('css')
     <link rel="stylesheet" href="{{ assetPath('public/') }}/frontend/css/new_style.css"/>
@@ -586,14 +586,14 @@
                                                             <div class="col-lg-8 text-center">
                                                                 <h3 class="text-white"
                                                                     style="font-size: 30px;margin-bottom: 0px;">
-                                                                    {{ isset(generalSetting()->school_name) ? generalSetting()->school_name : 'MegahEnt School Management ERP' }}
+                                                                    {{ isset(generalSetting()->school_name) ? generalSetting()->school_name : 'Megah School Management ERP' }}
                                                                 </h3>
                                                                 <p class="text-white mb-0" style="font-size: 16px;">
-                                                                    {{ isset(generalSetting()->address) ? generalSetting()->address : 'MegahEnt School Address' }}
+                                                                    {{ isset(generalSetting()->address) ? generalSetting()->address : 'Megah School Address' }}
                                                                 </p>
                                                                 <p class="text-white mb-0" style="font-size: 16px;">
                                                                     @lang('common.email'): <span
-                                                                            class="text-lowercase">{{ isset(generalSetting()->email) ? generalSetting()->email : 'hello@aorasoft.com' }}</span>,
+                                                                            class="text-lowercase">{{ isset(generalSetting()->email) ? generalSetting()->email : 'info@megahschool.com' }}</span>,
                                                                     @lang('common.phone'):
                                                                     {{ isset(generalSetting()->phone) ? generalSetting()->phone : '+96897002784' }}
                                                                 </p>

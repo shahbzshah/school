@@ -140,11 +140,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -244,11 +244,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                     <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                         <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                             <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                                © 2024 MegahEnt software| 
+                                                                                © 2024 Megah School software| 
                                                                             </span>
                                                                             <span style="background-color:transparent;text-align:left;">
                                                                                 <font color="#ffffff">
-                                                                                    Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                    Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                                 </font>
                                                                             </span>
                                                                             <br>
@@ -332,11 +332,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -422,11 +422,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -514,11 +514,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -602,11 +602,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -690,11 +690,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -778,11 +778,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -866,11 +866,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -954,11 +954,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1042,11 +1042,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1130,11 +1130,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1218,11 +1218,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1306,11 +1306,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1394,11 +1394,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1482,11 +1482,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1570,11 +1570,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1665,11 +1665,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1753,11 +1753,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1841,11 +1841,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -1929,11 +1929,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2017,11 +2017,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2105,11 +2105,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2193,11 +2193,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2281,11 +2281,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2369,11 +2369,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2457,11 +2457,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2545,11 +2545,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2633,11 +2633,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2721,11 +2721,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2810,11 +2810,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software| 
+                                                                            © 2024 Megah School software| 
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
-                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -2921,12 +2921,12 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                 <p
                                                                     style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                     <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                        © 2024 MegahEnt software|
+                                                                        © 2024 Megah School software|
                                                                     </span>
                                                                     <span style="background-color:transparent;text-align:left;">
                                                                         <font color="#ffffff">
                                                                             Copyright &copy; 2026 All rights reserved | This application is
-                                                                            made by Codethemes
+                                                                            made by Megah School
                                                                         </font>
                                                                     </span>
                                                                     <br>
@@ -3033,12 +3033,12 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                     <p
                                                                         style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                            © 2024 MegahEnt software|
+                                                                            © 2024 Megah School software|
                                                                         </span>
                                                                         <span style="background-color:transparent;text-align:left;">
                                                                             <font color="#ffffff">
                                                                                 Copyright &copy; 2026 All rights reserved | This application is
-                                                                                made by Codethemes
+                                                                                made by Megah School
                                                                             </font>
                                                                         </span>
                                                                         <br>
@@ -3236,11 +3236,11 @@ class Seed_2020_03_14_123955_create_sms_templates_table extends Seeder
                                                                                                 <div class="txtTinyMce-wrapper" style="line-height:1.2;font-size:12px;font-family:Arial, Helvetica Neue, Helvetica, sans-serif;color:#262b30;">
                                                                                                     <p style="margin:0;font-size:12px;line-height:1.2;text-align:center;margin-top:0;margin-bottom:0;">
                                                                                                         <span style="font-size:14px;color:rgb(255,255,255);font-family:Arial;">
-                                                                                                            © 2024 MegahEnt software|
+                                                                                                            © 2024 Megah School software|
                                                                                                         </span>
                                                                                                         <span style="background-color:transparent;text-align:left;">
                                                                                                             <font color="#ffffff">
-                                                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Codethemes
+                                                                                                                Copyright &copy; 2026 All rights reserved | This application is made by Megah School
                                                                                                             </font>
                                                                                                         </span>
                                                                                                         <br>

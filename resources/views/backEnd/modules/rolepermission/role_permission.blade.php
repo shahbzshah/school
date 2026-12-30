@@ -185,7 +185,7 @@
                             @else
                         <li>
                             <div class="submodule mb-2">
-                                <input id="Sub_Module_{{$row2->id}}" name="module_id[]" value="{{$row2->id}}"  class="infix_csk common-radio module_id_{{$module_info->id}} module_link"  type="checkbox" {{in_array($row2->id ,$already_assigned)? 'checked':''}}>
+                                <input id="Sub_Module_{{$row2->id}}" name="module_id[]" value="{{$row2->id}}"  class="megah_csk common-radio module_id_{{$module_info->id}} module_link"  type="checkbox" {{in_array($row2->id ,$already_assigned)? 'checked':''}}>
                                 <label for="Sub_Module_{{$row2->id}}">{{$row2->name}}</label>
                                 <br>
                             </div>
@@ -196,7 +196,7 @@
                                 @foreach($childModule as $row3)
                                     <li>
                                         <div class="module_link_option_div" id="{{$row2->id}}">
-                                            <input id="Option_{{$row3->id}}" name="module_id[]" value="{{$row3->id}}"  class="infix_csk common-radio module_id_{{$module_info->id}} module_option_{{$module_info->id}}_{{$row2->id}} module_link_option"  type="checkbox" {{in_array($row3->id ,$already_assigned)? 'checked':''}}>
+                                            <input id="Option_{{$row3->id}}" name="module_id[]" value="{{$row3->id}}"  class="megah_csk common-radio module_id_{{$module_info->id}} module_option_{{$module_info->id}}_{{$row2->id}} module_link_option"  type="checkbox" {{in_array($row3->id ,$already_assigned)? 'checked':''}}>
                                             <label class="nowrap" for="Option_{{$row3->id}}">{{$row3->name}}</label>
                                             <br>
                                         </div>

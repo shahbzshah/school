@@ -78,11 +78,16 @@
                                 href="#Custom_sms"
                                 role="tab" data-toggle="tab">@lang('system_settings.custom_sms')</a>
                             </li>
+                            <li class="nav-item">
+                                <a class="nav-link @if (request()->query('tab') == 'messaging') active @endif"
+                                href="#messaging_settings"
+                                role="tab" data-toggle="tab">Messaging</a>
+                            </li>
                         </ul>
                     </div>
                     <!-- Tab panes -->
                     <div class="tab-content">
-                        <div role="tabpanel" class="tab-pane fade @if (Session::get('twilio_settings') != 'active' &&
+                        <div role="tabpanel" class="tab-pane fade @if (request()->query('tab') != 'messaging' && Session::get('twilio_settings') != 'active' &&
                             Session::get('msg91_settings') != 'active' &&
                             Session::get('HimalayaSms') != 'active' &&
                             Session::get('Mobile_SMS') != 'active' &&
@@ -908,6 +913,18 @@
 
                         {{-- custom sms setting  --}}
                         @include('backEnd.systemSettings.includes.customSmsSetting')
+
+                        <div role="tabpanel" class="tab-pane fade @if (request()->query('tab') == 'messaging') show active @endif" id="messaging_settings">
+                            @if (!empty($messaging))
+                                @include('backEnd.systemSettings.partials.messagingSettingsForm', [
+                                    'settings' => $messaging['settings'],
+                                    'templates' => $messaging['templates'],
+                                    'logs' => $messaging['logs'],
+                                    'optouts' => $messaging['optouts'],
+                                    'returnTo' => 'sms-settings',
+                                ])
+                            @endif
+                        </div>
 
                     </div>
 

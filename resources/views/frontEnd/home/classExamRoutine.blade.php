@@ -1,4 +1,4 @@
-@php $routine_page_title="All about MegahEnt School management system; School management software"; @endphp
+@php $routine_page_title="All about Megah School management system; School management software"; @endphp
 @extends('frontEnd.home.front_master')
 @push('css')
     <link rel="stylesheet" href="{{ assetPath('public/') }}/frontend/css/new_style.css" />

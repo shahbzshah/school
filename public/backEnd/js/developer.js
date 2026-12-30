@@ -215,7 +215,7 @@
 
     // select item name from selecting item category name
     $(document).ready(function() {
-        $("#infix_theme_style").on("change", function() {
+        $("#megah_theme_style").on("change", function() {
             var url = $("#url").val();
             var formData = {
                 id: $(this).val(),
@@ -308,7 +308,7 @@
     });
 
     $(document).ready(function() {
-        $("#infix_session, #infix_session_mbl").on("change", function() {
+        $("#megah_session, #megah_session_mbl").on("change", function() {
             var url = $("#url").val();
             var formData = {
                 id: $(this).val(),

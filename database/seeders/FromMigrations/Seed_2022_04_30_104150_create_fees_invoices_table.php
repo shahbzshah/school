@@ -16,7 +16,7 @@ class Seed_2022_04_30_104150_create_fees_invoices_table extends Seeder
                     $schools = SmSchool::all();
                     foreach ($schools as $school) {
                         $store = new FeesInvoice();
-                        $store->prefix = 'MegahEnt';
+                        $store->prefix = 'Megah School';
                         $store->start_form = 101 + $school->id;
                         $store->school_id = $school->id;
                         $store->save();

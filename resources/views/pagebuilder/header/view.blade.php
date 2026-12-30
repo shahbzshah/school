@@ -7,8 +7,8 @@
                         <ul>
                             <li><a href="tel:+96897002784"><i class="fa fa-phone-alt"></i> +96897002784</a>
                             </li>
-                            <li><a href="mailto:hello@aorasoft.com"><i class="fa fa-envelope"></i>
-                                hello@aorasoft.com </a></li>
+                            <li><a href="mailto:info@megahschool.com"><i class="fa fa-envelope"></i>
+                                info@megahschool.com </a></li>
                             <li>
                                 <div id="options" data-input-name="country2" data-selected-country="US">
                                 </div>

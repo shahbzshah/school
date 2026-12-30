@@ -20,10 +20,10 @@
                                             <a href="{{ url('/') }}" id="admin-dashboard">
                                                 @endif
                                                 @if (!is_null($school_config->logo))
-                                                    <img src="{{ assetPath($school_config->logo) }}" alt="logo">
+                                                    <img src="{{ assetPath($school_config->logo) }}" alt="Megah School">
                                                 @else
                                                     <img src="{{ assetPath('public/uploads/settings/logo.png') }}"
-                                                         alt="logo">
+                                                         alt="Megah School">
                                                 @endif
                                             </a>
                                             <a id="close_sidebar" class="d-lg-none">

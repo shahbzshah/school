@@ -7,7 +7,7 @@
     <!-- CSRF Token -->
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>{{ config('app.name', 'MegahEnt') }}</title>
+    <title>{{ config('app.name', 'Megah School') }}</title>
 
     <!-- Scripts -->
     <script src="{{ assetPath('public/js/app.js') }}" defer></script>

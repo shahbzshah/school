@@ -127,6 +127,9 @@
                                 </li>
                             @endif
                             @endforeach
+                            <li class="nav-item">
+                                <a class="nav-link" href="#M-Pesa" role="tab" data-toggle="tab">M-Pesa</a>
+                            </li>
                         </ul>
                     </div>
                     <!-- Tab panes -->
@@ -573,6 +576,12 @@
                                 </form>
                             </div>
                         @endforeach
+                        <div role="tabpanel" class="tab-pane fade" id="M-Pesa">
+                            @include('backEnd.systemSettings.partials.mpesaSettingsForm', [
+                                'setting' => $mpesaSetting ?? null,
+                                'returnTo' => 'payment-method-settings',
+                            ])
+                        </div>
                     </div>
                  </div>
             </div>

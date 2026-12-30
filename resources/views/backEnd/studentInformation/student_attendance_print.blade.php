@@ -104,8 +104,8 @@ img.logo-img {
                     <img class="logo-img" src="{{ url('/')}}/{{generalSetting()->logo }}" alt=""> 
                 </td>
                 <td style="padding-left: 10px"> 
-                    <h3 style="font-size:22px !important" class="text-white"> {{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}} </h3> 
-                    <p style="font-size:18px !important" class="text-white mb-0"> {{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}} </p>  
+                    <h3 style="font-size:22px !important" class="text-white"> {{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}} </h3> 
+                    <p style="font-size:18px !important" class="text-white mb-0"> {{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}} </p>  
                 </td>
                 <td style="text-aligh:center"> 
                 @if(moduleStatusCheck('Branch'))

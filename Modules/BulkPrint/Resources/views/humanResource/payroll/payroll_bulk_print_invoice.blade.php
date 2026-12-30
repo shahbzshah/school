@@ -228,8 +228,8 @@ $setting_info=generalSetting();
                                          <img src=" {{assetPath(generalSetting()->logo)}}" alt="">
                                     </div>
                                     <div class="company_info">
-                                        {{isset(generalSetting()->school_name)?generalSetting()->school_name:'MegahEnt School Management ERP'}} 
-                                        <h5 >   {{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}} </h5>
+                                        {{isset(generalSetting()->school_name)?generalSetting()->school_name:'Megah School Management ERP'}} 
+                                        <h5 >   {{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}} </h5>
                                     </div>
                                 </div>
                             </td>

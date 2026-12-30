@@ -22,7 +22,7 @@
             {{-- <div class="row align-items-center">
                 
             </div> --}}
-            {{ html()->form('post', route('admission-query-search'))->acceptsFiles()->attributes(['class' => 'form-horizontal', 'id' => 'infix_form'])->open() }}
+            {{ html()->form('post', route('admission-query-search'))->acceptsFiles()->attributes(['class' => 'form-horizontal', 'id' => 'megah_form'])->open() }}
             <div class="row">
                 <div class="col-lg-12">
                     <div class="white-box">

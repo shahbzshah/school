@@ -6,8 +6,8 @@
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
     <link rel="icon" href="{{assetPath('public/backEnd/')}}/img/favicon.ico" type="image/x-icon"/>
-    <link rel="alternate" href="http://megahent.com" hreflang="en-us" />
-    <title>MegahEnt school management software & School management system</title>
+    <link rel="alternate" href="http://megahschool.com" hreflang="en-us" />
+    <title>Megah School school management software & School management system</title>
     <meta name="_token" content="{!! csrf_token() !!}"/>
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/vendors/css/jquery-ui.css"/>
@@ -31,7 +31,7 @@
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/vendors/js/select2/select2.css"/>
     <!-- main css -->
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/style.css"/>
-    <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/infix.css"/>
+    <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/megah.css"/>
    
 </head>
 
@@ -51,13 +51,13 @@
 
             <div class="single-report-admit">
                 <div class="card-header">
-                    <h2 class="text-center text-uppercase" style="color: whitesmoke">Welcome to MegahEnt </h2>
+                    <h2 class="text-center text-uppercase" style="color: whitesmoke">Welcome to Megah School </h2>
                 
                 </div>
             </div>
 
             <div class="card-body">
-                  <p style="text-align: center">Thank you for choosing MegahEnt for your school administration. Please follow the steps to complete MegahEnt installation!</p>
+                  <p style="text-align: center">Thank you for choosing Megah School for your school administration. Please follow the steps to complete Megah School installation!</p>
 
                <a href="{{url('/check-purchase-verification')}}"  class="offset-3 col-sm-6 primary-btn fix-gr-bg mt-40 mb-20"  >  Start </a>
             </div>

@@ -6,7 +6,7 @@
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
     <link rel="icon" href="{{assetPath('public/backEnd/')}}/img/favicon.ico" type="image/x-icon"/>
-    <title>MegahEnt ERP | Verify Your purchase </title>
+    <title>Megah School ERP | Verify Your purchase </title>
     <meta name="_token" content="{!! csrf_token() !!}"/>
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/vendors/css/jquery-ui.css"/>
@@ -31,7 +31,7 @@
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/vendors/js/select2/select2.css"/>
     <!-- main css -->
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/style.css"/>
-    <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/infix.css"/>
+    <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/megah.css"/>
     <style>
         h2,h5{color: whitesmoke}
         .card-body {

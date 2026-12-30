@@ -65,7 +65,7 @@
                                             'section_id' => @$section_id,
                                         ],
                                     ])
-                                    {{-- <div class="col-lg-3 mt-30-md infix_up_mt">
+                                    {{-- <div class="col-lg-3 mt-30-md megah_up_mt">
                                         <select
                                             class="primary_select form-control {{ $errors->has('class') ? ' is-invalid' : '' }}"
                                             id="select_class" name="class">
@@ -83,7 +83,7 @@
                                             </span>
                                         @endif
                                     </div>
-                                    <div class="col-lg-3 mt-30-md infix_up_mt" id="select_section_div">
+                                    <div class="col-lg-3 mt-30-md megah_up_mt" id="select_section_div">
                                         <select
                                             class="primary_select form-control{{ $errors->has('current_section') ? ' is-invalid' : '' }}"
                                             id="select_section" name="section">
@@ -101,7 +101,7 @@
                                         </div>
                                     </div> --}}
 
-                                    <div class="@if(shiftEnable()) col-lg-3 @else col-lg-6 @endif mt-30-md infix_up_mt">
+                                    <div class="@if(shiftEnable()) col-lg-3 @else col-lg-6 @endif mt-30-md megah_up_mt">
                                         <div class="primary_input">
                                             <label class="primary_input_label" for="">{{ __('common.search') }}</label>
                                             <input class="primary_input_field form-control" type="text" name="keyword" value="{{@$keyword}}"

@@ -182,7 +182,7 @@
                     </p>
                 @else
                     <p>Copyright © {{date('Y')}} All rights reserved | This application is made with <span
-                                class="ti-heart"></span> by Codethemes</p>
+                                class="ti-heart"></span> by Megah School</p>
                     </p>
                 @endif
             </div>

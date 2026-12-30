@@ -20,7 +20,7 @@ class Seed_2021_07_26_045723_create_fm_fees_invoice_settings_table extends Seede
                         $store = new FmFeesInvoiceSettings();
                         $store->invoice_positions = '[{"id":"prefix","text":"prefix"},{"id":"admission_no","text":"Admission No"},{"id":"class","text":"Class"},{"id":"section","text":"Section"}]';
                         $store->uniq_id_start = '0011';
-                        $store->prefix = 'MegahEnt';
+                        $store->prefix = 'Megah School';
                         $store->class_limit = 3;
                         $store->section_limit = 1;
                         $store->admission_limit = 3;

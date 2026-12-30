@@ -25,7 +25,7 @@
                                     'class' => 'form-horizontal',
                                     'enctype' => 'multipart/form-data',
                                     'files' => true,
-                                    'id' => 'infix_form',
+                                    'id' => 'megah_form',
                                 ])->open() }}
                             <input type="hidden" name="type" value="comment">
                             <div class="white-box">
@@ -84,7 +84,7 @@
                                     'class' => 'form-horizontal',
                                     'enctype' => 'multipart/form-data',
                                     'files' => true,
-                                    'id' => 'infix_form',
+                                    'id' => 'megah_form',
                                 ])->open() }}
                             <input type="hidden" name="type" value="view">
                             <div class="white-box">

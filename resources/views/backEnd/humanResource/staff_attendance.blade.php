@@ -52,7 +52,7 @@
                                 'class' => 'form-horizontal',
                                 'files' => true,
                                 'enctype' => 'multipart/form-data',
-                                'id' => 'infix_form',
+                                'id' => 'megah_form',
                             ])->open() }}
 
                         <div class="row">

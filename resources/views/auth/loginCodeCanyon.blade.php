@@ -25,7 +25,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="icon" href="{{ asset(generalSetting()->favicon) }}" type="image/x-icon"/>
-    <title>@lang('auth.login')</title>
+    <title>Megah School | @lang('auth.login')</title>
     <meta name="_token" content="{!! csrf_token() !!}"/>
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/bootstrap.css"/>
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/themify-icons.css"/>
@@ -132,7 +132,7 @@
                 <div class="form-wrap text-center">
                     <div class="logo-container">
                         <a href="{{ url('/') }}">
-                            <img src="{{ asset(generalSetting()->logo) }}" alt="" class="logoimage">
+                            <img src="{{ asset(generalSetting()->logo) }}" alt="Megah School" class="logoimage">
                         </a>
                     </div>
 

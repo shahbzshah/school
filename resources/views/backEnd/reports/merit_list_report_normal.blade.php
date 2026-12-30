@@ -180,8 +180,8 @@
                                                         <img class="logo-img" src="{{ generalSetting()->logo }}" alt="">
                                                     </div>
                                                     <div class="ml-30">
-                                                        <h3 class="text-white"> {{isset($school_name)?$school_name:'MegahEnt School Management ERP'}} </h3>
-                                                        <p class="text-white mb-0"> {{isset(generalSetting()->address)?generalSetting()->address:'MegahEnt School Address'}} </p>
+                                                        <h3 class="text-white"> {{isset($school_name)?$school_name:'Megah School Management ERP'}} </h3>
+                                                        <p class="text-white mb-0"> {{isset(generalSetting()->address)?generalSetting()->address:'Megah School Address'}} </p>
                                                     </div>
                                                 </div>
                                             </div>

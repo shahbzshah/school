@@ -7,7 +7,7 @@ if(isset($_GET['send_notification'])){
 function send_notification()
 {
 	
-	//echo 'MegahEnt';
+	//echo 'Megah School';
 define( 'API_ACCESS_KEY', '');
  //   $registrationIds = ;
 #prep the bundle

@@ -564,7 +564,7 @@ return [
     'Staff' => 'Staff',
     'Leave' => 'Leave',
     'Students' => 'Students',
-    'InfixEdu' => 'MegahEnt',
+    'Megah School' => 'Megah School',
     'Welcome to' => 'Welcome to',
     'QR Code Attendance' => 'QR Code Attendance',
     'Subject-wise attendance' => 'Subject-wise attendance',

@@ -26,7 +26,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="icon" href="{{ assetPath($gs->favicon) }}" type="image/x-icon"/>
-    <title>@lang('auth.login')</title>
+    <title>Megah School | @lang('auth.login')</title>
     <meta name="_token" content="{!! csrf_token() !!}"/>
 
     <!-- Fonts -->
@@ -123,7 +123,7 @@
         <!-- login form start -->
         <div class="login_wrapper_login_content">
             <div class="login_wrapper_logo text-center"><img src="{{ assetPath($gs->logo) }}"
-                                                             alt=""></div>
+                                                             alt="Megah School"></div>
             <div class="login_wrapper_content">
                 <h4>@lang('auth.login_details')</h4>
                 <form action="{{ route('login') }}" method='POST'>

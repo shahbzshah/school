@@ -7,7 +7,7 @@
     }
     $setting = generalSetting() ?: (object) [
         'favicon' => null,
-        'site_title' => 'MegahEnt ERP',
+        'site_title' => 'Megah School ERP',
         'logo' => null,
         'copyright_text' => null,
     ];
@@ -23,7 +23,7 @@
     <link rel="icon" href="{{ assetPath($setting->favicon) }}" type="image/x-icon" />
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/vendors/font_awesome/css/all.min.css') }}" />
     @php
-        $seoTitle = $setting->site_title ?: 'MegahEnt ERP';
+        $seoTitle = $setting->site_title ?: 'Megah School ERP';
         $seoDescription = null;
         $seoImage = null;
         if (isset($homePage) && $homePage) {
@@ -105,7 +105,7 @@
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/fullcalendar.min.css">
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/fullcalendar.print.css">
 
-    <link rel="stylesheet" href="{{ assetPath('public/') }}/frontend/css/infix.css" />
+    <link rel="stylesheet" href="{{ assetPath('public/') }}/frontend/css/megah.css" />
     <link rel="stylesheet" href="{{ assetPath('public/whatsapp-support/style.css') }}">
     <x-root-css />
     <script src="{{ assetPath('public/backEnd/') }}/vendors/js/jquery-3.2.1.min.js"></script>
@@ -127,7 +127,7 @@
                 <a class="navbar-brand" href="{{ url('/') }}/home">
                     <img class="w-75"
                          src="{{ defaultLogo($setting->logo) }}"
-                         alt="MegahEnt Logo" style="max-width: 150px;">
+                         alt="Megah School Logo" style="max-width: 150px;">
                 </a>
                 <button class="navbar-toggler" type="button" data-toggle="collapse"
                         data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
@@ -472,7 +472,7 @@
                     @if ($setting->copyright_text)
                         <p>{!! $setting->copyright_text !!}</p>
                     @else
-                        Copyright © 2019 All rights reserved | This application is made with by Codethemes
+                        Copyright © 2019 All rights reserved | This application is made with by Megah School
                     @endif
                 </div>
             </div>

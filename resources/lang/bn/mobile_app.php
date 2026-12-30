@@ -2,7 +2,7 @@
 
 return [
     'Welcome to' => 'স্বাগতম',
-    'InfixEdu' => 'MegahEnt',
+    'Megah School' => 'Megah School',
     'Students' => 'ছাত্ররা',
     'Leave' => 'ছুটি',
     'Staff' => 'কর্মচারী',

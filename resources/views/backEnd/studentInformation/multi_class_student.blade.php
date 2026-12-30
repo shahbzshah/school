@@ -76,7 +76,7 @@
                             'class' => 'form-horizontal',
                             'enctype' => 'multipart/form-data',
                             'files' => true,
-                            'id' => 'infix_form',
+                            'id' => 'megah_form',
                         ])->open() }}
                     <div class="white-box">
                         <div class="row">

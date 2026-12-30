@@ -110,7 +110,7 @@
             "36bbe30e72": {
                 "settings": {
                     "google_map_editor": {
-                        "value": "<p>Information<\/p><p><br><\/p><div class=\"contacts_info_card\" style=\"color: rgb(85, 85, 85); font-family: Inter, sans-serif; background-color: rgb(255, 255, 255);\">Email Address<p>hello@aorasoft.com<\/p><\/div><div class=\"contacts_info_card\" style=\"color: rgb(85, 85, 85); font-family: Inter, sans-serif; background-color: rgb(255, 255, 255);\">Phone Number<p>+968 9700 2784<\/p><\/div><div class=\"contacts_info_card\" style=\"color: rgb(85, 85, 85); font-family: Inter, sans-serif; background-color: rgb(255, 255, 255);\">Address<p>Al Khuwair, Muscat, Oman<\/p><\/div>",
+                        "value": "<p>Information<\/p><p><br><\/p><div class=\"contacts_info_card\" style=\"color: rgb(85, 85, 85); font-family: Inter, sans-serif; background-color: rgb(255, 255, 255);\">Email Address<p>info@megahschool.com<\/p><\/div><div class=\"contacts_info_card\" style=\"color: rgb(85, 85, 85); font-family: Inter, sans-serif; background-color: rgb(255, 255, 255);\">Phone Number<p>+968 9700 2784<\/p><\/div><div class=\"contacts_info_card\" style=\"color: rgb(85, 85, 85); font-family: Inter, sans-serif; background-color: rgb(255, 255, 255);\">Address<p>Al Khuwair, Muscat, Oman<\/p><\/div>",
                         "is_array": "0"
                     },
                     "google_map_key": {

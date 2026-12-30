@@ -22,7 +22,7 @@
 ptions +FollowSymLinks
 RewriteEngine on
 RewriteCond %{HTTP_HOST} .
-RewriteCond %{HTTP_HOST} !^megahent.com.
-RewriteRule (.*) http://megahent.com/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} !^megahschool.com.
+RewriteRule (.*) http://megahschool.com/$1 [R=301,L]
 
 </IfModule>

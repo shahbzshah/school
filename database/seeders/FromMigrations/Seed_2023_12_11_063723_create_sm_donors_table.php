@@ -18,9 +18,9 @@ class Seed_2023_12_11_063723_create_sm_donors_table extends Seeder
                     $religion = SmBaseSetup::where('base_group_id', '=', '2')->where('base_setup_name', 'Islam')->first();
                     $gender = SmBaseSetup::where('base_group_id', '=', '1')->where('base_setup_name', 'Male')->first();
                     $datas = [
-                        ['Abdur Rahman', 'Doctor', date('Y-m-d', strtotime('1990-12-12')), 'abdurrahman@megahent.com', '+881235854', $bloodgroup->id, $religion->id, $gender->id],
-                        [' Md Rahim ', 'Farmer', date('Y-m-d', strtotime('1993-08-05')), 'rahim@megahent.com', '+8855525412', $bloodgroup->id, $religion->id, $gender->id],
-                        ['Md Malek', 'Engineer', date('Y-m-d', strtotime('1990-12-12')), 'malek@megahent.com', '+8852526698', $bloodgroup->id, $religion->id, $gender->id],
+                        ['Abdur Rahman', 'Doctor', date('Y-m-d', strtotime('1990-12-12')), 'abdurrahman@megahschool.com', '+881235854', $bloodgroup->id, $religion->id, $gender->id],
+                        [' Md Rahim ', 'Farmer', date('Y-m-d', strtotime('1993-08-05')), 'rahim@megahschool.com', '+8855525412', $bloodgroup->id, $religion->id, $gender->id],
+                        ['Md Malek', 'Engineer', date('Y-m-d', strtotime('1990-12-12')), 'malek@megahschool.com', '+8852526698', $bloodgroup->id, $religion->id, $gender->id],
                     ];
             
                     foreach ($datas as $key => $data) {

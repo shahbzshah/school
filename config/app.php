@@ -7,7 +7,7 @@ return [
 
     'debug' => env('APP_DEBUG', false),
 
-    'name' => env('APP_NAME', 'MegahEnt'),
+    'name' => env('APP_NAME', 'Megah School'),
 
     'force_https' => env('FORCE_HTTPS', false),
 

@@ -2,7 +2,11 @@
     $generalSetting = generalSetting();
     $languages = systemLanguage();
     $styles = userColorThemes(auth()->user()->id);
-
+    $tawk = $tawk ?? null;
+    $messenger = $messenger ?? null;
+    $position = $position ?? 'right';
+    $messenger_position = $messenger_position ?? 'right';
+    $notifications = $notifications ?? [];
 @endphp
 
 @php
@@ -42,7 +46,7 @@
         display: block;
     }
 
-    .infix_session.open .nice_Select, 
+    .megah_session.open .nice_Select, 
     .languageChange.open .nice_Select {
         display: block;
     }
@@ -53,12 +57,12 @@
         width: 100%!important;
     }
 
-    button#mobileSelectorDropdown + .dropdown-menu .infix_session,
+    button#mobileSelectorDropdown + .dropdown-menu .megah_session,
     button#mobileSelectorDropdown + .dropdown-menu .languageChange {
         padding: 0 16px;
     }
 
-    button#mobileSelectorDropdown + .dropdown-menu .infix_session:hover,
+    button#mobileSelectorDropdown + .dropdown-menu .megah_session:hover,
     button#mobileSelectorDropdown + .dropdown-menu .languageChange:hover {
         background: #f6f6f6;
     }
@@ -70,9 +74,9 @@
                 <div class="small_logo_crm d-lg-none">
                     <a href="#">
                         @if (!is_null($generalSetting->logo))
-                            <img src="{{ assetPath($generalSetting->logo) }}" alt="logo">
+                            <img src="{{ assetPath($generalSetting->logo) }}" alt="Megah School">
                         @else
-                            <img src="{{ assetPath('public/uploads/settings/logo.png') }}" alt="logo">
+                            <img src="{{ assetPath('public/uploads/settings/logo.png') }}" alt="Megah School">
                         @endif
                     </a>
                 </div>
@@ -111,7 +115,7 @@
                         </div>
                         <div id="liveStudentSearch" style="display: none;"></div>
                     </div>
-                    <select name="#" class="nice_Select bgLess mb-0 infix_session" id="infix_session">
+                    <select name="#" class="nice_Select bgLess mb-0 megah_session" id="megah_session">
                         @foreach (academicYears() as $academic_year)
                             @if (moduleStatusCheck('University'))
                                 <option value="{{ @$academic_year->id }}"
@@ -128,7 +132,7 @@
 
                     {{-- @if (@$styles && Auth::user()->role_id == 1)
                         @if (generalSetting()->style_btn == 1)
-                            <select class="nice_Select bgLess mb-0 infix_theme_style" id="infix_theme_style">
+                            <select class="nice_Select bgLess mb-0 megah_theme_style" id="megah_theme_style">
                                 <option data-display="@lang('common.select_style')"
                                     value="0">@lang('common.select_style')
                                 </option>
@@ -174,7 +178,7 @@
 
                         </button>
                         <div class="dropdown-menu p-3" aria-labelledby="dropdownMenuButton">
-                        <select name="#" class="nice_Select bgLess mb-0 infix_session" id="infix_session_mbl">
+                        <select name="#" class="nice_Select bgLess mb-0 megah_session" id="megah_session_mbl">
                             @foreach (academicYears() as $academic_year)
                                 @if (moduleStatusCheck('University'))
                                     <option value="{{ @$academic_year->id }}"
@@ -468,8 +472,8 @@
 
 @php
     $school_id = Auth::user()->school_id;
-    $tawk_is_enable = $tawk->is_enable;
-    $messenger_is_enable = $messenger->is_enable;
+    $tawk_is_enable = $tawk->is_enable ?? 0;
+    $messenger_is_enable = $messenger->is_enable ?? 0;
 @endphp
 
 @if ($tawk_is_enable == 1)
@@ -554,7 +558,7 @@
 
     $(document).ready(function () {
 
-        $('#infix_session_mbl').on('change', function () {
+        $('#megah_session_mbl').on('change', function () {
             const selectedSession = $(this).val();
         });
 

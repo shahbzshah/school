@@ -30,21 +30,8 @@ class MessagingController extends Controller
         $this->authorizeAdmin();
 
         $schoolId = (int) Auth::user()->school_id;
-        $settings = $this->messages->settingsForSchool($schoolId);
 
-        $custom = SmMessageTemplate::where('school_id', $schoolId)->get();
-        $templates = [];
-        foreach (MessageTemplates::keys() as $key) {
-            foreach (['sms', 'whatsapp'] as $channel) {
-                $row = $custom->where('template_key', $key)->where('channel', $channel)->first();
-                $templates[$key][$channel] = $row ? $row->body : MessageTemplates::body($key);
-            }
-        }
-
-        $logs = SmMessageLog::where('school_id', $schoolId)->orderByDesc('id')->limit(100)->get();
-        $optouts = SmMessageOptOut::where('school_id', $schoolId)->orderByDesc('id')->get();
-
-        return view('backEnd.systemSettings.messagingSettings', compact('settings', 'templates', 'logs', 'optouts'));
+        return view('backEnd.systemSettings.messagingSettings', $this->messages->settingsPageData($schoolId));
     }
 
     public function saveSettings(Request $request)
@@ -108,7 +95,7 @@ class MessagingController extends Controller
             }
         }
 
-        return redirect()->route('messaging.settings')->with('success', 'Messaging settings saved.');
+        return $this->redirectAfterAction($request, 'Messaging settings saved.');
     }
 
     public function optOut(Request $request)
@@ -127,20 +114,20 @@ class MessagingController extends Controller
             throw ValidationException::withMessages(['phone' => 'Enter a valid phone number.']);
         }
 
-        return redirect()->route('messaging.settings')->with('success', 'Opt-out saved.');
+        return $this->redirectAfterAction($request, 'Opt-out saved.');
     }
 
-    public function removeOptOut($id)
+    public function removeOptOut(Request $request, $id)
     {
         $this->authorizeAdmin();
         $schoolId = (int) Auth::user()->school_id;
 
         SmMessageOptOut::where('school_id', $schoolId)->where('id', $id)->delete();
 
-        return redirect()->route('messaging.settings')->with('success', 'Opt-out removed.');
+        return $this->redirectAfterAction($request, 'Opt-out removed.');
     }
 
-    public function sendFeeReminder($student)
+    public function sendFeeReminder(Request $request, $student)
     {
         $this->authorizeAdmin();
         $schoolId = (int) Auth::user()->school_id;
@@ -168,7 +155,7 @@ class MessagingController extends Controller
             'due_date' => $dueDate ?: now()->toDateString(),
         ], (int) $studentRow->id, $studentName);
 
-        return $this->noticeResponse($logs, 'Fee reminder');
+        return $this->noticeResponse($logs, 'Fee reminder', $request);
     }
 
     public function sendNotice(Request $request)
@@ -219,7 +206,7 @@ class MessagingController extends Controller
             default => [],
         };
 
-        return $this->noticeResponse($logs, MessageTemplates::labels()[$key] ?? 'Message');
+        return $this->noticeResponse($logs, MessageTemplates::labels()[$key] ?? 'Message', $request);
     }
 
     private function findStudent(int $schoolId, int $studentId)
@@ -254,11 +241,20 @@ class MessagingController extends Controller
         return null;
     }
 
-    private function noticeResponse(array $logs, string $label)
+    private function noticeResponse(array $logs, string $label, Request $request)
     {
         $statuses = array_map(fn ($log) => $log->status.($log->block_reason ? ' ('.$log->block_reason.')' : ''), $logs);
         $summary = $statuses ? implode(', ', $statuses) : 'not sent (no channel enabled)';
 
-        return redirect()->route('messaging.settings')->with('success', $label.' result: '.$summary.'.');
+        return $this->redirectAfterAction($request, $label.' result: '.$summary.'.');
+    }
+
+    private function redirectAfterAction(Request $request, string $message)
+    {
+        if ($request->input('return_to') === 'sms-settings') {
+            return redirect()->to(route('sms-settings').'?tab=messaging')->with('success', $message);
+        }
+
+        return redirect()->route('messaging.settings')->with('success', $message);
     }
 }

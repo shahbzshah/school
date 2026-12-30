@@ -30,8 +30,8 @@ class Seed_2018_12_04_063012_create_sm_books_table extends Seeder
                     //     $store->book_title = $book;
                     //     $store->book_number = 'B-'.$i;
                     //     $store->isbn_no = 'ISBN-0'.$i;
-                    //     $store->publisher_name = 'MegahEnt';
-                    //     $store->author_name = 'Author MegahEnt';
+                    //     $store->publisher_name = 'Megah School';
+                    //     $store->author_name = 'Author Megah School';
                     //     $store->subject = 1+ $i%5;
                     //     $store->rack_number = $i;
                     //     $store->quantity =200+ $i;

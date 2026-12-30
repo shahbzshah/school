@@ -26,7 +26,7 @@ class UserRepository
             ->whereNotIn('id', $blocks)
             ->paginate(10);
 
-        // ==MegahEnt==
+        // ==Megah School==
 
         if (app('general_settings')->get('chat_open') === 'no' && app('general_settings')->get('chat_can_teacher_chat_with_parents') === 'no') {
             foreach ($lengthAwarePaginator as $index => $user) {
@@ -36,7 +36,7 @@ class UserRepository
             }
         }
 
-        // ==End MegahEnt==
+        // ==End Megah School==
 
         return $lengthAwarePaginator;
     }

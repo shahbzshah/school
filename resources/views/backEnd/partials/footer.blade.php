@@ -3,7 +3,7 @@
     if(isset($setting->copyright_text)){
     $copyright_text = $setting->copyright_text;
     }else{
-    $copyright_text = "Copyright © " . date('Y') . " All rights reserved by Codethemes";
+    $copyright_text = "Copyright © " . date('Y') . " All rights reserved by Megah School";
 
     }
 @endphp
@@ -33,8 +33,8 @@
     @endforeach
 @endif
 @if(config('app.app_sync'))
-    <a target="_blank" href="https://aorasoft.com" class="float_button"> <i class="ti-shopping-cart-full"></i>
-        <h3>Purchase MegahEnt</h3>
+    <a target="_blank" href="https://megahschool.com" class="float_button"> <i class="ti-shopping-cart-full"></i>
+        <h3>Purchase Megah School</h3>
     </a>
 @endif
 <div class="has-modal modal fade" id="showDetaildModal">

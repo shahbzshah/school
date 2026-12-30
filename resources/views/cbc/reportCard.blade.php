@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>CBC report card</title>
+    <title>{{ $schoolName }} | CBC report card</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <style>
         body { font-family: Arial, sans-serif; color: #1f2937; margin: 0; padding: 30px; background: #f4f6fb; }
@@ -26,6 +26,7 @@
 </head>
 <body>
 <div class="sheet">
+    <img src="{{ assetPath('public/uploads/settings/logo.png') }}" alt="Megah School" style="height:56px; display:block; margin:0 auto 8px;">
     <h1>{{ $schoolName }}</h1>
     <h2>Competency-Based Curriculum (CBC) Report Card</h2>
 

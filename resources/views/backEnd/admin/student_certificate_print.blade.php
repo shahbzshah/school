@@ -331,7 +331,7 @@
 </div>
 
 
-<script src="{{ assetPath('https://infix_edu.test/public/backEnd/vendors/js/jquery-3.2.1.min.js') }}"></script>
+<script src="{{ assetPath('{{ assetPath('public/backEnd/vendors/js/jquery-3.2.1.min.js') }}') }}"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.3.2/html2canvas.min.js"></script>
 
 <script>

@@ -11,7 +11,7 @@
             <link rel="icon" href="{{assetPathPath('uploads/settings/favicon.ico')}}" type="image/x-icon"/>
         @endif
         @php
-            $pbSeoTitle = !empty($page->title) ? $page->title : (generalSetting()->site_title ?: 'MegahEnt ERP');
+            $pbSeoTitle = !empty($page->title) ? $page->title : (generalSetting()->site_title ?: 'Megah School ERP');
             $pbSeoDescription = $page->description ?? null;
             $pbSeoImage = null;
             if (!empty($homePage)) {

@@ -3,7 +3,7 @@ $setting = generalSetting();
 if (isset($setting->copyright_text)) {
     generalSetting()->copyright_text = $setting->copyright_text;
 } else {
-    generalSetting()->copyright_text = "Copyright © " . date('Y') . " All rights reserved | is made with by Codethemes";
+    generalSetting()->copyright_text = "Copyright © " . date('Y') . " All rights reserved | is made with by Megah School";
 }
 if (isset($setting->logo)) {
     generalSetting()->logo = $setting->logo;
@@ -44,7 +44,7 @@ $ttl_rtl = $setting->ttl_rtl;
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/vendors/css/bootstrap.css"/>
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/vendors/css/themify-icons.css"/>
     <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/style.css"/>
-    <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/infix.css"/>
+    <link rel="stylesheet" href="{{assetPath('public/backEnd/')}}/css/megah.css"/>
 
     <style>
 
@@ -205,7 +205,7 @@ $ttl_rtl = $setting->ttl_rtl;
         <div class="row justify-content-center">
             <div class="col-lg-12 text-center">
                 <p>Copyright © {{ date('Y') }} All rights reserved | This application is made with <span
-                            class="ti-heart"></span> by Codethemes</p>
+                            class="ti-heart"></span> by Megah School</p>
                 </p>
             </div>
         </div>

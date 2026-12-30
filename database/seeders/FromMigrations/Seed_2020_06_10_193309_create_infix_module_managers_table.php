@@ -208,7 +208,7 @@ class Seed_2020_06_10_193309_create_infix_module_managers_table extends Seeder
                         $s->version = '1.0';
                         $s->update_url = 'https://spondonit.com/contact';
                         $s->is_default = 0;
-                        $s->addon_url = 'https://aorasoft.com';
+                        $s->addon_url = 'https://megahschool.com';
                         $s->installed_domain = url('/');
                         $s->activated_date = date('Y-m-d');
                         $s->save();
@@ -512,7 +512,7 @@ class Seed_2020_06_10_193309_create_infix_module_managers_table extends Seeder
                         $s = new InfixModuleManager();
                         $s->name = 'CcAveune';
                         $s->email = 'support@spondonit.com';
-                        $s->notes = 'This CcAveune Module For MegahEnt . Manage online payment for fees & wallet.';
+                        $s->notes = 'This CcAveune Module For Megah School . Manage online payment for fees & wallet.';
                         $s->version = '1.0';
                         $s->update_url = 'https://spondonit.com/contact';
                         $s->is_default = 0;
@@ -564,7 +564,7 @@ class Seed_2020_06_10_193309_create_infix_module_managers_table extends Seeder
                         $s = new InfixModuleManager();
                         $s->name = 'InAppLiveClass';
                         $s->email = 'support@spondonit.com';
-                        $s->notes = 'This InAppLiveClass Module For MegahEnt . Manage Online Class and Meeting Reports.';
+                        $s->notes = 'This InAppLiveClass Module For Megah School . Manage Online Class and Meeting Reports.';
                         $s->version = '1.0';
                         $s->update_url = 'https://spondonit.com/contact';
                         $s->is_default = 0;
