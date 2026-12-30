@@ -7,6 +7,7 @@ use App\Models\SmFrontendPersmission;
 use App\Models\SmHeaderMenuManager;
 use App\Models\SmSocialMediaIcon;
 use Closure;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Str;
 use Spatie\Valuestore\Valuestore;
@@ -35,6 +36,12 @@ class SubdomainMiddleware
             });
 
             return $next($request);
+        }
+
+        // Tenant isolation: a signed-in user may only use their own school's host.
+        if (Auth::check() && (int) Auth::user()->school_id !== (int) $school->id) {
+            Auth::logout();
+            abort(403, 'This account does not belong to this school.');
         }
 
         Session::put('domain', $school->domain ?? 'localhost');

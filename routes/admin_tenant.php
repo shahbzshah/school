@@ -61,6 +61,11 @@ Route::group(['middleware' => ['XSS', 'subscriptionAccessUrl']], function () {
         Route::post('set-fcm_sms_key', 'Admin\SystemSettings\SmSystemSettingController@setFCMSMSkey')->name('set_fcm_sms_key');
         /* ******************* Dashboard Setting ***************************** */
 
+        /* ******************* SaaS tenant management ***************************** */
+        Route::get('schools', 'Admin\SystemSettings\SchoolTenantController@index')->name('schools.index');
+        Route::post('schools', 'Admin\SystemSettings\SchoolTenantController@store')->name('schools.store');
+        Route::post('schools/{id}/toggle', 'Admin\SystemSettings\SchoolTenantController@toggle')->name('schools.toggle');
+
         Route::get('delete-student-document/{id}', ['as' => 'delete-student-document', 'uses' => 'Admin\StudentInfo\SmStudentAdmissionController@deleteDocument']);
 
         Route::view('/admin-setup', 'frontEnd.admin_setup');

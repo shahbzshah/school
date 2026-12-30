@@ -279,7 +279,13 @@ class LoginController extends Controller
     {
         $credentials = $request->only('email', 'password');
 
-        $users = User::where('email', $request->email)->get(['id', 'email', 'password', 'role_id', 'school_id']);
+        // Login is scoped to the current school host (tenant isolation).
+        $tenantSchoolId = app()->bound('school') ? (int) app('school')->id : null;
+        $usersQuery = User::where('email', $request->email);
+        if ($tenantSchoolId) {
+            $usersQuery->where('school_id', $tenantSchoolId);
+        }
+        $users = $usersQuery->get(['id', 'email', 'password', 'role_id', 'school_id']);
 
         // Single User
         if (count($users) > 0 && count($users) === 1) {
@@ -394,7 +400,9 @@ class LoginController extends Controller
         }
 
         if (config('app.app_sync') && $request->auto_login) {
-            $user = User::where('email', $request->email)->first();
+            $user = User::where('email', $request->email)
+                ->where('school_id', $school->id)
+                ->first();
             if ($user) {
                 $this->guard()->login($user);
                 $logged_in = Auth::check();

@@ -1824,52 +1824,43 @@ if (! function_exists('shifts')) {
 if (! function_exists('SaasSchool')) {
     function SaasSchool()
     {
- 
         if (app()->bound('school')) {
             return app('school');
         }
-       
 
         $request = request();
         $host = $request->getHttpHost();
+        $hostNoPort = preg_replace('/:\d+$/', '', $host);
+        $appUrl = (string) config('app.url', env('APP_URL', 'http://localhost'));
+        $shortUrl = preg_replace('#^https?://#', '', rtrim($appUrl, '/'));
+        $baseHost = preg_replace('/:\d+$/', '', $shortUrl);
         $school = null;
-        $short_url = preg_replace('#^https?://#', '', rtrim(env('APP_URL', 'http://localhost'), '/'));
+        $domain = null;
 
-       
-        $domain = str_replace('.'.$short_url, '', $host);
+        if ($host === $shortUrl || $hostNoPort === $baseHost) {
+            // Main platform host -> main school (id 1).
+            $school = SmSchool::where('id', 1)->first();
+        } else {
+            if ($hostNoPort !== $baseHost && str_ends_with($hostNoPort, '.'.$baseHost)) {
+                $domain = substr($hostNoPort, 0, -strlen('.'.$baseHost));
+            } elseif (str_ends_with($host, '.'.$shortUrl)) {
+                $domain = substr($host, 0, -strlen('.'.$shortUrl));
+            }
 
-        if ($domain === $host) {
-            $domain = null;
-        }
-
-        $saas_module = base_path('Modules/Saas/Providers/SaasServiceProvider.php');
-
-        if (file_exists(filename: $saas_module)) {
-
-            $module_status = json_decode(file_get_contents(base_path('modules_statuses.json')), true);
-
-            if (isset($module_status['Saas']) && $module_status['Saas']) {
-
-                if ($domain) {
-                    $school = SmSchool::where(['domain' => $domain, 'active_status' => 1])->firstOrFail();
-
-                } elseif ($host === $short_url) {
-                    $school = SmSchool::where('id', 1)->first(); // \App\Models\SmSchool::findOrFail(1);
-                } elseif ($host !== $short_url && config('app.allow_custom_domain')) {
-                    $school = SmSchool::where('custom_domain', $host)->where('active_status', 1)->first(); // \App\Models\SmSchool::where(['custom_domain' => $host, 'active_status' => 1])->firstOrFail();
-                } elseif (Auth::check()) {
-                    $school = SmSchool::where('id', Auth::user()->school_id)->first();
-                    SmSchool::findOrFail(Auth::user()->school_id);
-                }
+            if ($domain) {
+                // Unknown or disabled tenant subdomain -> 404, never fall back to school 1.
+                $school = SmSchool::where(['domain' => $domain, 'active_status' => 1])->firstOrFail();
             }
         }
-       
+
         if (! $school) {
-            $school = Auth::check() ? auth()->user()->school : SmSchool::where('id', 1)->first();
+            $school = Auth::check() ? Auth::user()->school : SmSchool::where('id', 1)->first();
         }
-         
+
         app()->forgetInstance('school');
-        app()->instance('school', $school);
+        if ($school) {
+            app()->instance('school', $school);
+        }
 
         return $school;
     }

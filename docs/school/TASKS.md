@@ -203,7 +203,7 @@ The following sections outline the tasks for each core feature phase.
 > `megah-school-builder-pack.md` was not found in the workspace. These phases come from the owner message and the REPORTS.md Phase 1 gap map.
 
 - [x] Gap map of the 5 PRD features to existing modules (REPORTS.md Phase 1) — 2026-12-30
-- [ ] SaaS multi-school isolation
+- [x] SaaS multi-school isolation (2026-12-30: subdomain tenant resolution, login scoping, cross-school block, super-admin school provisioning UI; tests in `tests/Feature/SaasMultiSchoolIsolationTest.php`)
 - [ ] M-Pesa fees
 - [ ] WhatsApp/SMS
 - [ ] CBC
